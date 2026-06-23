@@ -1,0 +1,36 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "en_US"
+      },
+      "No analyzed posts yet.": [
+        "No analyzed posts yet."
+      ],
+      "Copied!": [
+        "Copied!"
+      ],
+      "Error generating link.": [
+        "Error generating link."
+      ],
+      "No posts need urgent attention.": [
+        "No posts need urgent attention."
+      ],
+      "Edit post": [
+        "Edit post"
+      ],
+      "Export & Share": [
+        "Export & Share"
+      ],
+      "Generating link...": [
+        "Generating link..."
+      ],
+      "Analyzing more posts to build the history.": [
+        "Analyzing more posts to build the history."
+      ]
+    }
+  }
+}

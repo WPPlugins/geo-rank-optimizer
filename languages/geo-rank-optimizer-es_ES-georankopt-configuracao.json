@@ -1,0 +1,36 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "es_ES"
+      },
+      "AI Bot Tracker deleted successfully!": [
+        "¡AI Bot Tracker borrado con éxito!"
+      ],
+      "Testing...": [
+        "Probando..."
+      ],
+      "Connection error.": [
+        "Error de conexión."
+      ],
+      "Are you sure you want to delete ALL AI Bot Tracker data?\n\nThis action CANNOT be undone!": [
+        "¿Estás seguro de que quieres borrar TODOS los datos del AI Bot Tracker?\n\n¡Esta acción NO se puede deshacer!"
+      ],
+      "Generating...": [
+        "Generando..."
+      ],
+      "Deleting...": [
+        "Borrando..."
+      ],
+      "Enter your official social media URL...": [
+        "Ingresa la URL de tu red social oficial..."
+      ],
+      "Enter the API key first.": [
+        "Introduce la clave API primero."
+      ]
+    }
+  }
+}

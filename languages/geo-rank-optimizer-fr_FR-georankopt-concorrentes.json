@@ -1,0 +1,63 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n > 1);",
+        "lang": "fr_FR"
+      },
+      "Click \"Analyze\"": [
+        "Cliquez sur \"Analyser\""
+      ],
+      "File not found": [
+        "Fichier introuvable"
+      ],
+      "Timeout": [
+        "Délai dépassé"
+      ],
+      "No AI directives": [
+        "Aucune directive IA"
+      ],
+      "Analyzed at": [
+        "Analysé le"
+      ],
+      "Rate limited": [
+        "Limite de requêtes atteinte"
+      ],
+      "Server error": [
+        "Erreur serveur"
+      ],
+      "Found": [
+        "Trouvé"
+      ],
+      "Unknown status": [
+        "Statut inconnu"
+      ],
+      "Access blocked": [
+        "Accès bloqué"
+      ],
+      "Not found": [
+        "Non trouvé"
+      ],
+      "Analyzing...": [
+        "Analyse en cours..."
+      ],
+      "Re-analyze": [
+        "Réanalyser"
+      ],
+      "Domain not found": [
+        "Domaine introuvable"
+      ],
+      "File found": [
+        "Fichier trouvé"
+      ],
+      "SSL error": [
+        "Erreur SSL"
+      ],
+      "Analyze": [
+        "Analyser"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "en_US"
+      },
+      "with no visits": [
+        "with no visits"
+      ],
+      "bots with visits": [
+        "bots with visits"
+      ]
+    }
+  }
+}

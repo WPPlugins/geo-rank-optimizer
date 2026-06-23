@@ -1,0 +1,2836 @@
+# Translation file for GEO Optimizer - English (United States)
+# Copyright (C) 2025 GEO Optimizer
+# This file is distributed under the same license as the GEO Optimizer package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: GEO Optimizer 1.0.84\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-19 09:00+0000\n"
+"PO-Revision-Date: 2026-02-19 09:00+0000\n"
+"Last-Translator: GEO Optimizer Team\n"
+"Language-Team: English (United States)\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: GEO Optimizer Translation Script\n"
+
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the GEO Optimizer
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:184
+#, fuzzy
+msgid "Multiple H1 detected"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:184
+msgid "Keep only one H1 per page for clear hierarchy"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:210
+msgid "Paragraphs too long"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:210
+msgid "Divide into blocks of 40-100 words for better readability"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:241
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1385
+msgid "Sentences too long"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:241
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1385
+msgid "Reduce to 15-20 words per sentence"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:265
+msgid "Add structured lists"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:265
+msgid "Use bullets or numbering to highlight key points"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:332
+msgid "High keyword density"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:332
+msgid "Reduce repetitions to avoid keyword stuffing penalties"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:448
+msgid "Meta description missing"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:448
+msgid "Add a description of 150-160 characters"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:817
+msgid "Add internal links"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:817
+msgid "Link to other relevant content on your site"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:897
+msgid "Opening paragraph too long"
+msgstr "Opening paragraph too long"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:897
+msgid "Reduce the first paragraph to 40-80 words"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:901
+msgid "Opening paragraph too short"
+msgstr "Opening paragraph too short"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:901
+msgid "Expand the first paragraph to 40-80 words"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:903
+msgid "Opening paragraph missing"
+msgstr "Opening paragraph missing"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:903
+msgid "Add a direct answer of 40-80 words at the beginning"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:937
+msgid "Low answer density"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:937
+msgid "Add more definitions and direct answers to the text"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:960
+msgid "Opening paragraph has too many sentences"
+msgstr "Opening paragraph has too many sentences"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:960
+msgid "Reduce to 1-3 objective sentences"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1383
+msgid "Inappropriate heading hierarchy"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1383
+msgid "Organize H1, H2, H3 in hierarchical order"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1384
+msgid "Paragraphs outside ideal size"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1384
+msgid "Adjust to 40-100 words per paragraph"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1386
+msgid "Structured lists are missing"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1386
+msgid "Add bullets or numbering to highlight points"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1387
+msgid "No code blocks or quotes"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1387
+msgid "Consider adding code examples"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1390
+msgid "Inadequate keyword density"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1390
+#, php-format
+msgid "Ajuste para 1-2% de densidade"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1391
+msgid "Low vocabulary richness"
+msgstr "Low vocabulary richness"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1391
+msgid "Use a varied and rich vocabulary"
+msgstr "Use a varied and rich vocabulary"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1392
+msgid "Few named entities"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1392
+msgid "Mention relevant people, places, and organizations"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1393
+msgid "Low textual cohesion"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1393
+msgid "Add connectives and transitions between paragraphs"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1394
+msgid "Superficial Topic Coverage"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1394
+msgid "Deepen the analysis and add more details"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1397
+msgid "Inadequate SEO title"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1397
+msgid "Adjust to 50-60 characters with keyword"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1398
+msgid "Meta description missing or too short"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1398
+msgid "Write 150-160 descriptive characters"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1399
+msgid "Schema Markup not configured"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1399
+msgid "Add JSON-LD structured data"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1400
+msgid "Missing Open Graph tags"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1400
+msgid "Configure for better social sharing"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1401
+msgid "URL not optimized"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1401
+msgid "Use a short and descriptive slug"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1404
+msgid "Text difficult to read"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1404
+msgid "Simplify language for greater accessibility"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1405
+msgid "Excessive Passive Voice"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1405
+msgid "Prefer active voice for more clarity"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1406
+msgid "Excessive word repetition"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1406
+msgid "Vary the vocabulary used"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1407
+msgid "Few transition words"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1407
+msgid "Use connectors like \"therefore\", \"in addition\""
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1408
+msgid "Too many complex words"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1408
+msgid "Replace with simpler terms"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1411
+msgid "Weak Introduction"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1411
+msgid "Start with an attention-grabbing hook"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1412
+msgid "Missing or weak conclusion"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1412
+msgid "Finish with a summary and call-to-action"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1413
+msgid "Few internal links"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1413
+msgid "Add 3-5 links to other content"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1414
+msgid "No external links"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1414
+msgid "Cite reliable external sources"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1415
+msgid "Practical examples are missing"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1415
+msgid "Illustrate concepts with real-world cases"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1418
+msgid "Opening sentence is not a definition"
+msgstr "Opening sentence is not a definition"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1418
+msgid "Start by answering the main question"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1419
+msgid "No FAQ structure"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1419
+msgid "Add frequently asked questions and answers"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1420
+msgid "Missing definitions"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1420
+msgid "Define important terms clearly"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1421
+msgid "No step-by-step instructions"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1421
+msgid "Add numbered guide when applicable"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1422
+msgid "No summary or TL;DR"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1422
+msgid "Add a summary at the beginning or end"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1425
+msgid "Images without alt text"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1425
+msgid "Describe each image for accessibility"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1426
+msgid "No embedded videos"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1426
+msgid "Consider adding video content"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1427
+msgid "Poorly formatted code"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1427
+msgid "Use code blocks with syntax highlight"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1428
+msgid "Data without tables"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1428
+msgid "Organize comparative data in tables"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1429
+msgid "Non-featured Snippets"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1429
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1502
+msgid "Use blockquotes for citations"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1432
+msgid "Incomplete author information"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1432
+msgid "Add author bio and credentials"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1433
+msgid "Missing publication date"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1433
+msgid "Show when the content was published"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1434
+msgid "Outdated Content"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1434
+msgid "Review and update information periodically"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1435
+msgid "Uncited sources"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1435
+msgid "Reference reliable sources"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1436
+msgid "Legal notices missing"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1436
+msgid "Add disclaimers when necessary"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1440
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1513
+#, php-format
+msgid "Improve the %s criterion"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1440
+msgid "Optimize this aspect of the content"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1456
+msgid "Improve title hierarchy (H1, H2, H3)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1457
+msgid "Adjust paragraph size (40-100 words)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1458
+msgid "Reduce sentence length (15-20 words)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1459
+msgid "Add structured lists to the content"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1460
+msgid "Consider adding code blocks or quotes"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1463
+msgid "Optimize keyword density (1-2%)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1464
+msgid "Enrich the vocabulary used in the content"
+msgstr "Enrich the vocabulary used in the content"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1465
+msgid "Mention relevant named entities"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1466
+msgid "Add more connectives and transitions"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1467
+msgid "Deepen the topic coverage"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1470
+msgid "Optimize the title (50-60 characters)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1471
+msgid "Add meta description (150-160 characters)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1472
+msgid "Configure Schema Markup (JSON-LD)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1473
+msgid "Configure Open Graph tags"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1474
+msgid "Optimize the URL slug"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1477
+msgid "Simplify the text for better readability"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1478
+msgid "Use more active voice in sentences"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1479
+msgid "Vary the vocabulary to avoid repetition"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1480
+msgid "Add more transition words"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1481
+msgid "Replace complex words with simple ones"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1484
+msgid "Improve the content introduction"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1485
+msgid "Add a clear conclusion"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1486
+msgid "Add internal links (3-5 recommended)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1487
+msgid "Add links to external sources"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1488
+msgid "Include practical examples"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1491
+msgid ""
+"Begin the first sentence with a definition pattern: \"[Topic] is/means "
+"[explanation]\" so AIs can extract your answer as a featured snippet"
+msgstr ""
+"Begin the first sentence with a definition pattern: \"[Topic] is/means "
+"[explanation]\" so AIs can extract your answer as a featured snippet"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1492
+msgid "Add frequently asked questions (FAQ)"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1493
+msgid "Include clear definitions of the terms"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1494
+msgid "Add step-by-step instructions"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1495
+msgid "Include a summary or TL;DR"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1498
+msgid "Add alt text to all images"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1499
+msgid "Consider embedding relevant videos"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1500
+msgid "Format code blocks correctly"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1501
+msgid "Use tables for structured data"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1505
+msgid "Complete the author information"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1506
+msgid "Check the publication date"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1507
+msgid "Update content regularly"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1508
+msgid "Cite reliable sources"
+msgstr ""
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php:1509
+msgid "Add warnings when necessary"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:83 includes/Admin/GeoIaWpAdmin.php:84
+#: includes/Admin/GeoIaWpAdmin.php:125 includes/Admin/GeoIaWpAdmin.php:279
+msgid "GEO Optimizer"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:111
+msgid "Error processing request"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:112
+msgid "Post analyzed successfully!"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:113
+msgid "Loading..."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:136
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/Admin/GeoIaWpAdmin.php:139
+msgid "Diagnostics"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:142
+msgid "Settings"
+msgstr "Settings"
+
+#: includes/Admin/GeoIaWpAdmin.php:164
+msgid "Use Manus AI"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:195
+msgid "GEO Optimizer - Diagnosis"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:218
+msgid "GEO Optimizer - Overview"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:234
+msgid "GEO Optimizer Score"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:256
+#: templates/admin/widget-dashboard.php:105
+msgid "Not analyzed"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:291 includes/Admin/GeoIaWpAdmin.php:322
+#: includes/Admin/GeoIaWpAdmin.php:338 includes/Admin/GeoIaWpAdmin.php:377
+#: includes/Admin/GeoIaWpAdmin.php:418 includes/Admin/GeoIaWpAdmin.php:437
+msgid "Permission denied"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:297 includes/Admin/GeoIaWpAdmin.php:443
+msgid "Invalid post"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:311 includes/Api/GeoIaWpRestApi.php:123
+msgid "Error analyzing post"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:344 includes/Admin/GeoIaWpAdmin.php:383
+msgid "Invalid file"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:364
+msgid "File generated successfully"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:366
+msgid "Error generating file"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:395 includes/Admin/GeoIaWpAdmin.php:405
+msgid "File deleted successfully"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:397 includes/Admin/GeoIaWpAdmin.php:407
+msgid "Error deleting file"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:427 includes/Api/GeoIaWpRestApi.php:256
+msgid "Settings saved successfully"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:454
+msgid "No analysis found for this post"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:522
+msgid "Security error. Reload the page."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:527 includes/Admin/GeoIaWpAdmin.php:576
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:553
+msgid "All analyses have been successfully deleted!"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:557
+msgid "Error deleting analyses."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:568
+msgid "Security error. Please reload the page."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:584
+msgid "Robots manager class not found."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:597
+msgid "The root directory is not writable. Please check file permissions."
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:614
+msgid "robots.txt file updated successfully!"
+msgstr ""
+
+#: includes/Admin/GeoIaWpAdmin.php:619
+msgid "An error occurred: "
+msgstr ""
+
+#: includes/Core/GeoIaWpCore.php:181
+msgid "Analyzing..."
+msgstr ""
+
+#: includes/Core/GeoIaWpCore.php:182
+msgid "Analysis complete"
+msgstr ""
+
+#: includes/Core/GeoIaWpCore.php:183
+msgid "Error analyzing"
+msgstr ""
+
+#: includes/Core/GeoIaWpCore.php:251
+msgid "GEO: Analyze Now"
+msgstr ""
+
+#: includes/Core/GeoIaWpCore.php:321
+#, php-format
+msgid "%d post(s) analyzed successfully!"
+msgstr ""
+
+#: includes/Meta/GeoIaWpMetaHandler.php:61
+msgid "AI optimization score"
+msgstr ""
+
+#: includes/Meta/GeoIaWpMetaHandler.php:73
+msgid "Complete optimization analysis"
+msgstr ""
+
+#: includes/Meta/GeoIaWpMetaHandler.php:84
+msgid "Optimization recommendations"
+msgstr ""
+
+#: includes/Meta/GeoIaWpMetaHandler.php:95
+msgid "Last analysis date"
+msgstr ""
+
+#: includes/Api/GeoIaWpRestApi.php:144
+msgid "Post not analyzed"
+msgstr ""
+
+#: includes/Api/GeoIaWpRestApi.php:241
+msgid "Invalid Settings"
+msgstr ""
+
+#: includes/Helpers/GeoIaWpHelpers.php:94
+#: templates/admin/widget-dashboard.php:73
+msgid "Excellent"
+msgstr ""
+
+#: includes/Helpers/GeoIaWpHelpers.php:96
+#: templates/admin/widget-dashboard.php:79
+msgid "Good"
+msgstr ""
+
+#: includes/Helpers/GeoIaWpHelpers.php:98
+#: templates/admin/widget-dashboard.php:85
+msgid "Needs Improvement"
+msgstr ""
+
+#: includes/Generators/GeoOptimizerLlmFullGenerator.php:27
+msgid "No content available to generate llm-full.txt"
+msgstr ""
+
+#: includes/Generators/GeoOptimizerLlmFullGenerator.php:35
+msgid "WordPress root directory is not writable. Check permissions."
+msgstr ""
+
+#: includes/Generators/GeoOptimizerLlmFullGenerator.php:42
+msgid "Failed to write llm-full.txt file. Check file permissions."
+msgstr ""
+
+#: includes/Generators/GeoOptimizerLlmFullGenerator.php:56
+msgid "llm-full.txt file generated successfully!"
+msgstr ""
+
+#: includes/Robots/GeoIaWpRobotsManager.php:110
+msgid "Failed to read robots.txt file"
+msgstr ""
+
+#: includes/Robots/GeoIaWpRobotsManager.php:128
+msgid "Failed to write to robots.txt file. Check directory permissions."
+msgstr ""
+
+#: includes/Robots/GeoIaWpRobotsManager.php:136
+msgid "File was written but verification failed."
+msgstr ""
+
+#: includes/Robots/GeoIaWpRobotsManager.php:166
+msgid "Failed to create robots.txt file"
+msgstr ""
+
+#: templates/admin/diagnostico.php:17
+msgid "Content Structural Analysis"
+msgstr ""
+
+#: templates/admin/diagnostico.php:20
+msgid "Title Hierarchy"
+msgstr ""
+
+#: templates/admin/diagnostico.php:21
+msgid "Validation of H1, H2, H3 (logical sequence)"
+msgstr ""
+
+#: templates/admin/diagnostico.php:22
+msgid "Presence, order, quantity"
+msgstr ""
+
+#: templates/admin/diagnostico.php:23
+msgid "Clear semantic structure"
+msgstr ""
+
+#: templates/admin/diagnostico.php:26
+msgid "Paragraph Density"
+msgstr ""
+
+#: templates/admin/diagnostico.php:27
+msgid "Average Paragraph Length"
+msgstr ""
+
+#: templates/admin/diagnostico.php:28
+msgid "40-100 words/paragraph"
+msgstr ""
+
+#: templates/admin/diagnostico.php:29
+msgid "Readability and comprehension"
+msgstr ""
+
+#: templates/admin/diagnostico.php:32
+msgid "Sentence Length"
+msgstr ""
+
+#: templates/admin/diagnostico.php:33
+msgid "Average words per sentence"
+msgstr ""
+
+#: templates/admin/diagnostico.php:34
+msgid "15-20 ideal words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:35
+msgid "Clarity and Processing"
+msgstr ""
+
+#: templates/admin/diagnostico.php:38
+msgid "Lists and Enumerations"
+msgstr ""
+
+#: templates/admin/diagnostico.php:39
+msgid "Presence of structured lists"
+msgstr ""
+
+#: templates/admin/diagnostico.php:40
+#, php-format
+msgid "% of content"
+msgstr ""
+
+#: templates/admin/diagnostico.php:41
+msgid "Information Extraction"
+msgstr ""
+
+#: templates/admin/diagnostico.php:44
+msgid "Code/Block Ratio"
+msgstr ""
+
+#: templates/admin/diagnostico.php:45
+msgid "Presence of code blocks, quotes"
+msgstr ""
+
+#: templates/admin/diagnostico.php:46
+msgid "Identification and Validation"
+msgstr ""
+
+#: templates/admin/diagnostico.php:47
+msgid "Technical Context"
+msgstr ""
+
+#: templates/admin/diagnostico.php:53
+msgid "Semantic and Context Analysis"
+msgstr ""
+
+#: templates/admin/diagnostico.php:56
+msgid "Main Keyword"
+msgstr ""
+
+#: templates/admin/diagnostico.php:57
+msgid "Keyword presence and frequency"
+msgstr ""
+
+#: templates/admin/diagnostico.php:58
+msgid "Density 1-2%"
+msgstr ""
+
+#: templates/admin/diagnostico.php:59
+msgid "Thematic relevance"
+msgstr ""
+
+#: templates/admin/diagnostico.php:62
+msgid "Vocabulary Richness"
+msgstr "Vocabulary Richness"
+
+#: templates/admin/diagnostico.php:63
+msgid "Synonyms and related terms"
+msgstr ""
+
+#: templates/admin/diagnostico.php:64
+msgid "Number of variations"
+msgstr ""
+
+#: templates/admin/diagnostico.php:65
+msgid "Contextual Comprehension"
+msgstr ""
+
+#: templates/admin/diagnostico.php:68
+msgid "Named Entities"
+msgstr ""
+
+#: templates/admin/diagnostico.php:69
+msgid "People, places, organizations mentioned"
+msgstr ""
+
+#: templates/admin/diagnostico.php:70
+msgid "NER Identification"
+msgstr ""
+
+#: templates/admin/diagnostico.php:71
+msgid "Factual Context"
+msgstr ""
+
+#: templates/admin/diagnostico.php:74
+msgid "Textual Cohesion"
+msgstr ""
+
+#: templates/admin/diagnostico.php:75
+msgid "Connectives and transitions between ideas"
+msgstr ""
+
+#: templates/admin/diagnostico.php:76
+msgid "Presence of connectives"
+msgstr ""
+
+#: templates/admin/diagnostico.php:77
+msgid "Logical flow"
+msgstr ""
+
+#: templates/admin/diagnostico.php:80
+msgid "Topic Depth"
+msgstr ""
+
+#: templates/admin/diagnostico.php:81
+msgid "Complete Topic Coverage"
+msgstr ""
+
+#: templates/admin/diagnostico.php:82
+msgid "Subtopics covered"
+msgstr ""
+
+#: templates/admin/diagnostico.php:83
+msgid "Topic authority"
+msgstr ""
+
+#: templates/admin/diagnostico.php:89
+msgid "Technical SEO"
+msgstr ""
+
+#: templates/admin/diagnostico.php:92
+msgid "Meta Title"
+msgstr ""
+
+#: templates/admin/diagnostico.php:93
+msgid "Title optimized for search"
+msgstr ""
+
+#: templates/admin/diagnostico.php:94
+msgid "50-60 characters"
+msgstr ""
+
+#: templates/admin/diagnostico.php:95
+msgid "Proper Indexing"
+msgstr ""
+
+#: templates/admin/diagnostico.php:98
+msgid "Meta Description"
+msgstr ""
+
+#: templates/admin/diagnostico.php:99
+msgid "Summary description of the content"
+msgstr ""
+
+#: templates/admin/diagnostico.php:100
+msgid "150-160 characters"
+msgstr ""
+
+#: templates/admin/diagnostico.php:101
+msgid "CTR and relevance"
+msgstr ""
+
+#: templates/admin/diagnostico.php:104
+msgid "Schema Markup"
+msgstr ""
+
+#: templates/admin/diagnostico.php:105
+msgid "JSON-LD Structured Data"
+msgstr ""
+
+#: templates/admin/diagnostico.php:106
+msgid "Article, FAQPage, HowTo"
+msgstr ""
+
+#: templates/admin/diagnostico.php:107
+msgid "Rich snippets"
+msgstr ""
+
+#: templates/admin/diagnostico.php:110
+msgid "Open Graph"
+msgstr ""
+
+#: templates/admin/diagnostico.php:111
+msgid "Social media tags"
+msgstr ""
+
+#: templates/admin/diagnostico.php:112
+msgid "og:title, og:description, og:image"
+msgstr ""
+
+#: templates/admin/diagnostico.php:113
+msgid "Social Sharing"
+msgstr ""
+
+#: templates/admin/diagnostico.php:116
+msgid "Canonical URL"
+msgstr ""
+
+#: templates/admin/diagnostico.php:117
+msgid "Preferred URL defined"
+msgstr ""
+
+#: templates/admin/diagnostico.php:118
+msgid "Presence and validity"
+msgstr ""
+
+#: templates/admin/diagnostico.php:119
+msgid "Avoid duplication"
+msgstr ""
+
+#: templates/admin/diagnostico.php:125 templates/admin/diagnostico.php:129
+msgid "Readability"
+msgstr ""
+
+#: templates/admin/diagnostico.php:128
+msgid "Flesch-Kincaid Index"
+msgstr ""
+
+#: templates/admin/diagnostico.php:130
+msgid "Ideal score 60-70"
+msgstr ""
+
+#: templates/admin/diagnostico.php:131
+msgid "Content Accessibility"
+msgstr ""
+
+#: templates/admin/diagnostico.php:134
+msgid "Active Voice"
+msgstr ""
+
+#: templates/admin/diagnostico.php:135
+msgid "Use of active vs passive voice"
+msgstr ""
+
+#: templates/admin/diagnostico.php:136
+msgid "80%+ active voice"
+msgstr ""
+
+#: templates/admin/diagnostico.php:137
+msgid "Clarity and Engagement"
+msgstr ""
+
+#: templates/admin/diagnostico.php:140
+msgid "Word Repetition"
+msgstr ""
+
+#: templates/admin/diagnostico.php:141
+msgid "Avoid excessive repetition"
+msgstr ""
+
+#: templates/admin/diagnostico.php:142
+msgid "Vocabulary variation"
+msgstr ""
+
+#: templates/admin/diagnostico.php:143
+msgid "Text quality"
+msgstr ""
+
+#: templates/admin/diagnostico.php:146
+msgid "Transition Words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:147
+msgid "Connectors between paragraphs"
+msgstr ""
+
+#: templates/admin/diagnostico.php:148
+msgid "30%+ of sentences"
+msgstr ""
+
+#: templates/admin/diagnostico.php:149
+msgid "Reading Fluency"
+msgstr ""
+
+#: templates/admin/diagnostico.php:152
+msgid "Complex Words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:153
+msgid "Use of simple vocabulary"
+msgstr ""
+
+#: templates/admin/diagnostico.php:154
+#, php-format
+msgid "< 10% complex words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:155
+msgid "Universal Comprehension"
+msgstr ""
+
+#: templates/admin/diagnostico.php:161
+msgid "Context and Depth"
+msgstr ""
+
+#: templates/admin/diagnostico.php:164
+msgid "Clear Introduction"
+msgstr ""
+
+#: templates/admin/diagnostico.php:165
+msgid "First paragraph contextualizes the topic"
+msgstr ""
+
+#: templates/admin/diagnostico.php:166
+msgid "Presence of hook and thesis"
+msgstr ""
+
+#: templates/admin/diagnostico.php:167
+msgid "Initial Engagement"
+msgstr ""
+
+#: templates/admin/diagnostico.php:170
+msgid "Defined Conclusion"
+msgstr ""
+
+#: templates/admin/diagnostico.php:171
+msgid "Closing with summary or CTA"
+msgstr ""
+
+#: templates/admin/diagnostico.php:172
+msgid "Presence of synthesis"
+msgstr ""
+
+#: templates/admin/diagnostico.php:173
+msgid "Information retention"
+msgstr ""
+
+#: templates/admin/diagnostico.php:176
+msgid "Internal Links"
+msgstr ""
+
+#: templates/admin/diagnostico.php:177
+msgid "References to other site content"
+msgstr ""
+
+#: templates/admin/diagnostico.php:178
+msgid "3-5 internal links"
+msgstr ""
+
+#: templates/admin/diagnostico.php:179
+msgid "Navigation and authority"
+msgstr ""
+
+#: templates/admin/diagnostico.php:182
+msgid "External Links"
+msgstr ""
+
+#: templates/admin/diagnostico.php:183
+msgid "References to reliable external sources"
+msgstr ""
+
+#: templates/admin/diagnostico.php:184
+msgid "2-3 external links"
+msgstr ""
+
+#: templates/admin/diagnostico.php:185
+msgid "Credibility"
+msgstr ""
+
+#: templates/admin/diagnostico.php:188
+msgid "Practical Examples"
+msgstr ""
+
+#: templates/admin/diagnostico.php:189
+msgid "Use cases and demonstrations"
+msgstr ""
+
+#: templates/admin/diagnostico.php:190
+msgid "Presence of examples"
+msgstr ""
+
+#: templates/admin/diagnostico.php:191
+msgid "Applied Comprehension"
+msgstr ""
+
+#: templates/admin/diagnostico.php:197
+msgid "Generative Search Optimization"
+msgstr ""
+
+#: templates/admin/diagnostico.php:200
+msgid "Opening Length"
+msgstr "Opening Length"
+
+#: templates/admin/diagnostico.php:201
+msgid "First paragraph has the ideal extraction window (40-80 words)"
+msgstr "First paragraph has the ideal extraction window (40-80 words)"
+
+#: templates/admin/diagnostico.php:202
+msgid "40-80 initial words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:203
+msgid "Citation in ChatGPT/Perplexity"
+msgstr ""
+
+#: templates/admin/diagnostico.php:206
+msgid "Answer Nugget Density"
+msgstr ""
+
+#: templates/admin/diagnostico.php:207
+msgid "Density of direct answers in the content"
+msgstr ""
+
+#: templates/admin/diagnostico.php:208
+msgid "Minimum 6 answers/1000 words"
+msgstr ""
+
+#: templates/admin/diagnostico.php:209
+msgid "Multiple AI citations"
+msgstr ""
+
+#: templates/admin/diagnostico.php:212
+msgid "Answer Clarity"
+msgstr ""
+
+#: templates/admin/diagnostico.php:213
+msgid "Answers in 1-3 objective sentences"
+msgstr ""
+
+#: templates/admin/diagnostico.php:214
+msgid "1-3 sentences per answer"
+msgstr ""
+
+#: templates/admin/diagnostico.php:215
+msgid "Accurate Extraction by AI"
+msgstr ""
+
+#: templates/admin/diagnostico.php:218
+msgid "Opening Definition Pattern"
+msgstr "Opening Definition Pattern"
+
+#: templates/admin/diagnostico.php:219
+msgid "First sentence uses a definition pattern: \"[Topic] is/means...\""
+msgstr "First sentence uses a definition pattern: \"[Topic] is/means...\""
+
+#: templates/admin/diagnostico.php:220
+msgid "Presence of objective answer"
+msgstr ""
+
+#: templates/admin/diagnostico.php:221
+msgid "Featured snippet"
+msgstr ""
+
+#: templates/admin/diagnostico.php:224
+msgid "FAQ Structure"
+msgstr ""
+
+#: templates/admin/diagnostico.php:225
+msgid "Formatted questions and answers"
+msgstr ""
+
+#: templates/admin/diagnostico.php:226
+msgid "Q&A presence"
+msgstr ""
+
+#: templates/admin/diagnostico.php:227
+msgid "People Also Ask"
+msgstr ""
+
+#: templates/admin/diagnostico.php:230
+msgid "Clear Definitions"
+msgstr ""
+
+#: templates/admin/diagnostico.php:231
+msgid "Terms defined explicitly"
+msgstr ""
+
+#: templates/admin/diagnostico.php:232
+msgid "Presence of \"is/are\""
+msgstr ""
+
+#: templates/admin/diagnostico.php:233
+msgid "Knowledge Panel"
+msgstr ""
+
+#: templates/admin/diagnostico.php:236
+msgid "Step by Step"
+msgstr ""
+
+#: templates/admin/diagnostico.php:237
+msgid "Numbered instructions"
+msgstr ""
+
+#: templates/admin/diagnostico.php:238
+msgid "Presence of ordered lists"
+msgstr ""
+
+#: templates/admin/diagnostico.php:239
+msgid "How-to Snippets"
+msgstr ""
+
+#: templates/admin/diagnostico.php:242
+msgid "Summary/TL;DR"
+msgstr ""
+
+#: templates/admin/diagnostico.php:243
+msgid "Content summary"
+msgstr ""
+
+#: templates/admin/diagnostico.php:244
+msgid "Presence of summary"
+msgstr ""
+
+#: templates/admin/diagnostico.php:245
+msgid "AI Citation"
+msgstr ""
+
+#: templates/admin/diagnostico.php:251
+msgid "Technical Formatting"
+msgstr ""
+
+#: templates/admin/diagnostico.php:254
+msgid "Optimized Images"
+msgstr ""
+
+#: templates/admin/diagnostico.php:255
+msgid "Alt text, title, compression"
+msgstr ""
+
+#: templates/admin/diagnostico.php:256
+msgid "100% with alt text"
+msgstr ""
+
+#: templates/admin/diagnostico.php:257
+msgid "Accessibility and SEO"
+msgstr ""
+
+#: templates/admin/diagnostico.php:260
+msgid "Embedded Videos"
+msgstr ""
+
+#: templates/admin/diagnostico.php:261
+msgid "Embed with transcription"
+msgstr ""
+
+#: templates/admin/diagnostico.php:262
+msgid "Presence of transcription"
+msgstr ""
+
+#: templates/admin/diagnostico.php:263
+msgid "Multimedia Engagement"
+msgstr ""
+
+#: templates/admin/diagnostico.php:266
+msgid "Code Formatting"
+msgstr ""
+
+#: templates/admin/diagnostico.php:267
+msgid "Syntax highlighting"
+msgstr ""
+
+#: templates/admin/diagnostico.php:268
+msgid "Use of <pre><code>"
+msgstr ""
+
+#: templates/admin/diagnostico.php:269
+msgid "Technical Readability"
+msgstr ""
+
+#: templates/admin/diagnostico.php:272
+msgid "Structured Tables"
+msgstr ""
+
+#: templates/admin/diagnostico.php:273
+msgid "Tabular data with headers"
+msgstr ""
+
+#: templates/admin/diagnostico.php:274
+msgid "Use of <th> and <td>"
+msgstr ""
+
+#: templates/admin/diagnostico.php:275
+msgid "Data Extraction"
+msgstr ""
+
+#: templates/admin/diagnostico.php:278
+msgid "Blockquotes"
+msgstr ""
+
+#: templates/admin/diagnostico.php:279
+msgid "Featured Snippets"
+msgstr ""
+
+#: templates/admin/diagnostico.php:280
+msgid "Correct formatting"
+msgstr ""
+
+#: templates/admin/diagnostico.php:281
+msgid "Idea attribution"
+msgstr ""
+
+#: templates/admin/diagnostico.php:287
+msgid "Authority and Trustworthiness"
+msgstr ""
+
+#: templates/admin/diagnostico.php:290
+msgid "Author Identified"
+msgstr ""
+
+#: templates/admin/diagnostico.php:291
+msgid "Visible author information"
+msgstr ""
+
+#: templates/admin/diagnostico.php:292
+msgid "Author bio"
+msgstr ""
+
+#: templates/admin/diagnostico.php:293
+msgid "E-E-A-T (Experience)"
+msgstr ""
+
+#: templates/admin/diagnostico.php:296
+msgid "Publication Date"
+msgstr ""
+
+#: templates/admin/diagnostico.php:297
+msgid "Clear and accessible date"
+msgstr ""
+
+#: templates/admin/diagnostico.php:298
+msgid "ISO 8601 format"
+msgstr ""
+
+#: templates/admin/diagnostico.php:299
+msgid "Topicality"
+msgstr ""
+
+#: templates/admin/diagnostico.php:302
+msgid "Last Update"
+msgstr ""
+
+#: templates/admin/diagnostico.php:303
+msgid "Visible modification date"
+msgstr ""
+
+#: templates/admin/diagnostico.php:304
+msgid "Recency"
+msgstr ""
+
+#: templates/admin/diagnostico.php:305
+msgid "Temporal relevance"
+msgstr ""
+
+#: templates/admin/diagnostico.php:308
+msgid "Cited Sources"
+msgstr ""
+
+#: templates/admin/diagnostico.php:309
+msgid "References to reliable sources"
+msgstr ""
+
+#: templates/admin/diagnostico.php:310
+msgid "Quantity and quality"
+msgstr ""
+
+#: templates/admin/diagnostico.php:311
+msgid "Reliability"
+msgstr ""
+
+#: templates/admin/diagnostico.php:314
+msgid "Disclaimers/Warnings"
+msgstr ""
+
+#: templates/admin/diagnostico.php:315
+msgid "Legal notices when necessary"
+msgstr ""
+
+#: templates/admin/diagnostico.php:316
+msgid "Appropriate presence"
+msgstr ""
+
+#: templates/admin/diagnostico.php:317
+msgid "Responsibility"
+msgstr ""
+
+#: templates/admin/diagnostico.php:326
+msgid "Post Diagnostics"
+msgstr ""
+
+#: templates/admin/diagnostico.php:327
+msgid ""
+"Select a post to view detailed analysis with all AI optimization criteria"
+msgstr ""
+
+#: templates/admin/diagnostico.php:335
+msgid "Filter by Status:"
+msgstr ""
+
+#: templates/admin/diagnostico.php:338
+msgid "All posts"
+msgstr ""
+
+#: templates/admin/diagnostico.php:339
+msgid "Analyzed"
+msgstr ""
+
+#: templates/admin/diagnostico.php:340 templates/admin/dashboard.php:54
+msgid "Not Analyzed"
+msgstr ""
+
+#: templates/admin/diagnostico.php:346
+msgid "Select Post:"
+msgstr ""
+
+#: templates/admin/diagnostico.php:349
+msgid "Choose a post..."
+msgstr ""
+
+#: templates/admin/diagnostico.php:379
+msgid "Overall Score"
+msgstr ""
+
+#: templates/admin/diagnostico.php:394
+msgid "Diagnostic Criteria for AI Optimization"
+msgstr ""
+
+#: templates/admin/diagnostico.php:402
+msgid "Criterion"
+msgstr ""
+
+#: templates/admin/diagnostico.php:403
+msgid "Description"
+msgstr ""
+
+#: templates/admin/diagnostico.php:404
+msgid "Metric"
+msgstr ""
+
+#: templates/admin/diagnostico.php:405
+msgid "Impact for AI"
+msgstr ""
+
+#: templates/admin/diagnostico.php:406
+msgid "Score"
+msgstr ""
+
+#: templates/admin/diagnostico.php:430
+msgid "Recommendations"
+msgstr ""
+
+#: templates/admin/diagnostico.php:434 templates/admin/diagnostico.php:452
+msgid "Reviews"
+msgstr ""
+
+#: templates/admin/diagnostico.php:438 templates/admin/diagnostico.php:462
+msgid "Important"
+msgstr ""
+
+#: templates/admin/diagnostico.php:442 templates/admin/diagnostico.php:472
+msgid "Suggestions"
+msgstr ""
+
+#: templates/admin/diagnostico.php:484 templates/admin/metabox-score.php:64
+msgid "Analyze Again"
+msgstr ""
+
+#: templates/admin/diagnostico.php:491
+msgid "Loading analysis..."
+msgstr ""
+
+#: templates/admin/diagnostico.php:581
+msgid "See Recommendations"
+msgstr ""
+
+#: templates/admin/widget-dashboard.php:60 templates/admin/dashboard.php:43
+msgid "Analyzed Posts"
+msgstr ""
+
+#: templates/admin/widget-dashboard.php:65 templates/admin/dashboard.php:65
+msgid "Average Score"
+msgstr ""
+
+#: templates/admin/widget-dashboard.php:92
+msgid "Latest Analyses"
+msgstr ""
+
+#: templates/admin/widget-dashboard.php:116
+msgid "Access Dashboard"
+msgstr ""
+
+#: templates/admin/metabox-score.php:30
+msgid "Last analysis: "
+msgstr ""
+
+#: templates/admin/metabox-score.php:39
+msgid "Analysis by Category"
+msgstr ""
+
+#: templates/admin/metabox-score.php:57
+msgid "This post has not been analyzed yet."
+msgstr ""
+
+#: templates/admin/metabox-score.php:64
+msgid "Analyze Now"
+msgstr ""
+
+#: templates/admin/metabox-score.php:68
+msgid "See Full Report"
+msgstr ""
+
+#: templates/admin/metabox-score.php:74
+msgid "Analyzing post..."
+msgstr ""
+
+#: templates/admin/configuracao.php:33
+msgid "GEO Optimizer Settings"
+msgstr ""
+
+#: templates/admin/configuracao.php:34
+msgid "Manage the plugin settings for AI optimization"
+msgstr ""
+
+#: templates/admin/configuracao.php:40
+msgid "File Generation for AI"
+msgstr ""
+
+#: templates/admin/configuracao.php:42
+msgid "Configure automatic file generation for better indexing by AI models."
+msgstr ""
+
+#: templates/admin/configuracao.php:48
+msgid "Generate llm-full.txt file"
+msgstr ""
+
+#: templates/admin/configuracao.php:52 templates/admin/configuracao.php:86
+#: templates/admin/configuracao.php:120
+msgid "File created"
+msgstr ""
+
+#: templates/admin/configuracao.php:58
+msgid ""
+"Complete and structured map of all important content on your site for "
+"language models."
+msgstr ""
+
+#: templates/admin/configuracao.php:59 templates/admin/configuracao.php:61
+#: templates/admin/configuracao.php:95 templates/admin/configuracao.php:129
+msgid "Last update:"
+msgstr ""
+
+#: templates/admin/configuracao.php:68 templates/admin/configuracao.php:102
+#: templates/admin/configuracao.php:136
+msgid "Generate Now"
+msgstr ""
+
+#: templates/admin/configuracao.php:73 templates/admin/configuracao.php:107
+#: templates/admin/configuracao.php:141
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/configuracao.php:82
+msgid "Generate llms.txt file"
+msgstr ""
+
+#: templates/admin/configuracao.php:92
+msgid ""
+"The llms.txt file is a standard for language models to access information "
+"from your site."
+msgstr ""
+
+#: templates/admin/configuracao.php:93 templates/admin/configuracao.php:116
+msgid "Generate ai.txt file"
+msgstr ""
+
+#: templates/admin/configuracao.php:126
+msgid ""
+"The ai.txt file contains structured information about your site for better "
+"understanding by AI models."
+msgstr ""
+
+#: templates/admin/configuracao.php:127 templates/admin/configuracao.php:150
+msgid "List LLM files in robots.txt"
+msgstr ""
+
+#: templates/admin/configuracao.php:159
+msgid "Configured"
+msgstr ""
+
+#: templates/admin/configuracao.php:164
+msgid "Not configured"
+msgstr ""
+
+#: templates/admin/configuracao.php:171
+msgid ""
+"Adds explicit permissions in robots.txt for AI crawlers to access llm-"
+"full.txt, llms.txt, and ai.txt files."
+msgstr ""
+
+#: templates/admin/configuracao.php:172 templates/admin/configuracao.php:178
+msgid "Update robots.txt"
+msgstr ""
+
+#: templates/admin/configuracao.php:186
+msgid "Schema Markup Generation (JSON-LD)"
+msgstr ""
+
+#: templates/admin/configuracao.php:188
+msgid ""
+"Configure automatic generation of Schema Markup for better understanding by "
+"AI engines."
+msgstr ""
+
+#: templates/admin/configuracao.php:196 templates/admin/configuracao.php:201
+msgid ""
+"When enabled, the plugin automatically generates Schema Markup (JSON-LD) for"
+" your posts."
+msgstr ""
+
+#: templates/admin/configuracao.php:202
+msgid "Supported schemas:"
+msgstr ""
+
+#: templates/admin/configuracao.php:214
+msgid "Open Graph Meta Tags Generation"
+msgstr ""
+
+#: templates/admin/configuracao.php:216
+msgid ""
+"Configure automatic generation of Open Graph meta tags for better social "
+"sharing and visibility in AI engines."
+msgstr ""
+
+#: templates/admin/configuracao.php:224
+msgid "Enable Open Graph Generation"
+msgstr ""
+
+#: templates/admin/configuracao.php:233
+msgid "SEO Plugin detected"
+msgstr ""
+
+#: templates/admin/configuracao.php:239
+msgid ""
+"When enabled, the plugin automatically generates Open Graph meta tags for "
+"your posts and pages."
+msgstr ""
+
+#: templates/admin/configuracao.php:243
+msgid ""
+"An SEO plugin has been detected. Disable Open Graph in the SEO plugin to "
+"avoid duplicate tags."
+msgstr ""
+
+#: templates/admin/configuracao.php:246
+msgid "Generated tags:"
+msgstr ""
+
+#: templates/admin/configuracao.php:248
+msgid "Post/page title"
+msgstr ""
+
+#: templates/admin/configuracao.php:249
+msgid "Description/summary of the content"
+msgstr ""
+
+#: templates/admin/configuracao.php:250
+msgid "Post Featured Image"
+msgstr ""
+
+#: templates/admin/configuracao.php:251
+msgid "Post's canonical URL"
+msgstr ""
+
+#: templates/admin/configuracao.php:252
+msgid "Content type (article/website)"
+msgstr ""
+
+#: templates/admin/configuracao.php:253
+msgid "Site logo/icon"
+msgstr ""
+
+#: templates/admin/configuracao.php:259
+msgid "Output example:"
+msgstr ""
+
+#: templates/admin/configuracao.php:276
+msgid "Data Management"
+msgstr ""
+
+#: templates/admin/configuracao.php:278
+msgid "Manage the analytics data stored by the plugin."
+msgstr ""
+
+#: templates/admin/configuracao.php:283 templates/admin/configuracao.php:297
+msgid "Delete All Analyses"
+msgstr ""
+
+#: templates/admin/configuracao.php:287
+msgid ""
+"This action will remove all analysis data from all posts. The posts will not"
+" be affected, only the GEO Optimizer analysis data will be removed."
+msgstr ""
+
+#: templates/admin/configuracao.php:290
+msgid "Warning: This action cannot be undone!"
+msgstr ""
+
+#: templates/admin/configuracao.php:305
+msgid "Plugin Information"
+msgstr ""
+
+#: templates/admin/configuracao.php:309
+msgid "Version:"
+msgstr ""
+
+#: templates/admin/configuracao.php:313
+msgid "Author:"
+msgstr ""
+
+#: templates/admin/configuracao.php:317
+msgid "License:"
+msgstr ""
+
+#: templates/admin/configuracao.php:327
+msgid "Save Settings"
+msgstr ""
+
+#: templates/admin/dashboard.php:32
+msgid "Total Posts"
+msgstr ""
+
+#: templates/admin/dashboard.php:74
+msgid "Score Distribution"
+msgstr ""
+
+#: templates/admin/dashboard.php:82
+msgid "Statistics"
+msgstr ""
+
+#: templates/admin/dashboard.php:86
+msgid "Excellent (80+)"
+msgstr ""
+
+#: templates/admin/dashboard.php:91
+msgid "Good (50-79)"
+msgstr ""
+
+#: templates/admin/dashboard.php:96
+msgid "Needs Improvement (<50)"
+msgstr ""
+
+msgid "Critical"
+msgstr ""
+
+msgid "points"
+msgstr ""
+
+msgid "Adjust to 1-2% density"
+msgstr ""
+
+msgid "Pro Version"
+msgstr "Pro Version"
+
+msgid "Content Structure"
+msgstr "Content Structure"
+
+msgid "Semantic Analysis"
+msgstr "Semantic Analysis"
+
+msgid "Generative Search"
+msgstr "Generative Search"
+
+msgid "Highest Score Posts"
+msgstr "Highest Score Posts"
+
+msgid "Export Dashboard as PDF"
+msgstr "Export Dashboard as PDF"
+
+msgid "PDF export is available in the Pro plan."
+msgstr "PDF export is available in the Pro plan."
+
+msgid "Upgrade to Pro"
+msgstr "Upgrade to Pro"
+
+msgid "PDF generated successfully!"
+msgstr "PDF generated successfully!"
+
+msgid "Error generating PDF."
+msgstr "Error generating PDF."
+
+msgid "Connection error. Try again."
+msgstr "Connection error. Try again."
+
+msgid "PDF export requires an active Pro license."
+msgstr "PDF export requires an active Pro license."
+
+msgid "No analyzed posts yet."
+msgstr "No analyzed posts yet."
+
+msgid "Diagnóstico de WooCommerce"
+msgstr "WooCommerce Diagnostics"
+
+msgid ""
+"Selecione um produto para ver a análise detalhada com todos os critérios de "
+"otimização para IA."
+msgstr ""
+"Select a product to view detailed analysis with all AI optimization "
+"criteria."
+
+msgid "Todos os produtos"
+msgstr "All products"
+
+msgid "Analisados / Excelente (80+)"
+msgstr "Analyzed / Excellent (80+)"
+
+msgid "Analisados / Bom (50-79)"
+msgstr "Analyzed / Good (50-79)"
+
+msgid "Analisados / Precisa Melhorar (<50)"
+msgstr "Analyzed / Needs Improvement (<60)"
+
+msgid "Não Analisados"
+msgstr "Not Analyzed"
+
+msgid "Escolha um produto..."
+msgstr "Choose a product..."
+
+msgid "Selecionar Produto:"
+msgstr "Select Product:"
+
+msgid "Não analisado"
+msgstr "Not analyzed"
+
+msgid "Analisar Novamente"
+msgstr "Analyze Again"
+
+msgid "Editar Produto"
+msgstr "Edit Product"
+
+msgid "Ver Produto"
+msgstr "View Product"
+
+msgid "Ver Recomendações"
+msgstr "See Recommendations"
+
+msgid "Critérios de Diagnóstico WooCommerce para IA"
+msgstr "WooCommerce Diagnostic Criteria for AI"
+
+msgid "Score Geral"
+msgstr "Overall Score"
+
+msgid "Recomendações"
+msgstr "Recommendations"
+
+msgid "Critério"
+msgstr "Criterion"
+
+msgid "Descrição"
+msgstr "Description"
+
+msgid "Métrica"
+msgstr "Metric"
+
+msgid "Impacto para IA"
+msgstr "Impact for AI"
+
+msgid "Score GEO Optimizer"
+msgstr "GEO Optimizer Score"
+
+msgid "Carregando análise..."
+msgstr "Loading analysis..."
+
+msgid "Nenhuma análise encontrada para este produto"
+msgstr "No analysis found for this product"
+
+msgid "GEO: Analisar Agora"
+msgstr "GEO: Analyze Now"
+
+msgid "%d produto analisado com sucesso!"
+msgstr "%d product analyzed successfully!"
+
+msgid "%d produtos analisados com sucesso!"
+msgstr "%d products analyzed successfully!"
+
+msgid "Produto atualizado com sucesso!"
+msgstr "Product updated successfully!"
+
+msgid "Produto atualizado! Re-analisando…"
+msgstr "Product updated! Re-analyzing…"
+
+msgid "Calculando o novo score…"
+msgstr "Calculating new score…"
+
+msgid "Novo score:"
+msgstr "New score:"
+
+msgid ""
+"WooCommerce não está ativo. Instale e ative o WooCommerce para usar este "
+"recurso."
+msgstr ""
+"WooCommerce is not active. Please install and activate WooCommerce to use "
+"this feature."
+
+msgid "GEO Optimizer Pro for WooCommerce requires an active license."
+msgstr "GEO Optimizer Pro for WooCommerce requires an active license."
+
+msgid "Enable Schema Markup for WooCommerce Products"
+msgstr "Enable Schema Markup for WooCommerce Products"
+
+msgid ""
+"When enabled, automatically generates Schema Markup (JSON-LD) for all "
+"WooCommerce products."
+msgstr ""
+"When enabled, automatically generates Schema Markup (JSON-LD) for all "
+"WooCommerce products."
+
+msgid "Schemas generated:"
+msgstr "Schemas generated:"
+
+msgid "Clareza do Produto"
+msgstr "Product Clarity"
+
+msgid "Especificações Técnicas"
+msgstr "Technical Specifications"
+
+msgid "Casos de Uso e Público-alvo"
+msgstr "Use Cases & Target Audience"
+
+msgid "Benefícios vs. Características"
+msgstr "Benefits vs. Features"
+
+msgid "FAQ do Produto"
+msgstr "Product FAQ"
+
+msgid "Schema Markup de Produto"
+msgstr "Product Schema Markup"
+
+msgid "Autoridade e Confiança"
+msgstr "Authority & Trust"
+
+msgid "Imagens e Mídia"
+msgstr "Images & Media"
+
+msgid "Título Descritivo"
+msgstr "Descriptive Title"
+
+msgid "Descrição Curta Completa"
+msgstr "Complete Short Description"
+
+msgid "Definição do Produto"
+msgstr "Product Definition"
+
+msgid "Sem Jargão Interno"
+msgstr "No Internal Jargon"
+
+msgid "Atributos Cadastrados"
+msgstr "Registered Attributes"
+
+msgid "Specs na Descrição"
+msgstr "Specs in Description"
+
+msgid "Tabela de Especificações"
+msgstr "Specifications Table"
+
+msgid "Dados Quantitativos"
+msgstr "Quantitative Data"
+
+msgid "Público-alvo Explícito"
+msgstr "Target Audience"
+
+msgid "Situações de Uso"
+msgstr "Usage Scenarios"
+
+msgid "Problema que Resolve"
+msgstr "Problem Solved"
+
+msgid "Limitações/Contraindicações"
+msgstr "Limitations / Contraindications"
+
+msgid "Benefícios Explícitos"
+msgstr "Explicit Benefits"
+
+msgid "Linguagem de Resultado"
+msgstr "Result-Oriented Language"
+
+msgid "Diferencial Competitivo"
+msgstr "Competitive Differentiator"
+
+msgid "Prova do Benefício"
+msgstr "Benefit Proof"
+
+msgid "Seção FAQ Presente"
+msgstr "FAQ Section"
+
+msgid "Perguntas de Compra"
+msgstr "Purchase Questions Answered"
+
+msgid "FAQ com Markup Semântico"
+msgstr "Structured FAQ Markup"
+
+msgid "Mínimo de 4 Pares Q&A"
+msgstr "Minimum FAQ Pairs (4+)"
+
+msgid "Imagem Principal"
+msgstr "Main Image"
+
+msgid "Galeria (3+ imagens)"
+msgstr "Gallery (3+ images)"
+
+msgid "Alt Text nas Imagens"
+msgstr "Alt Text on Images"
+
+msgid "Imagem de Contexto"
+msgstr "In-Use / Context Image"
+
+msgid "Reviews de Clientes"
+msgstr "Customer Reviews"
+
+msgid "Média de Avaliação"
+msgstr "Average Rating"
+
+msgid "Garantia Mencionada"
+msgstr "Warranty Mentioned"
+
+msgid "Certificações/Selos"
+msgstr "Certifications / Seals"
+
+msgid "Marca Identificável"
+msgstr "Identifiable Brand"
+
+msgid "Analyzing product…"
+msgstr "Analyzing product…"
+
+msgid "No critical recommendations"
+msgstr "No critical recommendations"
+
+msgid "No important recommendations"
+msgstr "No important recommendations"
+
+msgid "No suggestions"
+msgstr "No suggestions"
+
+msgid "FAQ do Produto (Bônus)"
+msgstr "Product FAQ (Bonus)"
+
+msgid "All Pro + WooCommerce features are ACTIVE."
+msgstr "All Pro + WooCommerce features are ACTIVE."
+
+msgid "All Pro features are ACTIVE."
+msgstr "All Pro features are ACTIVE."
+
+msgid "Generate Now — Pro + WooCommerce"
+msgstr "Generate Now — Pro + WooCommerce"
+
+msgid ""
+"Generates a structured product catalog for AI commerce agents (ACP — Agentic"
+" Commerce Protocol)."
+msgstr ""
+"Generates a structured product catalog for AI commerce agents (ACP — Agentic"
+" Commerce Protocol)."
+
+msgid ""
+"Includes: product name, URL, add-to-cart link, price, availability, SKU, "
+"brand, category, description, rating and GEO Score."
+msgstr ""
+"Includes: product name, URL, add-to-cart link, price, availability, SKU, "
+"brand, category, description, rating and GEO Score."
+
+msgid "Generate llms-shop.txt file"
+msgstr "Generate llms-shop.txt file"
+
+msgid "Available in Versão Pro"
+msgstr "Available in Pro Version"
+
+msgid "Geração automática — Versão Pro"
+msgstr "Auto-generate — Pro Version"
+
+msgid "Gerar Agora — Versão Pro + WooCommerce"
+msgstr "Generate Now — Pro Version + WooCommerce"
+
+msgid "Versão Pro + WooCommerce"
+msgstr "Pro Version + WooCommerce"
+
+msgid "Integrar IA Agora — Versão Pro"
+msgstr "Integrate AI Now — Pro Version"
+
+msgid "Geração Automática — Versão Pro"
+msgstr "Auto-generate — Pro Version"
+
+msgid ""
+"Adds explicit permissions in robots.txt for AI crawlers to access llm-"
+"full.txt, llms.txt, llms-shop.txt (WooCommerce) and ai.txt files."
+msgstr ""
+"Adds explicit permissions in robots.txt for AI crawlers to access llm-"
+"full.txt, llms.txt, llms-shop.txt (WooCommerce) and ai.txt files."
+
+msgid "On each new product"
+msgstr "On each new product"
+
+msgid "On new product"
+msgstr "On new product"
+
+msgid "On new post"
+msgstr "On new post"
+
+msgid "Generates on each new post"
+msgstr "Generates on each new post"
+
+msgid "Generates whenever a product is published"
+msgstr "Generates whenever a product is published"
+
+msgid "Regenerates the product catalog once a day"
+msgstr "Regenerates the product catalog once a day"
+
+msgid "Regenerates the product catalog once a week"
+msgstr "Regenerates the product catalog once a week"
+
+msgid "Enable Schema Markup Generation for Blog Posts"
+msgstr "Enable Schema Markup Generation for Blog Posts"
+
+msgid "Generate .well-known/agent.json"
+msgstr "Generate .well-known/agent.json"
+
+msgid ""
+"Declares your store capabilities (currency, payment methods, policies) for "
+"AI commerce agents following the ACP standard."
+msgstr ""
+"Declares your store capabilities for AI commerce agents following the ACP "
+"standard."
+
+msgid ""
+"Auto-updates when store settings change (currency, payment methods, "
+"policies)."
+msgstr "Auto-updates when store settings change."
+
+msgid "Posts Dashboard"
+msgstr "Posts Dashboard"
+
+msgid "Products Dashboard (WooCommerce)"
+msgstr "Products Dashboard (WooCommerce)"
+
+msgid "Total Products"
+msgstr "Total Products"
+
+msgid "Analyzed Products"
+msgstr "Analyzed Products"
+
+msgid "Analyzing more products to build the history."
+msgstr "Analyzing more products to build the history."
+
+msgid "Lowest Scoring Products"
+msgstr "Lowest Scoring Products"
+
+msgid "Highest Scoring Products"
+msgstr "Highest Scoring Products"
+
+msgid "No products need urgent attention."
+msgstr "No products need urgent attention."
+
+msgid "No analyzed products yet."
+msgstr "No analyzed products yet."
+
+msgid "Edit product"
+msgstr "Edit product"
+
+msgid "robots.txt is not readable. Check file permissions."
+msgstr "robots.txt is not readable. Check file permissions."
+
+msgid "robots.txt is not writable. Check file permissions."
+msgstr "robots.txt is not writable. Check file permissions."
+
+msgid "Could not read robots.txt."
+msgstr "Could not read robots.txt."
+
+msgid ""
+"Physical robots.txt detected. GEO directives are applied via WordPress "
+"filter and also written directly to the file (covers all server "
+"configurations)."
+msgstr ""
+"Physical robots.txt detected. GEO directives are applied via WordPress "
+"filter and also written directly to the file (covers all server "
+"configurations)."
+
+msgid ""
+"No physical robots.txt. WordPress generates it dynamically — GEO directives "
+"are included automatically."
+msgstr ""
+"No physical robots.txt. WordPress generates it dynamically — GEO directives "
+"are included automatically."
+
+msgid ""
+"robots.txt updated successfully! GEO directives written to the physical "
+"file."
+msgstr ""
+"robots.txt updated successfully! GEO directives written to the physical "
+"file."
+
+msgid ""
+"robots.txt configured successfully! Directives will be added automatically "
+"(no physical file needed)."
+msgstr ""
+"robots.txt configured successfully! Directives will be added automatically "
+"(no physical file needed)."
+
+msgid "Bot rules saved successfully!"
+msgstr "Bot rules saved successfully!"
+
+msgid "Permission denied."
+msgstr "Permission denied."
+
+msgid "AI Bot Access Control"
+msgstr "AI Bot Access Control"
+
+msgid "All bots at default"
+msgstr "All bots at default"
+
+msgid "%d blocked · %d explicitly allowed"
+msgstr "%d blocked · %d explicitly allowed"
+
+msgid "Bot / Crawler"
+msgstr "Bot / Crawler"
+
+msgid "Allow"
+msgstr "Allow"
+
+msgid "Block"
+msgstr "Block"
+
+msgid "Default"
+msgstr "Default"
+
+msgid "Save Bot Rules"
+msgstr "Save Bot Rules"
+
+msgid ""
+"Control which AI bots and crawlers can access your site. Rules are appended "
+"to robots.txt automatically — no file editing required. Works with Yoast, "
+"RankMath, and any other robots.txt manager."
+msgstr ""
+"Control which AI bots and crawlers can access your site. Rules are appended "
+"to robots.txt automatically — no file editing required. Works with Yoast, "
+"RankMath, and any other robots.txt manager."
+
+msgid ""
+"These rules do not apply if you use Cloudflare's robots.txt feature. In that"
+" case, configure bot blocking directly in your Cloudflare dashboard."
+msgstr ""
+"These rules do not apply if you use Cloudflare's robots.txt feature. In that"
+" case, configure bot blocking directly in your Cloudflare dashboard."
+
+msgid ""
+"If you use Cloudflare's robots.txt feature (in the Cloudflare dashboard), it"
+" will override this file entirely — rules configured here will have no "
+"effect. In that case, configure bot access directly in your Cloudflare "
+"panel."
+msgstr ""
+"If you use Cloudflare's robots.txt feature (in the Cloudflare dashboard), it"
+" will override this file entirely — rules configured here will have no "
+"effect. In that case, configure bot access directly in your Cloudflare "
+"panel."
+
+msgid ""
+"GEO directives not yet visible in robots.txt. Click \"Update robots.txt\" to"
+" apply."
+msgstr ""
+"GEO directives not yet visible in robots.txt. Click \"Update robots.txt\" to"
+" apply."
+
+msgid "View robots.txt"
+msgstr "View robots.txt"
+
+msgid ""
+"\"Default\" means no explicit rule is added — the bot follows your existing "
+"robots.txt. \"Allow\" or \"Block\" adds an explicit directive for that bot."
+msgstr ""
+"\"Default\" means no explicit rule is added — the bot follows your existing "
+"robots.txt. \"Allow\" or \"Block\" adds an explicit directive for that bot."
+
+msgid ""
+"By default, all bots follow your existing robots.txt rules — no explicit "
+"directives are added."
+msgstr ""
+"By default, all bots follow your existing robots.txt rules — no explicit "
+"directives are added."
+
+msgid "Customize bot access"
+msgstr "Customize bot access"
+
+msgid "Collapse"
+msgstr "Collapse"
+
+msgid ""
+"AI optimizes, you decide. The final content is your responsibility. Always "
+"review before publishing!"
+msgstr ""
+"AI optimizes, you decide. The final content is your responsibility. Always "
+"review before publishing!"
+
+msgid "Free"
+msgstr "Free"
+
+msgid "Free Plan"
+msgstr "Free Plan"
+
+msgid "Pro Plan"
+msgstr "Pro Plan"
+
+msgid "Most Popular"
+msgstr "Most Popular"
+
+msgid "Everything in Free"
+msgstr "Everything in Free"
+
+msgid "AI content rewriting"
+msgstr "AI content rewriting"
+
+msgid "Auto-generate and schedule llm-full.txt, llms.txt, ai.txt"
+msgstr "Auto-generate and schedule llm-full.txt, llms.txt, ai.txt"
+
+msgid "Competitor Analysis (10 units)"
+msgstr "Competitor Analysis (10 units)"
+
+msgid "Upgrade to Pro + WooCommerce"
+msgstr "Upgrade to Pro + WooCommerce"
+
+msgid "Everything in Free & Pro"
+msgstr "Everything in Free & Pro"
+
+msgid "AI rewriting for products"
+msgstr "AI rewriting for products"
+
+msgid "GEO Diagnostics for WooCommerce products"
+msgstr "GEO Diagnostics for WooCommerce products"
+
+msgid "Schema Markup for WooCommerce products"
+msgstr "Schema Markup for WooCommerce products"
+
+msgid "Generate llms-shop.txt"
+msgstr "Generate llms-shop.txt"
+
+msgid "Generate .well-known/agent.json (ACP)"
+msgstr "Generate .well-known/agent.json (ACP)"
+
+msgid "WooCommerce Dashboard for products"
+msgstr "WooCommerce Dashboard for products"
+
+msgid "GEO Diagnostics for posts"
+msgstr "GEO Diagnostics for posts"
+
+msgid "Schema Markup generation for posts"
+msgstr "Schema Markup generation for posts"
+
+msgid "Open Graph generation for posts"
+msgstr "Open Graph generation for posts"
+
+msgid "Generate llm-full.txt, llms.txt, ai.txt"
+msgstr "Generate llm-full.txt, llms.txt, ai.txt"
+
+msgid "AI bot access control"
+msgstr "AI bot access control"
+
+msgid "Dashboard with score & history"
+msgstr "Dashboard with score & history"
+
+msgid "Competitor Analysis (1 unit)"
+msgstr "Competitor Analysis (1 unit)"
+
+msgid "llm-full.txt, llms.txt, ai.txt generation"
+msgstr "llm-full.txt, llms.txt, ai.txt generation"
+
+msgid "Integration with GPT, Claude and Gemini"
+msgstr "Integration with GPT, Claude and Gemini"
+
+msgid ""
+"The <strong>AI content rewriting</strong> uses an AI integration of your "
+"choice: OpenAI/GPT, Anthropic/Claude or Google/Gemini, via API keys."
+msgstr ""
+"The <strong>AI content rewriting</strong> uses an AI integration of your "
+"choice: OpenAI/GPT, Anthropic/Claude or Google/Gemini, via API keys."
+
+msgid "All future features included"
+msgstr "All future features included"
+
+msgid "Post Optimization"
+msgstr "Post Optimization"
+
+msgid "Competitors"
+msgstr "Competitors"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+msgid ""
+"You are already tracking a competitor. Manage this monitoring in the "
+"Competitors menu."
+msgstr ""
+"You are already tracking a competitor. Manage this monitoring in the "
+"Competitors menu."
+
+msgid "Heading Hierarchy"
+msgstr "Heading Hierarchy"
+
+msgid "Logical H1→H2→H3 sequence with no skipped levels"
+msgstr "Logical H1→H2→H3 sequence with no skipped levels"
+
+msgid "One H1, sufficient H2 by post length, no jumps"
+msgstr "One H1, sufficient H2 by post length, no jumps"
+
+msgid "Heading hierarchy has jumps"
+msgstr "Heading hierarchy has jumps"
+
+msgid ""
+"Found heading levels skipping (e.g., H2 → H4) — keep H1→H2→H3 in sequence so"
+" AI can map topic structure"
+msgstr ""
+"Found heading levels skipping (e.g., H2 → H4) — keep H1→H2→H3 in sequence so"
+" AI can map topic structure"
+
+msgid "Not enough H2 headings for content length"
+msgstr "Not enough H2 headings for content length"
+
+msgid ""
+"Long posts need more sections — add H2 headings to break content into "
+"scannable parts"
+msgstr ""
+"Long posts need more sections — add H2 headings to break content into "
+"scannable parts"
+
+msgid "Number of lists (UL/OL)"
+msgstr "Number of lists (UL/OL)"
+
+msgid "Main keyword density (1-2% ideal, with word-boundary matching)"
+msgstr "Main keyword density (1-2% ideal, with word-boundary matching)"
+
+msgid "Lexical diversity and co-occurrence with the main keyword"
+msgstr "Lexical diversity and co-occurrence with the main keyword"
+
+msgid "Vocabulary diversity ratio + significant co-occurring terms"
+msgstr "Vocabulary diversity ratio + significant co-occurring terms"
+
+msgid "Capitalization-based detection (compound names + acronyms)"
+msgstr "Capitalization-based detection (compound names + acronyms)"
+
+msgid "Connectives per paragraph (≥0.5 ideal)"
+msgstr "Connectives per paragraph (≥0.5 ideal)"
+
+msgid "Average depth per H2 section (≥100 words)"
+msgstr "Average depth per H2 section (≥100 words)"
+
+msgid "BlogPosting (base) + FAQPage and HowTo if detected"
+msgstr "BlogPosting (base) + FAQPage and HowTo if detected"
+
+msgid "URL Slug Quality"
+msgstr "URL Slug Quality"
+
+msgid "Readable URL slug (words instead of numbers)"
+msgstr "Readable URL slug (words instead of numbers)"
+
+msgid "2-6 keyword-based words, max 60 chars"
+msgstr "2-6 keyword-based words, max 60 chars"
+
+msgid "AI parsability of the URL"
+msgstr "AI parsability of the URL"
+
+msgid "Reading Complexity"
+msgstr "Reading Complexity"
+
+msgid "Sentence and word length complexity"
+msgstr "Sentence and word length complexity"
+
+msgid "10-20 words/sentence + 4-7 chars/word"
+msgstr "10-20 words/sentence + 4-7 chars/word"
+
+msgid "Most-frequent significant word: ≤2% of total"
+msgstr "Most-frequent significant word: ≤2% of total"
+
+msgid "Sequence and example markers"
+msgstr "Sequence and example markers"
+
+msgid "< 20% words over 8 chars (50% in DE due to compound words)"
+msgstr "< 20% words over 8 chars (50% in DE due to compound words)"
+
+msgid "Answer clarity: too many sentences upfront"
+msgstr "Answer clarity: too many sentences upfront"
+
+msgid "Examples per paragraph (≥0.4 ideal)"
+msgstr "Examples per paragraph (≥0.4 ideal)"
+
+msgid "4+ paragraphs with structured definitions"
+msgstr "4+ paragraphs with structured definitions"
+
+msgid "% of H2/H3 sections containing a definition pattern"
+msgstr "% of H2/H3 sections containing a definition pattern"
+
+msgid "2-4 external links"
+msgstr "2-4 external links"
+
+msgid "Alt text on all images"
+msgstr "Alt text on all images"
+
+msgid "Embedded video presence"
+msgstr "Embedded video presence"
+
+msgid "iframe/video tag or YouTube/Vimeo URL"
+msgstr "iframe/video tag or YouTube/Vimeo URL"
+
+msgid "Code wrapped in <pre>/<code>"
+msgstr "Code wrapped in <pre>/<code>"
+
+msgid "Use of <pre>/<code> for code blocks"
+msgstr "Use of <pre>/<code> for code blocks"
+
+msgid "Table with header row (<th>)"
+msgstr "Table with header row (<th>)"
+
+msgid "Quoted citations from sources"
+msgstr "Quoted citations from sources"
+
+msgid "≥2 blockquotes for max score"
+msgstr "≥2 blockquotes for max score"
+
+msgid "Original publication age"
+msgstr "Original publication age"
+
+msgid "Up to 1 year is fresh"
+msgstr "Up to 1 year is fresh"
+
+msgid "Days since last edit"
+msgstr "Days since last edit"
+
+msgid "≤30 days ideal"
+msgstr "≤30 days ideal"
+
+msgid "≥3 sources with anchor text"
+msgstr "≥3 sources with anchor text"
+
+msgid ""
+"Are you sure you want to delete ALL AI Bot Tracker data?\n"
+"\n"
+"This action CANNOT be undone!"
+msgstr ""
+"Are you sure you want to delete ALL AI Bot Tracker data?\n"
+"\n"
+"This action CANNOT be undone!"
+
+msgid "Deleting..."
+msgstr "Deleting..."
+
+msgid "AI Bot Tracker deleted successfully!"
+msgstr "AI Bot Tracker deleted successfully!"
+
+msgid "Server error"
+msgstr "Server error"
+
+msgid "Created"
+msgstr "Created"
+
+msgid "with no visits"
+msgstr "with no visits"
+
+msgid "Access blocked"
+msgstr "Access blocked"
+
+msgid "Enter your official social media URL..."
+msgstr "Enter your official social media URL..."
+
+msgid "Re-analyze"
+msgstr "Re-analyze"
+
+msgid "Unknown status"
+msgstr "Unknown status"
+
+msgid "SSL error"
+msgstr "SSL error"
+
+msgid "Enter the API key first."
+msgstr "Enter the API key first."
+
+msgid "Updating..."
+msgstr "Updating..."
+
+msgid "Connection error."
+msgstr "Connection error."
+
+msgid "Domain not found"
+msgstr "Domain not found"
+
+msgid "Generating link..."
+msgstr "Generating link..."
+
+msgid "Rate limited"
+msgstr "Rate limited"
+
+msgid "Click \"Analyze\""
+msgstr "Click \"Analyze\""
+
+msgid "File found"
+msgstr "File found"
+
+msgid "No AI directives"
+msgstr "No AI directives"
+
+msgid "Generating..."
+msgstr "Generating..."
+
+msgid "Found"
+msgstr "Found"
+
+msgid "Done!"
+msgstr "Done!"
+
+msgid "Copied!"
+msgstr "Copied!"
+
+msgid "Not found"
+msgstr "Not found"
+
+msgid "Edit post"
+msgstr "Edit post"
+
+msgid "View Post"
+msgstr "View Post"
+
+msgid "Analyzing more posts to build the history."
+msgstr "Analyzing more posts to build the history."
+
+msgid "File not found"
+msgstr "File not found"
+
+msgid "No posts need urgent attention."
+msgstr "No posts need urgent attention."
+
+msgid "Analyzed at"
+msgstr "Analyzed at"
+
+msgid "Error"
+msgstr "Error"
+
+msgid "Edit Post"
+msgstr "Edit Post"
+
+msgid "Continue"
+msgstr "Continue"
+
+msgid "Export & Share"
+msgstr "Export & Share"
+
+msgid "bots with visits"
+msgstr "bots with visits"
+
+msgid "Error generating link."
+msgstr "Error generating link."
+
+msgid "Timeout"
+msgstr "Timeout"
+
+msgid "Testing..."
+msgstr "Testing..."
+
+msgid "robots.txt updated!"
+msgstr "robots.txt updated!"
+
+msgid "Analyze"
+msgstr "Analyze"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid "Weak freshness signals for AI re-crawling"
+msgstr "Weak freshness signals for AI re-crawling"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid "AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + dateModified in JSON-LD — keep both recent and structured"
+msgstr "AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + dateModified in JSON-LD — keep both recent and structured"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid "Keep content fresh and ensure JSON-LD dateModified is rendered"
+msgstr "Keep content fresh and ensure JSON-LD dateModified is rendered"

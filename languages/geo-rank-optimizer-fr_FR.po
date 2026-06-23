@@ -1,0 +1,4186 @@
+# GEO Optimizer - French (France) Translation
+# Copyright (C) 2026 GEO Optimizer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: GEO Optimizer 1.0.86\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-19 12:00+0000\n"
+"PO-Revision-Date: 2026-02-19 14:00+0000\n"
+"Last-Translator: GEO Optimizer Team\n"
+"Language-Team: French Translation Team\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Multiple H1 detected"
+msgstr "Plusieurs H1 détectés"
+
+msgid "Keep only one H1 per page for clear hierarchy"
+msgstr "Ne conservez qu'un seul H1 par page pour une hiérarchie claire"
+
+msgid "Paragraphs too long"
+msgstr "Paragraphes trop longs"
+
+msgid "Divide into blocks of 40-100 words for better readability"
+msgstr "Divisez en blocs de 40 à 100 mots pour une meilleure lisibilité"
+
+msgid "Sentences too long"
+msgstr "Phrases trop longues"
+
+msgid "Reduce to 15-20 words per sentence"
+msgstr "Réduisez à 15-20 mots par phrase"
+
+msgid "Add structured lists"
+msgstr "Ajoutez des listes structurées"
+
+msgid "Use bullets or numbering to highlight key points"
+msgstr ""
+"Utilisez des puces ou une numérotation pour mettre en valeur les points clés"
+
+msgid "High keyword density"
+msgstr "Densité de mots-clés élevée"
+
+msgid "Reduce repetitions to avoid keyword stuffing penalties"
+msgstr ""
+"Réduisez les répétitions pour éviter les pénalités de bourrage de mots-clés"
+
+msgid "Meta description missing"
+msgstr "Description méta manquante"
+
+msgid "Add a description of 150-160 characters"
+msgstr "Ajoutez une description de 150-160 caractères"
+
+msgid "Add internal links"
+msgstr "Ajoutez des liens internes"
+
+msgid "Link to other relevant content on your site"
+msgstr "Lien vers d'autres contenus pertinents sur votre site"
+
+msgid "Opening paragraph too long"
+msgstr "Paragraphe d'ouverture trop long"
+
+msgid "Reduce the first paragraph to 40-80 words"
+msgstr "Réduisez le premier paragraphe à 40-80 mots"
+
+msgid "Opening paragraph too short"
+msgstr "Paragraphe d'ouverture trop court"
+
+msgid "Expand the first paragraph to 40-80 words"
+msgstr "Développez le premier paragraphe à 40-80 mots"
+
+msgid "Opening paragraph missing"
+msgstr "Paragraphe d'ouverture manquant"
+
+msgid "Add a direct answer of 40-80 words at the beginning"
+msgstr "Ajoutez une réponse directe de 40-80 mots au début"
+
+msgid "Low answer density"
+msgstr "Faible densité de réponses"
+
+msgid "Add more definitions and direct answers to the text"
+msgstr "Ajoutez plus de définitions et de réponses directes dans le texte"
+
+msgid "Opening paragraph has too many sentences"
+msgstr "Le paragraphe d'ouverture a trop de phrases"
+
+msgid "Reduce to 1-3 objective sentences"
+msgstr "Réduisez à 1-3 phrases objectives"
+
+msgid "Inappropriate heading hierarchy"
+msgstr "Hiérarchie des titres inappropriée"
+
+msgid "Organize H1, H2, H3 in hierarchical order"
+msgstr "Organisez H1, H2, H3 dans un ordre hiérarchique"
+
+msgid "Paragraphs outside ideal size"
+msgstr "Paragraphes hors taille idéale"
+
+msgid "Adjust to 40-100 words per paragraph"
+msgstr "Ajustez à 40-100 mots par paragraphe"
+
+msgid "Structured lists are missing"
+msgstr "Listes structurées manquantes"
+
+msgid "Add bullets or numbering to highlight points"
+msgstr ""
+"Ajoutez des puces ou une numérotation pour mettre en valeur les points"
+
+msgid "No code blocks or quotes"
+msgstr "Pas de blocs de code ou de citations"
+
+msgid "Consider adding code examples"
+msgstr "Envisagez d'ajouter des exemples de code"
+
+msgid "Inadequate keyword density"
+msgstr "Densité de mots-clés inadéquate"
+
+msgid "Ajuste para 1-2% de densidade"
+msgstr "Ajustez à 1-2% de densité"
+
+msgid "Low vocabulary richness"
+msgstr "Faible richesse du vocabulaire"
+
+msgid "Use a varied and rich vocabulary"
+msgstr "Utilisez un vocabulaire varié et riche"
+
+msgid "Few named entities"
+msgstr "Peu d'entités nommées"
+
+msgid "Mention relevant people, places, and organizations"
+msgstr "Mentionnez les personnes, lieux et organisations pertinents"
+
+msgid "Low textual cohesion"
+msgstr "Faible cohésion textuelle"
+
+msgid "Add connectives and transitions between paragraphs"
+msgstr "Ajoutez des connecteurs et des transitions entre les paragraphes"
+
+msgid "Superficial Topic Coverage"
+msgstr "Couverture superficielle du sujet"
+
+msgid "Deepen the analysis and add more details"
+msgstr "Approfondissez l'analyse et ajoutez plus de détails"
+
+msgid "Inadequate SEO title"
+msgstr "Titre SEO inadéquat"
+
+msgid "Adjust to 50-60 characters with keyword"
+msgstr "Ajustez à 50-60 caractères avec le mot-clé"
+
+msgid "Meta description missing or too short"
+msgstr "Description méta manquante ou trop courte"
+
+msgid "Write 150-160 descriptive characters"
+msgstr "Rédigez 150-160 caractères descriptifs"
+
+msgid "Schema Markup not configured"
+msgstr "Schema Markup non configuré"
+
+msgid "Add JSON-LD structured data"
+msgstr "Ajoutez des données structurées JSON-LD"
+
+msgid "Missing Open Graph tags"
+msgstr "Balises Open Graph manquantes"
+
+msgid "Configure for better social sharing"
+msgstr "Configurez pour un meilleur partage social"
+
+msgid "URL not optimized"
+msgstr "URL non optimisée"
+
+msgid "Use a short and descriptive slug"
+msgstr "Utilisez un slug court et descriptif"
+
+msgid "Text difficult to read"
+msgstr "Texte difficile à lire"
+
+msgid "Simplify language for greater accessibility"
+msgstr "Simplifiez le langage pour une meilleure accessibilité"
+
+msgid "Excessive Passive Voice"
+msgstr "Voix passive excessive"
+
+msgid "Prefer active voice for more clarity"
+msgstr "Privilégiez la voix active pour plus de clarté"
+
+msgid "Excessive word repetition"
+msgstr "Répétition excessive de mots"
+
+msgid "Vary the vocabulary used"
+msgstr "Variez le vocabulaire utilisé"
+
+msgid "Few transition words"
+msgstr "Peu de mots de transition"
+
+msgid "Use connectors like \\\"therefore\\\", \\\"in addition\\\""
+msgstr "Utilisez des connecteurs comme « donc », « de plus »"
+
+msgid "Too many complex words"
+msgstr "Trop de mots complexes"
+
+msgid "Replace with simpler terms"
+msgstr "Remplacez par des termes plus simples"
+
+msgid "Weak Introduction"
+msgstr "Introduction faible"
+
+msgid "Start with an attention-grabbing hook"
+msgstr "Commencez par un accroche captivante"
+
+msgid "Missing or weak conclusion"
+msgstr "Conclusion manquante ou faible"
+
+msgid "Finish with a summary and call-to-action"
+msgstr "Terminez par un résumé et un appel à l'action"
+
+msgid "Few internal links"
+msgstr "Peu de liens internes"
+
+msgid "Add 3-5 links to other content"
+msgstr "Ajoutez 3 à 5 liens vers d'autres contenus"
+
+msgid "No external links"
+msgstr "Pas de liens externes"
+
+msgid "Cite reliable external sources"
+msgstr "Citez des sources externes fiables"
+
+msgid "Practical examples are missing"
+msgstr "Exemples pratiques manquants"
+
+msgid "Illustrate concepts with real-world cases"
+msgstr "Illustrez les concepts avec des cas réels"
+
+msgid "Opening sentence is not a definition"
+msgstr "La phrase d'ouverture n'est pas une définition"
+
+msgid "Start by answering the main question"
+msgstr "Commencez par répondre à la question principale"
+
+msgid "No FAQ structure"
+msgstr "Pas de structure FAQ"
+
+msgid "Add frequently asked questions and answers"
+msgstr "Ajoutez des questions fréquemment posées et leurs réponses"
+
+msgid "Missing definitions"
+msgstr "Définitions manquantes"
+
+msgid "Define important terms clearly"
+msgstr "Définissez clairement les termes importants"
+
+msgid "No step-by-step instructions"
+msgstr "Pas d'instructions étape par étape"
+
+msgid "Add numbered guide when applicable"
+msgstr "Ajoutez un guide numéroté si applicable"
+
+msgid "No summary or TL;DR"
+msgstr "Pas de résumé ou TL;DR"
+
+msgid "Add a summary at the beginning or end"
+msgstr "Ajoutez un résumé au début ou à la fin"
+
+msgid "Images without alt text"
+msgstr "Images sans texte alternatif"
+
+msgid "Describe each image for accessibility"
+msgstr "Décrivez chaque image pour l'accessibilité"
+
+msgid "No embedded videos"
+msgstr "Pas de vidéos intégrées"
+
+msgid "Consider adding video content"
+msgstr "Envisagez d'ajouter du contenu vidéo"
+
+msgid "Poorly formatted code"
+msgstr "Code mal formaté"
+
+msgid "Use code blocks with syntax highlight"
+msgstr "Utilisez des blocs de code avec coloration syntaxique"
+
+msgid "Data without tables"
+msgstr "Données sans tableaux"
+
+msgid "Organize comparative data in tables"
+msgstr "Organisez les données comparatives en tableaux"
+
+msgid "Non-featured Snippets"
+msgstr "Extraits non mis en avant"
+
+msgid "Use blockquotes for citations"
+msgstr "Utilisez des citations en bloc pour les références"
+
+msgid "Incomplete author information"
+msgstr "Informations sur l'auteur incomplètes"
+
+msgid "Add author bio and credentials"
+msgstr "Ajoutez une biographie et les références de l'auteur"
+
+msgid "Missing publication date"
+msgstr "Date de publication manquante"
+
+msgid "Show when the content was published"
+msgstr "Indiquez la date de publication du contenu"
+
+msgid "Outdated Content"
+msgstr "Contenu obsolète"
+
+msgid "Review and update information periodically"
+msgstr "Révisez et mettez à jour les informations périodiquement"
+
+msgid "Uncited sources"
+msgstr "Sources non citées"
+
+msgid "Reference reliable sources"
+msgstr "Référencez des sources fiables"
+
+msgid "Legal notices missing"
+msgstr "Mentions légales manquantes"
+
+msgid "Add disclaimers when necessary"
+msgstr "Ajouter des avertissements lorsque nécessaire"
+
+msgid "Improve the %s criterion"
+msgstr "Améliorer le critère %s"
+
+msgid "Optimize this aspect of the content"
+msgstr "Optimiser cet aspect du contenu"
+
+msgid "Improve title hierarchy (H1, H2, H3)"
+msgstr "Améliorer la hiérarchie des titres (H1, H2, H3)"
+
+msgid "Adjust paragraph size (40-100 words)"
+msgstr "Ajuster la taille des paragraphes (40-100 mots)"
+
+msgid "Reduce sentence length (15-20 words)"
+msgstr "Réduire la longueur des phrases (15-20 mots)"
+
+msgid "Add structured lists to the content"
+msgstr "Ajouter des listes structurées au contenu"
+
+msgid "Consider adding code blocks or quotes"
+msgstr "Envisager d'ajouter des blocs de code ou des citations"
+
+msgid "Optimize keyword density (1-2%)"
+msgstr "Optimiser la densité des mots-clés (1-2%)"
+
+msgid "Enrich the vocabulary used in the content"
+msgstr "Enrichissez le vocabulaire utilisé dans le contenu"
+
+msgid "Mention relevant named entities"
+msgstr "Mentionner les entités nommées pertinentes"
+
+msgid "Add more connectives and transitions"
+msgstr "Ajouter plus de connecteurs et de transitions"
+
+msgid "Deepen the topic coverage"
+msgstr "Approfondir la couverture du sujet"
+
+msgid "Optimize the title (50-60 characters)"
+msgstr "Optimiser le titre (50-60 caractères)"
+
+msgid "Add meta description (150-160 characters)"
+msgstr "Ajouter une meta description (150-160 caractères)"
+
+msgid "Configure Schema Markup (JSON-LD)"
+msgstr "Configurer Schema Markup (JSON-LD)"
+
+msgid "Configure Open Graph tags"
+msgstr "Configurer les balises Open Graph"
+
+msgid "Optimize the URL slug"
+msgstr "Optimiser le slug URL"
+
+msgid "Simplify the text for better readability"
+msgstr "Simplifier le texte pour une meilleure lisibilité"
+
+msgid "Use more active voice in sentences"
+msgstr "Utiliser plus de voix active dans les phrases"
+
+msgid "Vary the vocabulary to avoid repetition"
+msgstr "Varier le vocabulaire pour éviter les répétitions"
+
+msgid "Add more transition words"
+msgstr "Ajouter plus de mots de transition"
+
+msgid "Replace complex words with simple ones"
+msgstr "Remplacer les mots complexes par des mots simples"
+
+msgid "Improve the content introduction"
+msgstr "Améliorer l'introduction du contenu"
+
+msgid "Add a clear conclusion"
+msgstr "Ajouter une conclusion claire"
+
+msgid "Add internal links (3-5 recommended)"
+msgstr "Ajouter des liens internes (3-5 recommandés)"
+
+msgid "Add links to external sources"
+msgstr "Ajouter des liens vers des sources externes"
+
+msgid "Include practical examples"
+msgstr "Inclure des exemples pratiques"
+
+msgid ""
+"Begin the first sentence with a definition pattern: \"[Topic] is/means "
+"[explanation]\" so AIs can extract your answer as a featured snippet"
+msgstr ""
+"Commencez la première phrase par un modèle de définition : \"[Sujet] "
+"est/signifie [explication]\" pour que les IAs extraient votre réponse en "
+"avant"
+
+msgid "Add frequently asked questions (FAQ)"
+msgstr "Ajouter des questions fréquemment posées (FAQ)"
+
+msgid "Include clear definitions of the terms"
+msgstr "Inclure des définitions claires des termes"
+
+msgid "Add step-by-step instructions"
+msgstr "Ajouter des instructions étape par étape"
+
+msgid "Include a summary or TL;DR"
+msgstr "Inclure un résumé ou TL;DR"
+
+msgid "Add alt text to all images"
+msgstr "Ajouter un texte alternatif à toutes les images"
+
+msgid "Consider embedding relevant videos"
+msgstr "Envisager d'intégrer des vidéos pertinentes"
+
+msgid "Format code blocks correctly"
+msgstr "Formater correctement les blocs de code"
+
+msgid "Use tables for structured data"
+msgstr "Utiliser des tableaux pour les données structurées"
+
+msgid "Complete the author information"
+msgstr "Compléter les informations sur l'auteur"
+
+msgid "Check the publication date"
+msgstr "Vérifier la date de publication"
+
+msgid "Update content regularly"
+msgstr "Mettre à jour le contenu régulièrement"
+
+msgid "Cite reliable sources"
+msgstr "Citer des sources fiables"
+
+msgid "Add warnings when necessary"
+msgstr "Ajouter des avertissements lorsque nécessaire"
+
+msgid "GEO Optimizer"
+msgstr "GEO Optimizer"
+
+msgid "Error processing request"
+msgstr "Erreur lors du traitement de la requête"
+
+msgid "Post analyzed successfully!"
+msgstr "Publication analysée avec succès !"
+
+msgid "Loading..."
+msgstr "Chargement..."
+
+msgid "Dashboard"
+msgstr "Tableau de bord"
+
+msgid "Diagnostics"
+msgstr "Diagnostics"
+
+msgid "Settings"
+msgstr "Paramètres"
+
+msgid "Use Manus AI"
+msgstr "Utiliser Manus AI"
+
+msgid "GEO Optimizer - Diagnosis"
+msgstr "GEO Optimizer - Diagnostic"
+
+msgid "GEO Optimizer - Overview"
+msgstr "GEO Optimizer - Vue d'ensemble"
+
+msgid "GEO Optimizer Score"
+msgstr "Score GEO Optimizer"
+
+msgid "Not analyzed"
+msgstr "Non analysé"
+
+msgid "Permission denied"
+msgstr "Permission refusée"
+
+msgid "Invalid post"
+msgstr "Publication invalide"
+
+msgid "Error analyzing post"
+msgstr "Erreur lors de l'analyse de la publication"
+
+msgid "Invalid file"
+msgstr "Fichier invalide"
+
+msgid "File generated successfully"
+msgstr "Fichier généré avec succès"
+
+msgid "Error generating file"
+msgstr "Erreur lors de la génération du fichier"
+
+msgid "File deleted successfully"
+msgstr "Fichier supprimé avec succès"
+
+msgid "Error deleting file"
+msgstr "Erreur lors de la suppression du fichier"
+
+msgid "Settings saved successfully"
+msgstr "Paramètres enregistrés avec succès"
+
+msgid "No analysis found for this post"
+msgstr "Aucune analyse trouvée pour cette publication"
+
+msgid "Security error. Reload the page."
+msgstr "Erreur de sécurité. Rechargez la page."
+
+msgid "You do not have permission to perform this action."
+msgstr "Vous n'avez pas la permission d'effectuer cette action."
+
+msgid "All analyses have been successfully deleted!"
+msgstr "Toutes les analyses ont été supprimées avec succès !"
+
+msgid "Error deleting analyses."
+msgstr "Erreur lors de la suppression des analyses."
+
+msgid "Security error. Please reload the page."
+msgstr "Erreur de sécurité. Veuillez recharger la page."
+
+msgid "Robots manager class not found."
+msgstr "Classe du gestionnaire de robots introuvable."
+
+msgid "The root directory is not writable. Please check file permissions."
+msgstr ""
+"Le répertoire racine n'est pas accessible en écriture. Veuillez vérifier les"
+" permissions des fichiers."
+
+msgid "robots.txt file updated successfully!"
+msgstr "Fichier robots.txt mis à jour avec succès !"
+
+msgid "An error occurred: "
+msgstr "Une erreur est survenue : "
+
+msgid "Analyzing..."
+msgstr "Analyse en cours..."
+
+msgid "Analysis complete"
+msgstr "Analyse terminée"
+
+msgid "Error analyzing"
+msgstr "Erreur lors de l'analyse"
+
+msgid "GEO: Analyze Now"
+msgstr "GEO : Analyser maintenant"
+
+msgid "%d post(s) analyzed successfully!"
+msgstr "%d publication(s) analysée(s) avec succès !"
+
+msgid "AI optimization score"
+msgstr "Score d'optimisation IA"
+
+msgid "Complete optimization analysis"
+msgstr "Analyse complète d'optimisation"
+
+msgid "Optimization recommendations"
+msgstr "Recommandations d'optimisation"
+
+msgid "Last analysis date"
+msgstr "Date de la dernière analyse"
+
+msgid "Post not analyzed"
+msgstr "Publication non analysée"
+
+msgid "Invalid Settings"
+msgstr "Paramètres invalides"
+
+msgid "Excellent"
+msgstr "Excellent"
+
+msgid "Good"
+msgstr "Bon"
+
+msgid "Needs Improvement"
+msgstr "Doit être amélioré"
+
+msgid "No content available to generate llm-full.txt"
+msgstr "Aucun contenu disponible pour générer llm-full.txt"
+
+msgid "WordPress root directory is not writable. Check permissions."
+msgstr ""
+"Le répertoire racine de WordPress n'est pas accessible en écriture. Vérifiez"
+" les permissions."
+
+msgid "Failed to write llm-full.txt file. Check file permissions."
+msgstr ""
+"Échec de l'écriture du fichier llm-full.txt. Vérifiez les permissions des "
+"fichiers."
+
+msgid "llm-full.txt file generated successfully!"
+msgstr "Fichier llm-full.txt généré avec succès !"
+
+msgid "Failed to read robots.txt file"
+msgstr "Échec de la lecture du fichier robots.txt"
+
+msgid "Failed to write to robots.txt file. Check directory permissions."
+msgstr ""
+"Échec de l'écriture dans le fichier robots.txt. Vérifiez les permissions du "
+"répertoire."
+
+msgid "File was written but verification failed."
+msgstr "Le fichier a été écrit mais la vérification a échoué."
+
+msgid "Failed to create robots.txt file"
+msgstr "Échec de la création du fichier robots.txt"
+
+msgid "Content Structural Analysis"
+msgstr "Analyse structurelle du contenu"
+
+msgid "Title Hierarchy"
+msgstr "Hiérarchie des titres"
+
+msgid "Validation of H1, H2, H3 (logical sequence)"
+msgstr "Validation des H1, H2, H3 (séquence logique)"
+
+msgid "Presence, order, quantity"
+msgstr "Présence, ordre, quantité"
+
+msgid "Clear semantic structure"
+msgstr "Structure sémantique claire"
+
+msgid "Paragraph Density"
+msgstr "Densité des paragraphes"
+
+msgid "Average Paragraph Length"
+msgstr "Longueur moyenne des paragraphes"
+
+msgid "40-100 words/paragraph"
+msgstr "40-100 mots/paragraphe"
+
+msgid "Readability and comprehension"
+msgstr "Lisibilité et compréhension"
+
+msgid "Sentence Length"
+msgstr "Longueur des phrases"
+
+msgid "Average words per sentence"
+msgstr "Nombre moyen de mots par phrase"
+
+msgid "15-20 ideal words"
+msgstr "15-20 mots idéaux"
+
+msgid "Clarity and Processing"
+msgstr "Clarté et traitement"
+
+msgid "Lists and Enumerations"
+msgstr "Listes et énumérations"
+
+msgid "Presence of structured lists"
+msgstr "Présence de listes structurées"
+
+msgid "% of content"
+msgstr "% du contenu"
+
+msgid "Information Extraction"
+msgstr "Extraction d'informations"
+
+msgid "Code/Block Ratio"
+msgstr "Ratio Code/Bloc"
+
+msgid "Presence of code blocks, quotes"
+msgstr "Présence de blocs de code, citations"
+
+msgid "Identification and Validation"
+msgstr "Identification et validation"
+
+msgid "Technical Context"
+msgstr "Contexte technique"
+
+msgid "Semantic and Context Analysis"
+msgstr "Analyse sémantique et contextuelle"
+
+msgid "Main Keyword"
+msgstr "Mot-clé principal"
+
+msgid "Keyword presence and frequency"
+msgstr "Présence et fréquence du mot-clé"
+
+msgid "Density 1-2%"
+msgstr "Densité 1-2%"
+
+msgid "Thematic relevance"
+msgstr "Pertinence thématique"
+
+msgid "Vocabulary Richness"
+msgstr "Richesse du vocabulaire"
+
+msgid "Synonyms and related terms"
+msgstr "Synonymes et termes associés"
+
+msgid "Number of variations"
+msgstr "Nombre de variations"
+
+msgid "Contextual Comprehension"
+msgstr "Compréhension contextuelle"
+
+msgid "Named Entities"
+msgstr "Entités nommées"
+
+msgid "People, places, organizations mentioned"
+msgstr "Personnes, lieux, organisations mentionnés"
+
+msgid "NER Identification"
+msgstr "Identification NER"
+
+msgid "Factual Context"
+msgstr "Contexte factuel"
+
+msgid "Textual Cohesion"
+msgstr "Cohésion textuelle"
+
+msgid "Connectives and transitions between ideas"
+msgstr "Connecteurs et transitions entre idées"
+
+msgid "Presence of connectives"
+msgstr "Présence de connecteurs"
+
+msgid "Logical flow"
+msgstr "Flux logique"
+
+msgid "Topic Depth"
+msgstr "Profondeur du sujet"
+
+msgid "Complete Topic Coverage"
+msgstr "Couverture complète du sujet"
+
+msgid "Subtopics covered"
+msgstr "Sous-thèmes abordés"
+
+msgid "Topic authority"
+msgstr "Autorité du sujet"
+
+msgid "Technical SEO"
+msgstr "SEO technique"
+
+msgid "Meta Title"
+msgstr "Meta Title"
+
+msgid "Title optimized for search"
+msgstr "Titre optimisé pour la recherche"
+
+msgid "50-60 characters"
+msgstr "50-60 caractères"
+
+msgid "Proper Indexing"
+msgstr "Indexation correcte"
+
+msgid "Meta Description"
+msgstr "Meta Description"
+
+msgid "Summary description of the content"
+msgstr "Description résumée du contenu"
+
+msgid "150-160 characters"
+msgstr "150-160 caractères"
+
+msgid "CTR and relevance"
+msgstr "CTR et pertinence"
+
+msgid "Schema Markup"
+msgstr "Schema Markup"
+
+msgid "JSON-LD Structured Data"
+msgstr "Données structurées JSON-LD"
+
+msgid "Article, FAQPage, HowTo"
+msgstr "Article, FAQPage, HowTo"
+
+msgid "Rich snippets"
+msgstr "Extraits enrichis"
+
+msgid "Open Graph"
+msgstr "Open Graph"
+
+msgid "Social media tags"
+msgstr "Balises des réseaux sociaux"
+
+msgid "og:title, og:description, og:image"
+msgstr "og:title, og:description, og:image"
+
+msgid "Social Sharing"
+msgstr "Partage social"
+
+msgid "Canonical URL"
+msgstr "URL canonique"
+
+msgid "Preferred URL defined"
+msgstr "URL préférée définie"
+
+msgid "Presence and validity"
+msgstr "Présence et validité"
+
+msgid "Avoid duplication"
+msgstr "Éviter la duplication"
+
+msgid "Readability"
+msgstr "Lisibilité"
+
+msgid "Flesch-Kincaid Index"
+msgstr "Indice Flesch-Kincaid"
+
+msgid "Ideal score 60-70"
+msgstr "Score idéal 60-70"
+
+msgid "Content Accessibility"
+msgstr "Accessibilité du contenu"
+
+msgid "Active Voice"
+msgstr "Voix active"
+
+msgid "Use of active vs passive voice"
+msgstr "Utilisation de la voix active vs passive"
+
+msgid "80%+ active voice"
+msgstr "80%+ de voix active"
+
+msgid "Clarity and Engagement"
+msgstr "Clarté et engagement"
+
+msgid "Word Repetition"
+msgstr "Répétition des mots"
+
+msgid "Avoid excessive repetition"
+msgstr "Éviter la répétition excessive"
+
+msgid "Vocabulary variation"
+msgstr "Variation du vocabulaire"
+
+msgid "Text quality"
+msgstr "Qualité du texte"
+
+msgid "Transition Words"
+msgstr "Mots de transition"
+
+msgid "Connectors between paragraphs"
+msgstr "Connecteurs entre les paragraphes"
+
+msgid "30%+ of sentences"
+msgstr "30%+ des phrases"
+
+msgid "Reading Fluency"
+msgstr "Fluidité de lecture"
+
+msgid "Complex Words"
+msgstr "Mots complexes"
+
+msgid "Use of simple vocabulary"
+msgstr "Utilisation d'un vocabulaire simple"
+
+msgid "< 10% complex words"
+msgstr "< 10% de mots complexes"
+
+msgid "Universal Comprehension"
+msgstr "Compréhension universelle"
+
+msgid "Context and Depth"
+msgstr "Contexte et profondeur"
+
+msgid "Clear Introduction"
+msgstr "Introduction claire"
+
+msgid "First paragraph contextualizes the topic"
+msgstr "Le premier paragraphe contextualise le sujet"
+
+msgid "Presence of hook and thesis"
+msgstr "Présence d'accroche et de thèse"
+
+msgid "Initial Engagement"
+msgstr "Engagement initial"
+
+msgid "Defined Conclusion"
+msgstr "Conclusion définie"
+
+msgid "Closing with summary or CTA"
+msgstr "Clôture avec résumé ou CTA"
+
+msgid "Presence of synthesis"
+msgstr "Présence de synthèse"
+
+msgid "Information retention"
+msgstr "Rétention de l'information"
+
+msgid "Internal Links"
+msgstr "Liens internes"
+
+msgid "References to other site content"
+msgstr "Références à d'autres contenus du site"
+
+msgid "3-5 internal links"
+msgstr "3-5 liens internes"
+
+msgid "Navigation and authority"
+msgstr "Navigation et autorité"
+
+msgid "External Links"
+msgstr "Liens externes"
+
+msgid "References to reliable external sources"
+msgstr "Références à des sources externes fiables"
+
+msgid "2-3 external links"
+msgstr "2-3 liens externes"
+
+msgid "Credibility"
+msgstr "Crédibilité"
+
+msgid "Practical Examples"
+msgstr "Exemples pratiques"
+
+msgid "Use cases and demonstrations"
+msgstr "Cas d'utilisation et démonstrations"
+
+msgid "Presence of examples"
+msgstr "Présence d'exemples"
+
+msgid "Applied Comprehension"
+msgstr "Compréhension appliquée"
+
+msgid "Generative Search Optimization"
+msgstr "Optimisation de la recherche générative"
+
+msgid "Opening Length"
+msgstr "Longueur d'Ouverture"
+
+msgid "First paragraph has the ideal extraction window (40-80 words)"
+msgstr "Le premier paragraphe a la fenêtre d'extraction idéale (40-80 mots)"
+
+msgid "40-80 initial words"
+msgstr "40-80 mots initiaux"
+
+msgid "Citation in ChatGPT/Perplexity"
+msgstr "Citation dans ChatGPT/Perplexity"
+
+msgid "Answer Nugget Density"
+msgstr "Densité de pépites de réponse"
+
+msgid "Density of direct answers in the content"
+msgstr "Densité des réponses directes dans le contenu"
+
+msgid "Minimum 6 answers/1000 words"
+msgstr "Minimum 6 réponses/1000 mots"
+
+msgid "Multiple AI citations"
+msgstr "Multiples citations IA"
+
+msgid "Answer Clarity"
+msgstr "Clarté de la réponse"
+
+msgid "Answers in 1-3 objective sentences"
+msgstr "Réponses en 1-3 phrases objectives"
+
+msgid "1-3 sentences per answer"
+msgstr "1-3 phrases par réponse"
+
+msgid "Accurate Extraction by AI"
+msgstr "Extraction précise par IA"
+
+msgid "Opening Definition Pattern"
+msgstr "Modèle de Définition d'Ouverture"
+
+msgid "First sentence uses a definition pattern: \"[Topic] is/means...\""
+msgstr ""
+"La première phrase utilise un modèle de définition : \"[Sujet] "
+"est/signifie…\""
+
+msgid "Presence of objective answer"
+msgstr "Présence d'une réponse objective"
+
+msgid "Featured snippet"
+msgstr "Extrait en vedette"
+
+msgid "FAQ Structure"
+msgstr "Structure FAQ"
+
+msgid "Formatted questions and answers"
+msgstr "Questions et réponses formatées"
+
+msgid "Q&A presence"
+msgstr "Présence de Q&R"
+
+msgid "People Also Ask"
+msgstr "Les gens demandent aussi"
+
+msgid "Clear Definitions"
+msgstr "Définitions claires"
+
+msgid "Terms defined explicitly"
+msgstr "Termes définis explicitement"
+
+msgid "Presence of \\\"is/are\\\""
+msgstr "Présence de \"est/sont\""
+
+msgid "Knowledge Panel"
+msgstr "Panneau de connaissances"
+
+msgid "Step by Step"
+msgstr "Étape par étape"
+
+msgid "Numbered instructions"
+msgstr "Instructions numérotées"
+
+msgid "Presence of ordered lists"
+msgstr "Présence de listes ordonnées"
+
+msgid "How-to Snippets"
+msgstr "Extraits How-to"
+
+msgid "Summary/TL;DR"
+msgstr "Résumé/TL;DR"
+
+msgid "Content summary"
+msgstr "Résumé du contenu"
+
+msgid "Presence of summary"
+msgstr "Présence d'un résumé"
+
+msgid "AI Citation"
+msgstr "Citation IA"
+
+msgid "Technical Formatting"
+msgstr "Formatage technique"
+
+msgid "Optimized Images"
+msgstr "Images optimisées"
+
+msgid "Alt text, title, compression"
+msgstr "Texte alternatif, titre, compression"
+
+msgid "100% with alt text"
+msgstr "100% avec texte alternatif"
+
+msgid "Accessibility and SEO"
+msgstr "Accessibilité et SEO"
+
+msgid "Embedded Videos"
+msgstr "Vidéos intégrées"
+
+msgid "Embed with transcription"
+msgstr "Intégration avec transcription"
+
+msgid "Presence of transcription"
+msgstr "Présence de transcription"
+
+msgid "Multimedia Engagement"
+msgstr "Engagement multimédia"
+
+msgid "Code Formatting"
+msgstr "Formatage de code"
+
+msgid "Syntax highlighting"
+msgstr "Mise en évidence de la syntaxe"
+
+msgid "Use of <pre><code>"
+msgstr "Utilisation de <pre><code>"
+
+msgid "Technical Readability"
+msgstr "Lisibilité technique"
+
+msgid "Structured Tables"
+msgstr "Tableaux structurés"
+
+msgid "Tabular data with headers"
+msgstr "Données tabulaires avec en-têtes"
+
+msgid "Use of <th> and <td>"
+msgstr "Utilisation de <th> et <td>"
+
+msgid "Data Extraction"
+msgstr "Extraction de données"
+
+msgid "Blockquotes"
+msgstr "Citations"
+
+msgid "Featured Snippets"
+msgstr "Extraits en vedette"
+
+msgid "Correct formatting"
+msgstr "Formatage correct"
+
+msgid "Idea attribution"
+msgstr "Attribution de l'idée"
+
+msgid "Authority and Trustworthiness"
+msgstr "Autorité et fiabilité"
+
+msgid "Author Identified"
+msgstr "Auteur identifié"
+
+msgid "Visible author information"
+msgstr "Informations visibles sur l'auteur"
+
+msgid "Author bio"
+msgstr "Biographie de l'auteur"
+
+msgid "E-E-A-T (Experience)"
+msgstr "E-E-A-T (Expérience)"
+
+msgid "Publication Date"
+msgstr "Date de publication"
+
+msgid "Clear and accessible date"
+msgstr "Date claire et accessible"
+
+msgid "ISO 8601 format"
+msgstr "Format ISO 8601"
+
+msgid "Topicality"
+msgstr "Actualité"
+
+msgid "Last Update"
+msgstr "Dernière mise à jour"
+
+msgid "Visible modification date"
+msgstr "Date de modification visible"
+
+msgid "Recency"
+msgstr "Récence"
+
+msgid "Temporal relevance"
+msgstr "Pertinence temporelle"
+
+msgid "Cited Sources"
+msgstr "Sources citées"
+
+msgid "References to reliable sources"
+msgstr "Références à des sources fiables"
+
+msgid "Quantity and quality"
+msgstr "Quantité et qualité"
+
+msgid "Reliability"
+msgstr "Fiabilité"
+
+msgid "Disclaimers/Warnings"
+msgstr "Avertissements / mises en garde"
+
+msgid "Legal notices when necessary"
+msgstr "Mentions légales si nécessaire"
+
+msgid "Appropriate presence"
+msgstr "Présence appropriée"
+
+msgid "Responsibility"
+msgstr "Responsabilité"
+
+msgid "Post Diagnostics"
+msgstr "Diagnostic des articles"
+
+msgid ""
+"Select a post to view detailed analysis with all AI optimization criteria"
+msgstr ""
+"Sélectionnez un article pour voir une analyse détaillée avec tous les "
+"critères d'optimisation IA"
+
+msgid "Filter by Status:"
+msgstr "Filtrer par statut :"
+
+msgid "All posts"
+msgstr "Tous les articles"
+
+msgid "Analyzed"
+msgstr "Analysés"
+
+msgid "Not Analyzed"
+msgstr "Non analysés"
+
+msgid "Select Post:"
+msgstr "Sélectionner un article :"
+
+msgid "Choose a post..."
+msgstr "Choisissez un article..."
+
+msgid "Overall Score"
+msgstr "Score global"
+
+msgid "Diagnostic Criteria for AI Optimization"
+msgstr "Critères de diagnostic pour l'optimisation IA"
+
+msgid "Criterion"
+msgstr "Critère"
+
+msgid "Description"
+msgstr "Description"
+
+msgid "Metric"
+msgstr "Métrique"
+
+msgid "Impact for AI"
+msgstr "Impact pour l'IA"
+
+msgid "Score"
+msgstr "Score"
+
+msgid "Recommendations"
+msgstr "Recommandations"
+
+msgid "Reviews"
+msgstr "Avis"
+
+msgid "Important"
+msgstr "Important"
+
+msgid "Suggestions"
+msgstr "Suggestions"
+
+msgid "Analyze Again"
+msgstr "Analyser à nouveau"
+
+msgid "Loading analysis..."
+msgstr "Chargement de l'analyse..."
+
+msgid "See Recommendations"
+msgstr "Voir les recommandations"
+
+msgid "Analyzed Posts"
+msgstr "Articles analysés"
+
+msgid "Average Score"
+msgstr "Score moyen"
+
+msgid "Latest Analyses"
+msgstr "Dernières analyses"
+
+msgid "Access Dashboard"
+msgstr "Accéder au tableau de bord"
+
+msgid "Last analysis: "
+msgstr "Dernière analyse : "
+
+msgid "Analysis by Category"
+msgstr "Analyse par catégorie"
+
+msgid "This post has not been analyzed yet."
+msgstr "Cet article n'a pas encore été analysé."
+
+msgid "Analyze Now"
+msgstr "Analyser maintenant"
+
+msgid "See Full Report"
+msgstr "Voir le rapport complet"
+
+msgid "Analyzing post..."
+msgstr "Analyse de l'article en cours..."
+
+msgid "GEO Optimizer Settings"
+msgstr "Paramètres de GEO Optimizer"
+
+msgid "Manage the plugin settings for AI optimization"
+msgstr "Gérer les paramètres du plugin pour l'optimisation IA"
+
+msgid "File Generation for AI"
+msgstr "Génération de fichiers pour IA"
+
+msgid "Configure automatic file generation for better indexing by AI models."
+msgstr ""
+"Configurer la génération automatique de fichiers pour une meilleure "
+"indexation par les modèles IA."
+
+msgid "Generate llm-full.txt file"
+msgstr "Générer le fichier llm-full.txt"
+
+msgid "File created"
+msgstr "Fichier créé"
+
+msgid ""
+"Complete and structured map of all important content on your site for "
+"language models."
+msgstr ""
+"Carte complète et structurée de tout le contenu important de votre site pour"
+" les modèles de langage."
+
+msgid "Last update:"
+msgstr "Dernière mise à jour :"
+
+msgid "Generate Now"
+msgstr "Générer maintenant"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Generate llms.txt file"
+msgstr "Générer le fichier llms.txt"
+
+msgid ""
+"The llms.txt file is a standard for language models to access information "
+"from your site."
+msgstr ""
+"Le fichier llms.txt est une norme pour que les modèles de langage accèdent "
+"aux informations de votre site."
+
+msgid "Generate ai.txt file"
+msgstr "Générer le fichier ai.txt"
+
+msgid ""
+"The ai.txt file contains structured information about your site for better "
+"understanding by AI models."
+msgstr ""
+"Le fichier ai.txt contient des informations structurées sur votre site pour "
+"une meilleure compréhension par les modèles IA."
+
+msgid "List LLM files in robots.txt"
+msgstr "Lister les fichiers LLM dans robots.txt"
+
+msgid "Configured"
+msgstr "Configuré"
+
+msgid "Not configured"
+msgstr "Non configuré"
+
+msgid ""
+"Adds explicit permissions in robots.txt for AI crawlers to access llm-"
+"full.txt, llms.txt, and ai.txt files."
+msgstr ""
+"Ajoute des permissions explicites dans robots.txt pour que les crawlers IA "
+"accèdent aux fichiers llm-full.txt, llms.txt et ai.txt."
+
+msgid "Update robots.txt"
+msgstr "Mettre à jour robots.txt"
+
+msgid "Schema Markup Generation (JSON-LD)"
+msgstr "Génération de Schema Markup (JSON-LD)"
+
+msgid ""
+"Configure automatic generation of Schema Markup for better understanding by "
+"AI engines."
+msgstr ""
+"Configurer la génération automatique de Schema Markup pour une meilleure "
+"compréhension par les moteurs IA."
+
+msgid ""
+"When enabled, the plugin automatically generates Schema Markup (JSON-LD) for"
+" your posts."
+msgstr ""
+"Lorsque activé, le plugin génère automatiquement le Schema Markup (JSON-LD) "
+"pour vos articles."
+
+msgid "Supported schemas:"
+msgstr "Schemas supportés :"
+
+msgid "Open Graph Meta Tags Generation"
+msgstr "Génération de balises méta Open Graph"
+
+msgid ""
+"Configure automatic generation of Open Graph meta tags for better social "
+"sharing and visibility in AI engines."
+msgstr ""
+"Configurer la génération automatique des balises méta Open Graph pour un "
+"meilleur partage social et visibilité dans les moteurs IA."
+
+msgid "Enable Open Graph Generation"
+msgstr "Activer la génération Open Graph"
+
+msgid "SEO Plugin detected"
+msgstr "Plugin SEO détecté"
+
+msgid ""
+"When enabled, the plugin automatically generates Open Graph meta tags for "
+"your posts and pages."
+msgstr ""
+"Lorsque activé, le plugin génère automatiquement les balises méta Open Graph"
+" pour vos articles et pages."
+
+msgid ""
+"An SEO plugin has been detected. Disable Open Graph in the SEO plugin to "
+"avoid duplicate tags."
+msgstr ""
+"Un plugin SEO a été détecté. Désactivez Open Graph dans le plugin SEO pour "
+"éviter les balises en double."
+
+msgid "Generated tags:"
+msgstr "Balises générées :"
+
+msgid "Post/page title"
+msgstr "Titre de l'article/page"
+
+msgid "Description/summary of the content"
+msgstr "Description/résumé du contenu"
+
+msgid "Post Featured Image"
+msgstr "Image mise en avant de l'article"
+
+msgid "Post's canonical URL"
+msgstr "URL canonique de l'article"
+
+msgid "Content type (article/website)"
+msgstr "Type de contenu (article/site web)"
+
+msgid "Site logo/icon"
+msgstr "Logo/icône du site"
+
+msgid "Output example:"
+msgstr "Exemple de sortie :"
+
+msgid "Data Management"
+msgstr "Gestion des données"
+
+msgid "Manage the analytics data stored by the plugin."
+msgstr "Gérer les données analytiques stockées par le plugin."
+
+msgid "Delete All Analyses"
+msgstr "Supprimer toutes les analyses"
+
+msgid ""
+"This action will remove all analysis data from posts and products. The posts"
+" and products will not be affected, only the GEO Optimizer analysis data "
+"will be removed."
+msgstr ""
+"Cette action supprimera toutes les données d'analyse des articles et "
+"produits. Les articles et produits ne seront pas affectés, seules les "
+"données d'analyse de GEO Optimizer seront supprimées."
+
+msgid "Warning: This action cannot be undone!"
+msgstr "Attention : cette action est irréversible !"
+
+msgid "Plugin Information"
+msgstr "Informations sur le plugin"
+
+msgid "Version:"
+msgstr "Version :"
+
+msgid "Author:"
+msgstr "Auteur :"
+
+msgid "License:"
+msgstr "Licence :"
+
+msgid "Save Settings"
+msgstr "Enregistrer les paramètres"
+
+msgid "Total Posts"
+msgstr "Total des articles"
+
+msgid "Score Distribution"
+msgstr "Répartition des scores"
+
+msgid "Statistics"
+msgstr "Statistiques"
+
+msgid "Excellent (80+)"
+msgstr "Excellent (80+)"
+
+msgid "Good (50-79)"
+msgstr "Bon (50-79)"
+
+msgid "Needs Improvement (<50)"
+msgstr "Doit être amélioré (<50)"
+
+msgid "Critical"
+msgstr "Critique"
+
+msgid "points"
+msgstr "points"
+
+msgid "Adjust to 1-2% density"
+msgstr "Ajuster à 1-2% de densité"
+
+msgid "Pro Version"
+msgstr "Version Pro"
+
+msgid "License activated successfully! Pro features are now unlocked."
+msgstr ""
+"Licence activée avec succès ! Les fonctionnalités Pro sont débloquées."
+
+msgid "Please enter a license key."
+msgstr "Veuillez saisir une clé de licence."
+
+msgid "Invalid or already used license key."
+msgstr "Clé de licence invalide ou déjà utilisée."
+
+msgid "No active license found."
+msgstr "Aucune licence active trouvée."
+
+msgid "License deactivated. You can now activate it on another site."
+msgstr ""
+"Licence désactivée. Vous pouvez maintenant l'activer sur un autre site."
+
+msgid "Are you sure you want to deactivate the license on this site?"
+msgstr "Êtes-vous sûr de vouloir désactiver la licence sur ce site ?"
+
+msgid "GEO Optimizer Pro — Active"
+msgstr "GEO Optimizer Pro — Actif"
+
+msgid "All Pro features are unlocked on this site."
+msgstr "Toutes les fonctionnalités Pro sont débloquées sur ce site."
+
+msgid "License key"
+msgstr "Clé de licence"
+
+msgid "Registered email"
+msgstr "E-mail enregistré"
+
+msgid "Validity"
+msgstr "Validité"
+
+msgid "Lifetime"
+msgstr "À vie"
+
+msgid "%d day remaining"
+msgstr "%d jour restant"
+
+msgid "%d days remaining"
+msgstr "%d jours restants"
+
+msgid "Activated on"
+msgstr "Activé le"
+
+msgid "Deactivate on this site"
+msgstr "Désactiver sur ce site"
+
+msgid "Take your GEO score to the next level"
+msgstr "Portez votre score GEO au niveau supérieur"
+
+msgid "Get Pro Version"
+msgstr "Obtenir la Version Pro"
+
+msgid "Real-time analysis"
+msgstr "Analyse en temps réel"
+
+msgid "Most requested feature"
+msgstr "Fonctionnalité la plus demandée"
+
+msgid "AI-powered suggestions"
+msgstr "Suggestions générées par IA"
+
+msgid "Score history"
+msgstr "Historique des scores"
+
+msgid "Exportable PDF report"
+msgstr "Rapport PDF exportable"
+
+msgid "Advanced GEO criteria"
+msgstr "Critères GEO avancés"
+
+msgid "Priority support"
+msgstr "Support prioritaire"
+
+msgid "Already have a license?"
+msgstr "Vous avez déjà une licence ?"
+
+msgid "Enter your key below to activate Pro features on this site."
+msgstr "Saisissez votre clé ci-dessous pour activer les fonctionnalités Pro."
+
+msgid "Activate license"
+msgstr "Activer la licence"
+
+msgid "Keep only one H1 — multiple H1s break AI topic mapping"
+msgstr ""
+"Gardez un seul H1 — plusieurs H1 brisent le mapping thématique de l'IA"
+
+msgid "Blocks over 100 words reduce AI extraction — split into shorter units"
+msgstr ""
+"Les blocs de plus de 100 mots réduisent l'extraction IA — divisez en unités "
+"plus courtes"
+
+msgid "Sentences over 20 words lower readability scores — aim for 15-20"
+msgstr ""
+"Les phrases de plus de 20 mots abaissent la lisibilité — visez 15-20 mots"
+
+msgid ""
+"Bullet and numbered lists are extracted 3x more often by AI answer engines"
+msgstr ""
+"Les listes à puces sont extraites 3x plus souvent par les moteurs de réponse"
+" IA"
+
+msgid "Above 2% triggers spam filters — vary terms to keep 1-2% density"
+msgstr ""
+"Au-dessus de 2% déclenche les filtres anti-spam — variez les termes pour "
+"rester à 1-2%"
+
+msgid "Write 150-160 chars — AI uses this as the primary content summary"
+msgstr ""
+"Rédigez 150-160 caractères — l'IA utilise ceci comme résumé principal du "
+"contenu"
+
+msgid "At least 3 internal links signal topical depth to search engines"
+msgstr ""
+"Au moins 3 liens internes signalent la profondeur thématique aux moteurs de "
+"recherche"
+
+msgid "First paragraph over 80 words — AI prefers concise 40-80 word openings"
+msgstr ""
+"Premier paragraphe de plus de 80 mots — l'IA préfère des ouvertures de 40-80"
+" mots"
+
+msgid "First paragraph under 40 words — expand to give AI enough context"
+msgstr ""
+"Premier paragraphe de moins de 40 mots — développez pour donner assez de "
+"contexte à l'IA"
+
+msgid "Add a 40-80 word answer at the top — this is the AI extraction window"
+msgstr ""
+"Ajoutez une réponse de 40-80 mots en haut — c'est la fenêtre d'extraction de"
+" l'IA"
+
+msgid "Add structured definitions — \"[Term] is/means [explanation]\" per section"
+msgstr ""
+"Ajoutez des définitions structurées — \"[Terme] est/signifie [explication]\""
+" par section"
+
+msgid "Opening has 4+ sentences — reduce to 1-3 for cleaner AI extraction"
+msgstr ""
+"L'ouverture a 4+ phrases — réduisez à 1-3 pour une extraction IA plus propre"
+
+msgid "Use 1 H1 and at least 2 H2 — AIs map topics through heading structure"
+msgstr ""
+"Utilisez 1 H1 et au moins 2 H2 — les IA cartographient les sujets via la "
+"structure des titres"
+
+msgid "Paragraphs over 100 words lose AI attention — aim for 40-100 words"
+msgstr ""
+"Les paragraphes de plus de 100 mots perdent l'attention de l'IA — visez "
+"40-100 mots"
+
+msgid "Sentences over 20 words drop readability — keep between 15-20 words"
+msgstr ""
+"Les phrases de plus de 20 mots réduisent la lisibilité — gardez entre 15-20 "
+"mots"
+
+msgid "Bullet/numbered lists are extracted 3x more often by AI answer engines"
+msgstr ""
+"Les listes sont extraites 3x plus souvent par les moteurs de réponse IA"
+
+msgid "Add blockquotes for citations or code blocks if the topic is technical"
+msgstr ""
+"Ajoutez des blockquotes pour les citations ou des blocs de code si le sujet "
+"est technique"
+
+msgid "Keyword absent or above 2% — vary terms and keep density at 1-2%"
+msgstr ""
+"Mot-clé absent ou au-dessus de 2% — variez les termes et maintenez la "
+"densité à 1-2%"
+
+msgid ""
+"Repetitive vocabulary signals thin content — use synonyms and related terms"
+msgstr ""
+"Un vocabulaire répétitif signale un contenu faible — utilisez des synonymes "
+"et termes connexes"
+
+msgid ""
+"Cite people, places, and organizations — entities boost topical authority"
+msgstr ""
+"Citez des personnes, lieux et organisations — les entités renforcent "
+"l'autorité thématique"
+
+msgid ""
+"Add connectives (therefore, however, moreover) to link ideas between "
+"paragraphs"
+msgstr ""
+"Ajoutez des connecteurs (donc, cependant, de plus) pour relier les idées "
+"entre paragraphes"
+
+msgid ""
+"Sections under 100 words signal shallow coverage — expand key subtopics"
+msgstr ""
+"Les sections de moins de 100 mots signalent une couverture superficielle — "
+"développez les sous-thèmes"
+
+msgid ""
+"Title under 50 or over 60 chars — include the keyword within that range"
+msgstr ""
+"Titre de moins de 50 ou plus de 60 caractères — incluez le mot-clé dans "
+"cette plage"
+
+msgid "Write 150-160 chars — AI uses meta description as the content preview"
+msgstr ""
+"Rédigez 150-160 caractères — l'IA utilise la méta description comme aperçu "
+"du contenu"
+
+msgid "Add BlogPosting JSON-LD — structured data doubles AI citation chances"
+msgstr ""
+"Ajoutez JSON-LD BlogPosting — les données structurées doublent les chances "
+"de citation par IA"
+
+msgid ""
+"Missing OG title, description, or image reduces social and AI visibility"
+msgstr ""
+"Titre OG, description ou image manquants — cela réduit la visibilité sociale"
+" et IA"
+
+msgid "Use a 2-6 word slug with the main keyword — avoid numeric or long URLs"
+msgstr ""
+"Utilisez un slug de 2-6 mots avec le mot-clé principal — évitez les URL "
+"numériques ou longues"
+
+msgid ""
+"Long words and sentences reduce AI extractability — simplify the phrasing"
+msgstr ""
+"Les mots et phrases longs réduisent l'extractabilité IA — simplifiez la "
+"formulation"
+
+msgid "Over 30% passive constructions — rewrite key sentences in active voice"
+msgstr ""
+"Plus de 30% de constructions passives — réécrivez les phrases clés à la voix"
+" active"
+
+msgid "Same word appears too often — use synonyms to signal vocabulary depth"
+msgstr ""
+"Le même mot apparaît trop souvent — utilisez des synonymes pour signaler la "
+"richesse lexicale"
+
+msgid ""
+"Add sequence and example markers (first, next, for example, in summary) to "
+"guide reader flow"
+msgstr ""
+"Utilisez des marqueurs de séquence et d'exemple (d'abord, ensuite, par "
+"exemple, en résumé) pour guider le lecteur"
+
+msgid ""
+"Over 40% of words exceed 8 characters — replace with shorter alternatives"
+msgstr ""
+"Plus de 40% des mots dépassent 8 caractères — remplacez par des alternatives"
+" plus courtes"
+
+msgid "First paragraph under 50 words — give AI enough context from the start"
+msgstr ""
+"Premier paragraphe de moins de 50 mots — donnez à l'IA assez de contexte dès"
+" le début"
+
+msgid ""
+"Add a conclusion heading or closing paragraph to signal content closure"
+msgstr ""
+"Ajoutez un titre de conclusion ou un paragraphe final pour signaler la "
+"clôture du contenu"
+
+msgid "Add 3-5 internal links — they signal topical depth to crawlers and AIs"
+msgstr ""
+"Ajoutez 3-5 liens internes — ils signalent la profondeur thématique aux "
+"crawlers et IA"
+
+msgid "Cite 2-4 external sources with real anchor text — not image-only links"
+msgstr ""
+"Citez 2-4 sources externes avec du vrai texte d'ancre — pas seulement des "
+"liens d'image"
+
+msgid "Add \"for example\" or \"such as\" — concrete examples increase citability"
+msgstr ""
+"Ajoutez \"par exemple\" ou \"comme\" — les exemples concrets augmentent la "
+"citabilité IA"
+
+msgid "First sentence must answer the title — \"[Topic] is/means [explanation]\""
+msgstr ""
+"La première phrase doit répondre au titre — \"[Sujet] est/signifie "
+"[explication]\""
+
+msgid ""
+"Add H2 questions with direct answers — FAQ feeds People Also Ask directly"
+msgstr ""
+"Ajoutez des questions en H2 avec des réponses directes — le FAQ alimente "
+"\"Les gens demandent aussi\""
+
+msgid ""
+"Each section should define its key term — \"[Term] is [clear explanation]\""
+msgstr ""
+"Chaque section doit définir son terme clé — \"[Terme] est [explication "
+"claire]\""
+
+msgid ""
+"Add a numbered list for processes — AIs extract ordered steps as answers"
+msgstr ""
+"Ajoutez une liste numérotée pour les processus — les IA extraient les étapes"
+" ordonnées comme réponses"
+
+msgid ""
+"Add a TL;DR heading or summary block — AI extracts these as quick answers"
+msgstr ""
+"Ajoutez un titre TL;DR ou un bloc de résumé — l'IA les extrait comme "
+"réponses rapides"
+
+msgid ""
+"Every image needs descriptive alt text — AIs cannot read images without it"
+msgstr ""
+"Chaque image nécessite un texte alt descriptif — les IA ne peuvent pas lire "
+"les images sans lui"
+
+msgid ""
+"Videos increase dwell time and signal rich content to ranking algorithms"
+msgstr ""
+"Les vidéos augmentent le temps de visite et signalent un contenu riche aux "
+"algorithmes"
+
+msgid ""
+"Wrap code in <pre><code> blocks — unformatted code is ignored by crawlers"
+msgstr ""
+"Enveloppez le code dans des blocs <pre><code> — le code non formaté est "
+"ignoré par les crawlers"
+
+msgid ""
+"Tabular data is highly extractable — AIs parse tables as structured facts"
+msgstr ""
+"Les données tabulaires sont très extractibles — les IA analysent les "
+"tableaux comme faits structurés"
+
+msgid ""
+"Use blockquotes for key claims — they signal high-priority content to AIs"
+msgstr ""
+"Utilisez des blockquotes pour les affirmations clés — ils signalent du "
+"contenu prioritaire aux IA"
+
+msgid ""
+"Add author name and bio over 50 chars — E-E-A-T requires visible expertise"
+msgstr ""
+"Ajoutez le nom de l'auteur et une bio de plus de 50 caractères — E-E-A-T "
+"exige une expertise visible"
+
+msgid "Content over 2 years old scores lower — consider a refresh or update"
+msgstr ""
+"Le contenu de plus de 2 ans obtient un score inférieur — envisagez une mise "
+"à jour"
+
+msgid ""
+"Last update over 30 days ago — AIs prefer fresh, recently reviewed content"
+msgstr ""
+"Dernière mise à jour il y a plus de 30 jours — les IA préfèrent un contenu "
+"frais et récemment révisé"
+
+msgid ""
+"Cite at least 3 external sources with visible anchor text — not image links"
+msgstr ""
+"Citez au moins 3 sources externes avec du texte d'ancre visible — pas de "
+"liens d'image"
+
+msgid ""
+"Add disclaimers for medical, financial, or legal content when applicable"
+msgstr ""
+"Ajoutez des avertissements pour le contenu médical, financier ou juridique "
+"si applicable"
+
+msgid "Auto-generate settings saved."
+msgstr "Paramètres de génération automatique enregistrés."
+
+msgid "Active Pro license required."
+msgstr "Licence Pro active requise."
+
+msgid "Auto-generate — Pro"
+msgstr "Génération automatique — Pro"
+
+msgid "Available in Pro Version"
+msgstr "Disponible dans la version Pro"
+
+msgid "Auto-generate:"
+msgstr "Générer automatiquement :"
+
+msgid "Disabled"
+msgstr "Désactivé"
+
+msgid "On each new post"
+msgstr "À la publication"
+
+msgid "On new post"
+msgstr "À la publication"
+
+msgid "On new product"
+msgstr "Au nouveau produit"
+
+msgid "On each new product"
+msgstr "Au nouveau produit"
+
+msgid "Daily"
+msgstr "Quotidien"
+
+msgid "Weekly"
+msgstr "Hebdomadaire"
+
+msgid "Generates on each new post"
+msgstr "Génère à chaque nouvelle publication"
+
+msgid "Auto-generated on:"
+msgstr "Généré automatiquement le :"
+
+msgid "Auto-generation failed on:"
+msgstr "Échec de la génération automatique le :"
+
+msgid "Settings saved."
+msgstr "Paramètres enregistrés."
+
+msgid "Error saving settings."
+msgstr "Erreur lors de l'enregistrement."
+
+msgid "Permission denied."
+msgstr "Permission refusée."
+
+msgid "Once a week"
+msgstr "Une fois par semaine"
+
+msgid "Manual generation only"
+msgstr "Génération manuelle uniquement"
+
+msgid "Generates whenever a post is published"
+msgstr "Génère à chaque publication d'un article"
+
+msgid "Generates once a day automatically"
+msgstr "Génère automatiquement une fois par jour"
+
+msgid "Generates once a week automatically"
+msgstr "Génère automatiquement une fois par semaine"
+
+msgid "Will generate on the next published post."
+msgstr "Sera généré lors de la prochaine publication."
+
+msgid "Next auto-generation:"
+msgstr "Prochaine génération automatique :"
+
+msgid "Saving..."
+msgstr "Enregistrement..."
+
+msgid "Saved!"
+msgstr "Enregistré !"
+
+msgid "Competitor Analysis"
+msgstr "Analyse des Concurrents"
+
+msgid ""
+"Check if your competitors have GEO optimization files (llm-full.txt, "
+"llms.txt, ai.txt)."
+msgstr ""
+"Vérifiez si vos concurrents ont des fichiers d'optimisation GEO (llm-"
+"full.txt, llms.txt, ai.txt)."
+
+msgid "Add Competitor"
+msgstr "Ajouter un Concurrent"
+
+msgid "Analyze"
+msgstr "Analyser"
+
+msgid "Re-analyze"
+msgstr "Réanalyser"
+
+msgid "File found"
+msgstr "Fichier trouvé"
+
+msgid "File not found"
+msgstr "Fichier introuvable"
+
+msgid "Access blocked by server (403)"
+msgstr "Accès bloqué par le serveur (403)"
+
+msgid "Authentication required (401)"
+msgstr "Authentification requise (401)"
+
+msgid "Rate limit reached (429)"
+msgstr "Limite de requêtes atteinte (429)"
+
+msgid "Server did not respond (timeout)"
+msgstr "Le serveur n'a pas répondu (timeout)"
+
+msgid "Domain not found"
+msgstr "Domaine introuvable"
+
+msgid "Analyzed at"
+msgstr "Analysé le"
+
+msgid "Competitors saved."
+msgstr "Concurrents enregistrés."
+
+msgid "Access blocked"
+msgstr "Accès bloqué"
+
+msgid "Pro · %d of %d competitors"
+msgstr "Pro · %d sur %d concurrents"
+
+msgid "%d of %d added"
+msgstr "%d sur %d ajoutés"
+
+msgid "of"
+msgstr "sur"
+
+msgid "competitors"
+msgstr "concurrents"
+
+msgid "Free plan limit exceeded"
+msgstr "Limite du plan gratuit dépassée"
+
+msgid ""
+"Your plan allows %d competitor. You have %d saved. Only the first will be "
+"active. <a href=\"%s\">Upgrade to Pro</a> to restore all."
+msgstr ""
+"Votre plan permet %d concurrent. Vous en avez %d enregistrés. Seul le "
+"premier sera actif. <a href=\"%s\">Passer à Pro</a> pour tout restaurer."
+
+msgid "Unlock"
+msgstr "Débloquer"
+
+msgid "Upgrade to Pro to unlock"
+msgstr "Passez à Pro pour débloquer"
+
+msgid "No AI directives found"
+msgstr "Aucune directive IA trouvée"
+
+msgid "Found"
+msgstr "Trouvé"
+
+msgid "Not found"
+msgstr "Non trouvé"
+
+msgid "robots.txt found"
+msgstr "robots.txt trouvé"
+
+msgid "robots.txt not found"
+msgstr "robots.txt non trouvé"
+
+msgid "%d bot blocked"
+msgstr "%d bot bloqué"
+
+msgid "%d bots blocked"
+msgstr "%d bots bloqués"
+
+msgid "%d bot allowed"
+msgstr "%d bot autorisé"
+
+msgid "%d bots allowed"
+msgstr "%d bots autorisés"
+
+msgid "SSL/TLS connection rejected"
+msgstr "Connexion SSL/TLS rejetée"
+
+msgid "No response received"
+msgstr "Aucune réponse reçue"
+
+msgid "What we check"
+msgstr "Ce que nous vérifions"
+
+msgid "No AI directives"
+msgstr "Aucune directive IA"
+
+msgid ""
+"Standard GEO files that help AI models understand your site's content and "
+"purpose. Having these files is the foundation of GEO optimization."
+msgstr ""
+"Fichiers GEO standard qui aident les modèles d'IA à comprendre le contenu et"
+" l'objectif de votre site. Avoir ces fichiers est la base de l'optimisation "
+"GEO."
+
+msgid ""
+"We check if the site's robots.txt has directives for known AI crawlers "
+"(GPTBot, ClaudeBot, Google-Extended, PerplexityBot and others). Blocking "
+"these bots reduces AI visibility."
+msgstr ""
+"Nous vérifions si le robots.txt du site contient des directives pour les "
+"crawlers IA connus (GPTBot, ClaudeBot, Google-Extended, PerplexityBot et "
+"autres). Bloquer ces bots réduit la visibilité IA."
+
+msgid ""
+"Emerging protocol for AI agent discovery (Agent Communication Protocol). We "
+"only check if the file exists — the standard is still being defined."
+msgstr ""
+"Protocole émergent pour la découverte d'agents IA (Agent Communication "
+"Protocol). Nous vérifions uniquement si le fichier existe — le standard est "
+"encore en cours de définition."
+
+msgid ""
+"Universal Commerce Protocol — Google's emerging standard for AI agent "
+"control and governance. We only check if the file exists — announced January"
+" 2026, not yet widespread."
+msgstr ""
+"Universal Commerce Protocol — standard émergent de Google pour le contrôle "
+"et la gouvernance des agents IA. Nous vérifions uniquement si le fichier "
+"existe — annoncé en janvier 2026, pas encore répandu."
+
+msgid ""
+"Check if your competitors have GEO optimization files, AI directives in "
+"robots.txt and emerging protocols ACP and UCP."
+msgstr ""
+"Vérifiez si vos concurrents ont des fichiers d'optimisation GEO, des "
+"directives IA dans robots.txt et les protocoles émergents ACP et UCP."
+
+msgid "AI Agent Visibility"
+msgstr "Visibilité pour les agents IA"
+
+msgid ""
+"Status of GEO files, AI directives and emerging protocols on this site."
+msgstr ""
+"Statut des fichiers GEO, directives IA et protocoles émergents sur ce site."
+
+msgid "Update"
+msgstr "Mettre à jour"
+
+msgid "Click \"Update\" to analyze this site."
+msgstr "Cliquez sur \"Mettre à jour\" pour analyser ce site."
+
+msgid "Score Over Time"
+msgstr "Score dans le Temps"
+
+msgid "Urgent Posts"
+msgstr "Posts Urgents"
+
+msgid "Analyzing more posts to build the history."
+msgstr "Analysez plus de posts pour construire l'historique."
+
+msgid "No posts need urgent attention."
+msgstr "Aucun post ne nécessite une attention urgente."
+
+msgid "Edit post"
+msgstr "Modifier le post"
+
+msgid "Lowest Score Posts"
+msgstr "Posts à faible score et ajustements urgents"
+
+msgid "Analyzed / Excellent (80+)"
+msgstr "Analysés / Excellents (80+)"
+
+msgid "Analyzed / Good (50-79)"
+msgstr "Analysés / Bons (50-79)"
+
+msgid "Analyzed / Need Improvement (<50)"
+msgstr "Analysés / À Améliorer (<60)"
+
+msgid "View Recommendations"
+msgstr "Voir les Recommandations"
+
+msgid "Edit Post"
+msgstr "Modifier le Post"
+
+msgid "Focus Keyword"
+msgstr "Mot-clé Principal"
+
+msgid "Keyword imported automatically from %s. Fill in below to override."
+msgstr ""
+"Mot-clé importé automatiquement depuis %s. Remplissez ci-dessous pour le "
+"remplacer."
+
+msgid "e.g.: email marketing"
+msgstr "ex : email marketing"
+
+msgid "Used to evaluate keyword density and vocabulary richness."
+msgstr ""
+"Utilisé pour évaluer la densité des mots-clés et la richesse du vocabulaire."
+
+msgid "Last analysis:"
+msgstr "Dernière analyse :"
+
+msgid "Not analyzed yet."
+msgstr "Pas encore analysé."
+
+msgid "Structure"
+msgstr "Structure"
+
+msgid "Semantic"
+msgstr "Sémantique"
+
+msgid "SEO"
+msgstr "SEO"
+
+msgid "Context"
+msgstr "Contexte"
+
+msgid "Generative"
+msgstr "Génératif"
+
+msgid "Technical"
+msgstr "Technique"
+
+msgid "Authority"
+msgstr "Autorité"
+
+msgid "Content Structure"
+msgstr "Structure du Contenu"
+
+msgid "Semantic Analysis"
+msgstr "Analyse Sémantique"
+
+msgid "Generative Search"
+msgstr "Recherche Générative"
+
+msgid "Highest Score Posts"
+msgstr "Articles avec les Meilleures Notes"
+
+msgid "Export Dashboard as PDF"
+msgstr "Exporter le Tableau de Bord en PDF"
+
+msgid "PDF export is available in the Pro plan."
+msgstr "L'export PDF est disponible dans le plan Pro."
+
+msgid "Upgrade to Pro"
+msgstr "Upgrade vers Pro"
+
+msgid "PDF generated successfully!"
+msgstr "PDF généré avec succès !"
+
+msgid "Error generating PDF."
+msgstr "Erreur lors de la génération du PDF."
+
+msgid "Connection error. Try again."
+msgstr "Erreur de connexion. Réessayez."
+
+msgid "PDF export requires an active Pro license."
+msgstr "L'export PDF nécessite une licence Pro active."
+
+msgid "No analyzed posts yet."
+msgstr "Aucun article analysé pour le moment."
+
+msgid "Activate License"
+msgstr "Activer la Licence"
+
+msgid "Unlock the full power of GEO Optimizer"
+msgstr "Débloquez toute la puissance de GEO Optimizer"
+
+msgid ""
+"Automatically generate AI visibility files, export reports, and keep your "
+"site optimized for generative search engines."
+msgstr ""
+"Générez automatiquement des fichiers de visibilité IA, exportez des rapports"
+" et gardez votre site optimisé pour les moteurs de recherche génératifs."
+
+msgid "30-day money-back guarantee · Secure checkout by Freemius"
+msgstr "Garantie 30 jours · Paiement sécurisé par Freemius"
+
+msgid "Auto-generate AI files"
+msgstr "Générer les fichiers IA automatiquement"
+
+msgid ""
+"Automatically create and update llms.txt, ai.txt and llm-full.txt whenever "
+"you publish or update content."
+msgstr ""
+"Crée et met à jour automatiquement llms.txt, ai.txt et llm-full.txt à chaque"
+" publication ou mise à jour."
+
+msgid "PDF Dashboard Export"
+msgstr "Exporter le Tableau de Bord en PDF"
+
+msgid ""
+"Export a complete PDF report of your GEO scores, AI visibility status and "
+"top/lowest posts."
+msgstr ""
+"Exportez un rapport PDF complet avec vos scores GEO, statut de visibilité IA"
+" et meilleurs/pires articles."
+
+msgid "Priority Support"
+msgstr "Support Prioritaire"
+
+msgid "Get direct access to our support team with priority response times."
+msgstr ""
+"Accès direct à notre équipe de support avec des temps de réponse "
+"prioritaires."
+
+msgid "All future features"
+msgstr "Toutes les fonctionnalités futures"
+
+msgid ""
+"All upcoming Pro features included automatically — score history, AI "
+"rewrites, WooCommerce integration and more."
+msgstr ""
+"Toutes les prochaines fonctionnalités Pro incluses automatiquement : "
+"réécriture IA, WooCommerce ACP et plus."
+
+msgid "Manage Account"
+msgstr "Gérer le Compte"
+
+msgid "PRO VERSION"
+msgstr "VERSION PRO"
+
+msgid ""
+"All upcoming Pro features included automatically: AI rewrites, WooCommerce "
+"ACP and more."
+msgstr ""
+"Toutes les prochaines fonctionnalités Pro incluses automatiquement : "
+"réécriture IA, WooCommerce ACP et plus."
+
+msgid "Activate your license"
+msgstr "Activer votre licence"
+
+msgid "Enter the license key you received by email after purchase."
+msgstr "Entrez la clé de licence reçue par email après votre achat."
+
+msgid "Your license key"
+msgstr "Votre clé de licence"
+
+msgid "Email used at purchase (optional)"
+msgstr "Email utilisé lors de l'achat (optionnel)"
+
+msgid "Activate"
+msgstr "Activer"
+
+msgid "Don't have a license yet?"
+msgstr "Pas encore de licence ?"
+
+msgid "Buy Pro →"
+msgstr "Acheter Pro →"
+
+msgid "Please enter your license key."
+msgstr "Veuillez entrer votre clé de licence."
+
+msgid "Connection error. Please try again."
+msgstr "Erreur de connexion. Veuillez réessayer."
+
+msgid "Pro license activated successfully!"
+msgstr "Licence Pro activée avec succès !"
+
+msgid "License deactivated successfully."
+msgstr "Licence désactivée avec succès."
+
+msgid "Invalid license key. Please check and try again."
+msgstr "Clé de licence invalide. Vérifiez et réessayez."
+
+msgid "No active license to deactivate."
+msgstr "Aucune licence active à désactiver."
+
+msgid "Use this to move the license to another site."
+msgstr "Utilisez ceci pour déplacer la licence vers un autre site."
+
+msgid "Account"
+msgstr "Compte"
+
+msgid "Plan"
+msgstr "Plan"
+
+msgid "Annual"
+msgstr "Annuel"
+
+msgid "Automatically generated when publishing"
+msgstr "Généré automatiquement lors de la publication"
+
+msgid "Generated when analysis detects FAQ"
+msgstr "Généré quand l'analyse détecte une FAQ"
+
+msgid "Generated when analysis detects tutorial"
+msgstr "Généré quand l'analyse détecte un tutoriel"
+
+msgid "AI Integrations"
+msgstr "Intégrations IA"
+
+msgid ""
+"Configure API keys to enable AI-powered rewriting. The keys are stored "
+"securely and used only on your server."
+msgstr ""
+"Configurez les clés API pour activer la réécriture IA. Les clés sont "
+"stockées en sécurité et utilisées uniquement sur votre serveur."
+
+msgid "Available in Pro"
+msgstr "Disponible en Pro"
+
+msgid "Upgrade to Pro to configure AI integrations and enable GEO rewriting."
+msgstr ""
+"Passez à Pro pour configurer les intégrations IA et activer la réécriture "
+"GEO."
+
+msgid "API key from platform.openai.com"
+msgstr "Clé API sur platform.openai.com"
+
+msgid "API key from console.anthropic.com"
+msgstr "Clé API sur console.anthropic.com"
+
+msgid "API key from aistudio.google.com"
+msgstr "Clé API sur aistudio.google.com"
+
+msgid "Show/hide key"
+msgstr "Afficher/masquer la clé"
+
+msgid "Test Connection"
+msgstr "Tester la Connexion"
+
+msgid "Preferred AI"
+msgstr "IA Préférée"
+
+msgid "Which AI will be used for GEO rewriting."
+msgstr "Quelle IA sera utilisée pour la réécriture GEO."
+
+msgid "Enter the API key first."
+msgstr "Entrez d'abord la clé API."
+
+msgid "Testing..."
+msgstr "Test en cours..."
+
+msgid "Connection error."
+msgstr "Erreur de connexion."
+
+msgid "OpenAI connected successfully!"
+msgstr "Open connectée avec succès !"
+
+msgid "Anthropic (Claude) connected successfully!"
+msgstr "Anthropic (Claude) connectée avec succès !"
+
+msgid "Google Gemini connected successfully!"
+msgstr "Google Gemini connectée avec succès !"
+
+msgid "Authentication error. Check your key."
+msgstr "Erreur d'authentification. Vérifiez votre clé."
+
+msgid "API key is required."
+msgstr "La clé API est requise."
+
+msgid "Pro license required."
+msgstr "Licence Pro requise."
+
+msgid "Unknown provider."
+msgstr "Fournisseur inconnu."
+
+msgid "GEO Optimizer Pro — Optimize Post"
+msgstr "GEO Optimizer Pro — Optimiser le post"
+
+msgid ""
+"Analyze the diagnostics below and click \"GEO Boost\" to optimize this post "
+"with AI."
+msgstr ""
+"Analysez le diagnostic ci-dessous et cliquez sur \"GEO Boost\" pour "
+"optimiser ce post avec l'IA."
+
+msgid "No AI API key configured. Go to Settings → AI Integrations."
+msgstr ""
+"Aucune clé API IA configurée. Allez dans Paramètres → Intégrations IA."
+
+msgid "Post not found."
+msgstr "Article introuvable."
+
+msgid "Post updated successfully! Re-analyze to see the new score."
+msgstr ""
+"Article mis à jour avec succès ! Ré-analysez pour voir le nouveau score."
+
+msgid "Invalid data."
+msgstr "Données invalides."
+
+msgid "OpenAI error."
+msgstr "Erreur Open."
+
+msgid "Anthropic error."
+msgstr "Erreur Anthropic."
+
+msgid "Gemini error."
+msgstr "Erreur Gemini."
+
+msgid "Rewriting with AI… This may take a few seconds."
+msgstr "Réécriture avec l'IA… Cela peut prendre quelques secondes."
+
+msgid "Original"
+msgstr "Original"
+
+msgid "Rewritten"
+msgstr "Réécrit"
+
+msgid ""
+"Review the rewritten text before applying. The estimated score is "
+"approximate."
+msgstr ""
+"Vérifiez le texte réécrit avant de l'appliquer. Le score estimé est "
+"approximatif."
+
+msgid "Discard"
+msgstr "Ignorer"
+
+msgid "Apply"
+msgstr "Appliquer"
+
+msgid "Applying..."
+msgstr "Application..."
+
+msgid "estimated"
+msgstr "estimé"
+
+msgid "FAQ items detected — Schema FAQPage will be generated"
+msgstr "éléments FAQ détectés — Un Schema FAQPage sera généré"
+
+msgid "Select the post below and click GEO Optimizer Pro to optimize with AI."
+msgstr ""
+"Sélectionnez le post et cliquez sur GEO Optimizer Pro pour optimiser avec "
+"l'IA."
+
+msgid "Post updated! Re-analyzing…"
+msgstr "Article mis à jour ! Ré-analyse…"
+
+msgid "Calculating the new score…"
+msgstr "Calcul du nouveau score…"
+
+msgid "Post updated successfully!"
+msgstr "Article mis à jour avec succès !"
+
+msgid "New score:"
+msgstr "Nouveau score :"
+
+msgid "Session expired. Please click GEO Optimizer Pro again."
+msgstr "Session expirée. Cliquez à nouveau sur GEO Optimizer Pro."
+
+msgid "Invalid token. Please generate the rewrite again."
+msgstr "Jeton invalide. Générez à nouveau la réécriture."
+
+msgid "Session expired. Please generate the rewrite again."
+msgstr "Session expirée. Générez à nouveau la réécriture."
+
+msgid "Security check failed. Please refresh the page."
+msgstr "Échec de la vérification de sécurité. Veuillez rafraîchir la page."
+
+msgid "Choose the optimization mode:"
+msgstr "Choisissez le mode d'optimisation :"
+
+msgid "Fast Mode"
+msgstr "Mode Rapide"
+
+msgid "1 optimization. Fixes the most evident problems."
+msgstr "1 optimisation. Corrige les problèmes les plus évidents."
+
+msgid "Deep Mode"
+msgstr "Mode Profond"
+
+msgid ""
+"2 sequential optimizations. Fixes advanced problems. Takes twice as long."
+msgstr ""
+"2 optimisations séquentielles. Corrige les problèmes avancés. Prend deux "
+"fois plus de temps."
+
+msgid "Start Optimization"
+msgstr "Démarrer l'Optimisation"
+
+msgid "First optimization… (1/2)"
+msgstr "Première optimisation… (1/2)"
+
+msgid "Second optimization… (2/2)"
+msgstr "Deuxième optimisation… (2/2)"
+
+msgid "GEO Optimizer Pro"
+msgstr "GEO Optimizer Pro"
+
+msgid "All Pro features are ACTIVE on this site."
+msgstr "Toutes les fonctionnalités Pro sont ACTIVES sur ce site."
+
+msgid "Site"
+msgstr "Site"
+
+msgid "Calculating score…"
+msgstr "Calcul du score…"
+
+msgid "Score after applying"
+msgstr "Score après application"
+
+msgid "1 Optimization"
+msgstr "1 Optimisation"
+
+msgid "Fixes problems with personalized prompt."
+msgstr "Corrige les problèmes avec un prompt personnalisé."
+
+msgid "2 Sequential Optimizations"
+msgstr "2 Optimisations Séquentielles"
+
+msgid "Fixes problems and adds a review."
+msgstr "Corrige les problèmes et ajoute une révision."
+
+msgid "Not analyzed yet"
+msgstr "Pas encore analysé"
+
+msgid "Advanced Mode"
+msgstr "Mode Avancé"
+
+msgid "Meta description saved automatically"
+msgstr "Meta description enregistrée automatiquement"
+
+msgid "View Post"
+msgstr "Voir l'article"
+
+msgid "Optimized by GEO Optimizer Pro"
+msgstr "Optimisé par GEO Optimizer Pro"
+
+msgid "Optimized by GEO Optimizer Pro on %s"
+msgstr "Optimisé par GEO Optimizer Pro le %s"
+
+msgid "Optimized by GEO Optimizer Pro on"
+msgstr "Optimisé par GEO Optimizer Pro le"
+
+msgid "Enable Schema Markup for WooCommerce Products"
+msgstr "Activer le Schema Markup pour les produits WooCommerce"
+
+msgid ""
+"When enabled, automatically generates Schema Markup (JSON-LD) for all "
+"WooCommerce products."
+msgstr ""
+"Quand activé, génère automatiquement le Schema Markup (JSON-LD) pour tous "
+"les produits WooCommerce."
+
+msgid "Schemas generated:"
+msgstr "Schémas générés :"
+
+msgid "Name, description, SKU, images, attributes"
+msgstr "Nom, description, SKU, images, attributs"
+
+msgid "Price, currency, availability"
+msgstr "Prix, devise, disponibilité"
+
+msgid "Detected from WooCommerce attributes or taxonomy"
+msgstr "Détecté depuis les attributs ou la taxonomie WooCommerce"
+
+msgid "Average rating and review count"
+msgstr "Note moyenne et nombre d'avis"
+
+msgid "Generated when product description has FAQ section"
+msgstr "Généré quand la description du produit a une section FAQ"
+
+msgid "Full category hierarchy"
+msgstr "Hiérarchie complète des catégories"
+
+msgid "WooCommerce inactive"
+msgstr "WooCommerce inactif"
+
+msgid "Pro + WooCommerce"
+msgstr "Pro + WooCommerce"
+
+msgid "Diagnóstico de WooCommerce"
+msgstr "Diagnostic WooCommerce"
+
+msgid ""
+"Selecione um produto para ver a análise detalhada com todos os critérios de "
+"otimização para IA."
+msgstr ""
+"Sélectionnez un produit pour voir l'analyse détaillée avec tous les critères"
+" d'optimisation IA."
+
+msgid "Todos os produtos"
+msgstr "Tous les produits"
+
+msgid "Analisados / Excelente (80+)"
+msgstr "Analysés / Excellent (80+)"
+
+msgid "Analisados / Bom (50-79)"
+msgstr "Analysés / Bon (60-79)"
+
+msgid "Analisados / Precisa Melhorar (<50)"
+msgstr "Analysés / À améliorer (<60)"
+
+msgid "Não Analisados"
+msgstr "Non analysés"
+
+msgid "Escolha um produto..."
+msgstr "Choisir un produit..."
+
+msgid "Selecionar Produto:"
+msgstr "Sélectionner le produit :"
+
+msgid "Não analisado"
+msgstr "Non analysé"
+
+msgid "Analisar Novamente"
+msgstr "Analyser à nouveau"
+
+msgid "Editar Produto"
+msgstr "Modifier le produit"
+
+msgid "Ver Produto"
+msgstr "Voir le produit"
+
+msgid "Ver Recomendações"
+msgstr "Voir les recommandations"
+
+msgid "Critérios de Diagnóstico WooCommerce para IA"
+msgstr "Critères de diagnostic WooCommerce pour l'IA"
+
+msgid "Score Geral"
+msgstr "Score global"
+
+msgid "Recomendações"
+msgstr "Recommandations"
+
+msgid "Critério"
+msgstr "Critère"
+
+msgid "Descrição"
+msgstr "Description"
+
+msgid "Métrica"
+msgstr "Métrique"
+
+msgid "Impacto para IA"
+msgstr "Impact sur l'IA"
+
+msgid "Score GEO Optimizer"
+msgstr "Score GEO Optimizer"
+
+msgid "Carregando análise..."
+msgstr "Chargement de l'analyse..."
+
+msgid "Nenhuma análise encontrada para este produto"
+msgstr "Aucune analyse trouvée pour ce produit"
+
+msgid "GEO: Analisar Agora"
+msgstr "GEO : Analyser maintenant"
+
+msgid "%d produto analisado com sucesso!"
+msgstr "%d produit analysé avec succès !"
+
+msgid "%d produtos analisados com sucesso!"
+msgstr "%d produits analysés avec succès !"
+
+msgid "Produto atualizado com sucesso!"
+msgstr "Produit mis à jour avec succès !"
+
+msgid "Produto atualizado! Re-analisando…"
+msgstr "Produit mis à jour ! Ré-analyse…"
+
+msgid "Calculando o novo score…"
+msgstr "Calcul du nouveau score…"
+
+msgid "Novo score:"
+msgstr "Nouveau score :"
+
+msgid ""
+"WooCommerce não está ativo. Instale e ative o WooCommerce para usar este "
+"recurso."
+msgstr ""
+"WooCommerce n'est pas actif. Installez et activez WooCommerce pour utiliser "
+"cette fonctionnalité."
+
+msgid "GEO Optimizer Pro for WooCommerce requires an active license."
+msgstr "GEO Optimizer Pro pour WooCommerce nécessite une licence active."
+
+msgid "Product Clarity"
+msgstr "Clarté du produit"
+
+msgid "Technical Specifications"
+msgstr "Spécifications techniques"
+
+msgid "Use Cases & Target Audience"
+msgstr "Cas d'usage et public cible"
+
+msgid "Benefits vs. Features"
+msgstr "Avantages vs. Caractéristiques"
+
+msgid "Product FAQ"
+msgstr "FAQ du produit"
+
+msgid "Product Schema Markup"
+msgstr "Schema Markup du produit"
+
+msgid "Authority & Trust"
+msgstr "Autorité et confiance"
+
+msgid "Images & Media"
+msgstr "Images et médias"
+
+msgid "Descriptive Title"
+msgstr "Titre descriptif"
+
+msgid "Complete Short Description"
+msgstr "Description courte complète"
+
+msgid "Product Definition"
+msgstr "Définition du produit"
+
+msgid "No Internal Jargon"
+msgstr "Sans jargon interne"
+
+msgid "Registered Attributes"
+msgstr "Attributs enregistrés"
+
+msgid "Specifications Table"
+msgstr "Tableau des spécifications"
+
+msgid "Quantitative Data"
+msgstr "Données quantitatives"
+
+msgid "Target Audience"
+msgstr "Public cible"
+
+msgid "Usage Scenarios"
+msgstr "Scénarios d'utilisation"
+
+msgid "Problem Solved"
+msgstr "Problème résolu"
+
+msgid "Limitations / Contraindications"
+msgstr "Limitations / Contre-indications"
+
+msgid "Explicit Benefits"
+msgstr "Avantages explicites"
+
+msgid "Result-Oriented Language"
+msgstr "Langage orienté résultat"
+
+msgid "Competitive Differentiator"
+msgstr "Différenciateur concurrentiel"
+
+msgid "Benefit Proof"
+msgstr "Preuve des bénéfices"
+
+msgid "FAQ Section"
+msgstr "Section FAQ"
+
+msgid "Purchase Questions Answered"
+msgstr "Questions d'achat répondues"
+
+msgid "Structured FAQ Markup"
+msgstr "Balisage FAQ structuré"
+
+msgid "Minimum FAQ Pairs (4+)"
+msgstr "Minimum 4 paires Q&R"
+
+msgid "Main Image"
+msgstr "Image principale"
+
+msgid "Gallery (3+ images)"
+msgstr "Galerie (3+ images)"
+
+msgid "Alt Text on Images"
+msgstr "Alt text sur les images"
+
+msgid "In-Use / Context Image"
+msgstr "Image de contexte/utilisation"
+
+msgid "Customer Reviews (3+)"
+msgstr "Avis clients (3+)"
+
+msgid "Average Rating (4.0+)"
+msgstr "Note moyenne (4.0+)"
+
+msgid "Warranty Mentioned"
+msgstr "Garantie mentionnée"
+
+msgid "Certifications / Seals"
+msgstr "Certifications / Labels"
+
+msgid "Identifiable Brand"
+msgstr "Marque identifiable"
+
+msgid "Error analyzing product. Make sure WooCommerce is active."
+msgstr ""
+"Erreur lors de l'analyse du produit. Assurez-vous que WooCommerce est actif."
+
+msgid "Analyzing product…"
+msgstr "Analyse du produit en cours…"
+
+msgid "Schema: Aggregate Rating"
+msgstr "Schema: Note globale"
+
+msgid "Schema: Additional Properties"
+msgstr "Schema: Propriétés supplémentaires"
+
+msgid "Schema: Brand"
+msgstr "Schema: Marque"
+
+msgid "Schema: Offers / Price"
+msgstr "Schema: Offres / Prix"
+
+msgid "Schema: SKU"
+msgstr "Schema: SKU"
+
+msgid "Schema Product"
+msgstr "Schema Product"
+
+msgid "No critical recommendations"
+msgstr "Aucune recommandation critique"
+
+msgid "No important recommendations"
+msgstr "Aucune recommandation importante"
+
+msgid "No suggestions"
+msgstr "Aucune suggestion"
+
+msgid "FAQ do Produto (Bônus)"
+msgstr "FAQ du produit (Bonus)"
+
+msgid "All Pro + WooCommerce features are ACTIVE."
+msgstr "Toutes les fonctionnalités Pro + WooCommerce sont ACTIVES."
+
+msgid "All Pro features are ACTIVE."
+msgstr "Toutes les fonctionnalités Pro sont ACTIVES."
+
+msgid "Generate llms-shop.txt file"
+msgstr "Generer le fichier llms-shop.txt"
+
+msgid "Generate Now — Pro + WooCommerce"
+msgstr "Générer maintenant — Pro + WooCommerce"
+
+msgid ""
+"Generates a structured product catalog for AI commerce agents (ACP — Agentic"
+" Commerce Protocol)."
+msgstr ""
+"Génère un catalogue produits structuré pour les agents IA commerce (ACP — "
+"Agentic Commerce Protocol)."
+
+msgid ""
+"Includes: product name, URL, add-to-cart link, price, availability, SKU, "
+"brand, category, description, rating and GEO Score."
+msgstr ""
+"Inclut : nom du produit, URL, lien ajout au panier, prix, disponibilité, "
+"SKU, marque, catégorie, description, note et GEO Score."
+
+msgid "Available in Versão Pro"
+msgstr "Disponible en version Pro"
+
+msgid "Geração automática — Versão Pro"
+msgstr "Génération automatique — Version Pro"
+
+msgid "Gerar Agora — Versão Pro + WooCommerce"
+msgstr "Générer maintenant — Version Pro + WooCommerce"
+
+msgid "Versão Pro + WooCommerce"
+msgstr "Version Pro + WooCommerce"
+
+msgid "Integrar IA Agora — Versão Pro"
+msgstr "Intégrer l'IA maintenant — Version Pro"
+
+msgid "Geração Automática — Versão Pro"
+msgstr "Génération Automatique — Version Pro"
+
+msgid ""
+"Adds explicit permissions in robots.txt for AI crawlers to access llm-"
+"full.txt, llms.txt, llms-shop.txt (WooCommerce) and ai.txt files."
+msgstr ""
+"Ajoute des permissions explicites dans robots.txt pour que les crawlers IA "
+"accèdent à llm-full.txt, llms.txt, llms-shop.txt (WooCommerce) et ai.txt."
+
+msgid "Generates whenever a product is published"
+msgstr "Genere a chaque publication de produit"
+
+msgid "Regenerates the product catalog once a day"
+msgstr "Regenere le catalogue une fois par jour"
+
+msgid "Regenerates the product catalog once a week"
+msgstr "Regenere le catalogue une fois par semaine"
+
+msgid "Enable Schema Markup Generation for Blog Posts"
+msgstr "Activer la Generation de Schema Markup pour les Articles de Blog"
+
+msgid "Generate .well-known/agent.json"
+msgstr "Generer .well-known/agent.json"
+
+msgid ""
+"Declares your store capabilities (currency, payment methods, policies) for "
+"AI commerce agents following the ACP standard."
+msgstr ""
+"Declare les capacites de votre boutique pour les agents IA commerce (ACP)."
+
+msgid ""
+"Auto-updates when store settings change (currency, payment methods, "
+"policies)."
+msgstr "Se met a jour automatiquement avec les parametres de la boutique."
+
+msgid "Posts Dashboard"
+msgstr "Tableau de bord des articles"
+
+msgid "Products Dashboard (WooCommerce)"
+msgstr "Tableau de bord des produits (WooCommerce)"
+
+msgid "Total Products"
+msgstr "Total des produits"
+
+msgid "Analyzed Products"
+msgstr "Produits analysés"
+
+msgid "Analyzing more products to build the history."
+msgstr "Analyse de plus de produits pour construire l'historique."
+
+msgid "Lowest Scoring Products"
+msgstr "Produits avec le score le plus bas"
+
+msgid "Highest Scoring Products"
+msgstr "Produits avec le score le plus élevé"
+
+msgid "No products need urgent attention."
+msgstr "Aucun produit ne nécessite une attention urgente."
+
+msgid "No analyzed products yet."
+msgstr "Aucun produit analysé pour le moment."
+
+msgid "Edit product"
+msgstr "Modifier le produit"
+
+msgid "robots.txt is not readable. Check file permissions."
+msgstr "robots.txt n'est pas lisible. Vérifiez les permissions du fichier."
+
+msgid "robots.txt is not writable. Check file permissions."
+msgstr ""
+"robots.txt n'est pas accessible en écriture. Vérifiez les permissions du "
+"fichier."
+
+msgid "Could not read robots.txt."
+msgstr "Impossible de lire le robots.txt."
+
+msgid ""
+"Physical robots.txt detected. GEO directives are applied via WordPress "
+"filter and also written directly to the file (covers all server "
+"configurations)."
+msgstr ""
+"Fichier robots.txt physique détecté. Les directives GEO sont appliquées via "
+"le filtre WordPress et également écrites directement dans le fichier (couvre"
+" toutes les configurations serveur)."
+
+msgid ""
+"No physical robots.txt. WordPress generates it dynamically — GEO directives "
+"are included automatically."
+msgstr ""
+"Pas de robots.txt physique. WordPress le génère dynamiquement — les "
+"directives GEO sont incluses automatiquement."
+
+msgid ""
+"robots.txt updated successfully! GEO directives written to the physical "
+"file."
+msgstr ""
+"robots.txt mis à jour avec succès ! Directives GEO écrites dans le fichier "
+"physique."
+
+msgid ""
+"robots.txt configured successfully! Directives will be added automatically "
+"(no physical file needed)."
+msgstr ""
+"robots.txt configuré avec succès ! Les directives seront ajoutées "
+"automatiquement (aucun fichier physique nécessaire)."
+
+msgid "Bot rules saved successfully!"
+msgstr "Règles des robots enregistrées avec succès !"
+
+msgid "AI Bot Access Control"
+msgstr "Contrôle d'Accès des Robots IA"
+
+msgid "All bots at default"
+msgstr "Tous les robots par défaut"
+
+msgid "%d blocked · %d explicitly allowed"
+msgstr "%d bloqués · %d explicitement autorisés"
+
+msgid "Bot / Crawler"
+msgstr "Bot / Crawler"
+
+msgid "Allow"
+msgstr "Autoriser"
+
+msgid "Block"
+msgstr "Bloquer"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Save Bot Rules"
+msgstr "Enregistrer les Règles des Robots"
+
+msgid ""
+"Control which AI bots and crawlers can access your site. Rules are appended "
+"to robots.txt automatically — no file editing required. Works with Yoast, "
+"RankMath, and any other robots.txt manager."
+msgstr ""
+"Contrôlez quels robots IA et crawlers peuvent accéder à votre site. Les "
+"règles sont ajoutées automatiquement au robots.txt — aucune modification de "
+"fichier requise. Compatible avec Yoast, RankMath et tout autre gestionnaire "
+"de robots.txt."
+
+msgid ""
+"These rules do not apply if you use Cloudflare's robots.txt feature. In that"
+" case, configure bot blocking directly in your Cloudflare dashboard."
+msgstr ""
+"Ces règles ne s'appliquent pas si vous utilisez la fonctionnalité robots.txt"
+" de Cloudflare. Dans ce cas, configurez le blocage des robots directement "
+"dans votre tableau de bord Cloudflare."
+
+msgid ""
+"If you use Cloudflare's robots.txt feature (in the Cloudflare dashboard), it"
+" will override this file entirely — rules configured here will have no "
+"effect. In that case, configure bot access directly in your Cloudflare "
+"panel."
+msgstr ""
+"Si vous utilisez la fonctionnalité robots.txt de Cloudflare (dans le tableau"
+" de bord Cloudflare), elle remplacera entièrement ce fichier — les règles "
+"configurées ici n'auront aucun effet. Dans ce cas, configurez l'accès des "
+"robots directement dans votre panneau Cloudflare."
+
+msgid ""
+"GEO directives not yet visible in robots.txt. Click \"Update robots.txt\" to"
+" apply."
+msgstr ""
+"Les directives GEO ne sont pas encore visibles dans robots.txt. Cliquez sur "
+"\"Mettre à jour robots.txt\" pour les appliquer."
+
+msgid "View robots.txt"
+msgstr "Voir robots.txt"
+
+msgid ""
+"\"Default\" means no explicit rule is added — the bot follows your existing "
+"robots.txt. \"Allow\" or \"Block\" adds an explicit directive for that bot."
+msgstr ""
+"\"Par défaut\" signifie qu'aucune règle explicite n'est ajoutée — le robot "
+"suit votre robots.txt existant. \"Autoriser\" ou \"Bloquer\" ajoute une "
+"directive explicite pour ce robot."
+
+msgid ""
+"By default, all bots follow your existing robots.txt rules — no explicit "
+"directives are added."
+msgstr ""
+"Par défaut, tous les robots suivent les règles de votre robots.txt existant "
+"— aucune directive explicite n'est ajoutée."
+
+msgid "Customize bot access"
+msgstr "Personnaliser l'accès des robots"
+
+msgid "Collapse"
+msgstr "Réduire"
+
+msgid ""
+"AI optimizes, you decide. The final content is your responsibility. Always "
+"review before publishing!"
+msgstr ""
+"L'IA optimise, vous décidez. Le contenu final est de votre responsabilité. "
+"Relisez toujours avant de publier !"
+
+msgid "Free"
+msgstr "Gratuit"
+
+msgid "Free Plan"
+msgstr "Plan Gratuit"
+
+msgid "Pro Plan"
+msgstr "Plan Pro"
+
+msgid "Most Popular"
+msgstr "Plus Populaire"
+
+msgid "Everything in Free"
+msgstr "Tout du Gratuit"
+
+msgid "AI content rewriting"
+msgstr "Réécriture de contenu par IA"
+
+msgid "Auto-generate and schedule llm-full.txt, llms.txt, ai.txt"
+msgstr "Génération automatique et planifiée de llm-full.txt, llms.txt, ai.txt"
+
+msgid "Competitor Analysis (10 units)"
+msgstr "Analyse des Concurrents (10 unités)"
+
+msgid "Upgrade to Pro + WooCommerce"
+msgstr "Upgrade vers Pro + WooCommerce"
+
+msgid "Everything in Free & Pro"
+msgstr "Tout du Gratuit et Pro"
+
+msgid "AI rewriting for products"
+msgstr "Réécriture de produits par IA"
+
+msgid "GEO Diagnostics for WooCommerce products"
+msgstr "Diagnostic GEO pour les produits WooCommerce"
+
+msgid "Schema Markup for WooCommerce products"
+msgstr "Schema Markup pour les produits WooCommerce"
+
+msgid "Generate llms-shop.txt"
+msgstr "Générer llms-shop.txt"
+
+msgid "Generate .well-known/agent.json (ACP)"
+msgstr "Générer .well-known/agent.json (ACP)"
+
+msgid "WooCommerce Dashboard for products"
+msgstr "Tableau de bord WooCommerce pour les produits"
+
+msgid "GEO Diagnostics for posts"
+msgstr "Diagnostic GEO pour les articles"
+
+msgid "Schema Markup generation for posts"
+msgstr "Génération de Schema Markup pour les articles"
+
+msgid "Open Graph generation for posts"
+msgstr "Génération d'Open Graph pour les articles"
+
+msgid "Generate llm-full.txt, llms.txt, ai.txt"
+msgstr "Générer llm-full.txt, llms.txt, ai.txt"
+
+msgid "AI bot access control"
+msgstr "Contrôle d'accès des bots IA"
+
+msgid "Dashboard with score & history"
+msgstr "Tableau de bord avec score et historique"
+
+msgid "Competitor Analysis (1 unit)"
+msgstr "Analyse des Concurrents (1 unité)"
+
+msgid "llm-full.txt, llms.txt, ai.txt generation"
+msgstr "Génération de llm-full.txt, llms.txt, ai.txt"
+
+msgid "Integration with GPT, Claude and Gemini"
+msgstr "Intégration avec GPT, Claude et Gemini"
+
+msgid ""
+"The <strong>AI content rewriting</strong> uses an AI integration of your "
+"choice: OpenAI/GPT, Anthropic/Claude or Google/Gemini, via API keys."
+msgstr ""
+"La <strong>Réécriture de contenu par IA</strong> est effectuée avec "
+"l'intégration d'une IA de votre choix : Open/GPT, Anthropic/Claude ou "
+"Google/Gemini, via des clés API."
+
+msgid "All future features included"
+msgstr "Toutes les fonctionnalités futures incluses"
+
+msgid ""
+"Free plan: %1$d competitor. <a href=\"%2$s\">Upgrade to Pro</a> for up to "
+"%3$d."
+msgstr ""
+"Plan gratuit : %1$d concurrent. <a href=\"%2$s\">Passer à Pro</a> pour "
+"jusqu'à %3$d.\"%s\">Passer à Pro</a> pour jusqu'à %d."
+
+msgid "Post Diagnostics & Optimization"
+msgstr "Diagnostic & Optimisation"
+
+msgid "GEO Optimizer - Pro Version"
+msgstr "GEO Optimizer - Version Pro"
+
+msgid "Export & Share"
+msgstr "Exporter et Partager"
+
+msgid ""
+"Public link — valid for 7 days. Anyone with this link can view the "
+"dashboard."
+msgstr ""
+"Lien public — valable 7 jours. Toute personne ayant ce lien peut consulter "
+"le tableau de bord."
+
+msgid "Generating link..."
+msgstr "Génération du lien..."
+
+msgid "Link copied to clipboard!"
+msgstr "Lien copié dans le presse-papiers !"
+
+msgid "Error generating link."
+msgstr "Erreur lors de la génération du lien."
+
+msgid "Invalid or expired share link."
+msgstr "Lien de partage invalide ou expiré."
+
+msgid "This share link has expired."
+msgstr "Ce lien de partage a expiré."
+
+msgid "Copied!"
+msgstr "Copié !"
+
+msgid "Dashboard Report"
+msgstr "Rapport du Tableau de Bord"
+
+msgid "WooCommerce Dashboard Report"
+msgstr "Rapport du Tableau de Bord WooCommerce"
+
+msgid "Dashboard para Posts"
+msgstr "Tableau de Bord pour les Articles"
+
+msgid "Dashboard para Produtos (WooCommerce)"
+msgstr "Tableau de Bord pour les Produits (WooCommerce)"
+
+msgid "Lowest Score Products"
+msgstr "Produits avec le Score le Plus Bas"
+
+msgid "Highest Score Products"
+msgstr "Produits avec le Score le Plus Élevé"
+
+msgid "Post"
+msgstr "Article"
+
+msgid "Product"
+msgstr "Produit"
+
+msgid "No items to show."
+msgstr "Aucun élément à afficher."
+
+msgid "Print / Save as PDF"
+msgstr "Imprimer / Enregistrer en PDF"
+
+msgid "allowed"
+msgstr "autorisés"
+
+msgid "blocked"
+msgstr "bloqués"
+
+msgid "Timeout"
+msgstr "Délai dépassé"
+
+msgid "Rate limited"
+msgstr "Limite de requêtes atteinte"
+
+msgid "Server error"
+msgstr "Erreur serveur"
+
+msgid "SSL error"
+msgstr "Erreur SSL"
+
+msgid "Unknown status"
+msgstr "Statut inconnu"
+
+msgid "Maximum of %d competitors reached (Pro plan)."
+msgstr "Maximum de %d concurrents atteint (plan Pro)."
+
+msgid "Click \"Analyze\""
+msgstr "Cliquez sur \"Analyser\""
+
+msgid "No competitors added yet. Enter a URL above and click \"Analyze\"."
+msgstr ""
+"Aucun concurrent ajouté. Entrez une URL ci-dessus et cliquez sur "
+"\"Analyser\"."
+
+msgid "Remove"
+msgstr "Supprimer"
+
+msgid "Export & Share Dashboard"
+msgstr "Exporter et Partager le Tableau de Bord"
+
+msgid "Post Optimization"
+msgstr "Optimisation de Post"
+
+msgid "Competitors"
+msgstr "Concurrents"
+
+msgid "WooCommerce"
+msgstr "WooCommerce"
+
+#: templates/admin/bot-tracker.php — AI Bot Tracker strings
+msgid "AI Bot Tracker"
+msgstr "AI Bot Tracker"
+
+msgid "Score GEO vs Visitas IA"
+msgstr "Score GEO vs Visites IA"
+
+msgid "Visitas por bot"
+msgstr "Visites par bot"
+
+msgid "Visitas por dia"
+msgstr "Visites par jour"
+
+msgid "Mostrar bots sem visitas"
+msgstr "Afficher les bots sans visites"
+
+msgid "Filtro por período — Pro"
+msgstr "Filtre par période — Pro"
+
+msgid "maior valor GEO"
+msgstr "valeur GEO maximale"
+
+msgid "alto valor GEO"
+msgstr "valeur GEO élevée"
+
+msgid "coleta de treino"
+msgstr "collecte d'entraînement"
+
+msgid "indexação tradicional"
+msgstr "indexation traditionnelle"
+
+msgid "Rastreamento desde"
+msgstr "Suivi depuis"
+
+msgid "visitas anteriores a esta data não são recuperáveis."
+msgstr "les visites antérieures à cette date ne sont pas récupérables."
+
+msgid "Limiar de score:"
+msgstr "Seuil de score :"
+
+msgid "Score alto + bots chegando — ciclo GEO completo"
+msgstr "Score élevé + bots qui arrivent — cycle GEO complet"
+
+msgid "Score baixo + bots chegando — otimizar agora, bot já chegou"
+msgstr ""
+"Score bas + bots qui arrivent — optimiser maintenant, le bot est déjà là"
+
+msgid "Score alto + sem bots — revisar llms.txt e robots.txt"
+msgstr "Score élevé + sans bots — réviser llms.txt et robots.txt"
+
+msgid "Score baixo + sem bots — otimizar depois"
+msgstr "Score bas + sans bots — optimiser plus tard"
+
+msgid "Oportunidade"
+msgstr "Opportunité"
+
+msgid "Visibilidade"
+msgstr "Visibilité"
+
+msgid "Baixa prioridade"
+msgstr "Faible priorité"
+
+msgid "Ideal"
+msgstr "Idéal"
+
+msgid "Ações"
+msgstr "Actions"
+
+msgid "GEO Score"
+msgstr "Score GEO"
+
+msgid "Visitas IA"
+msgstr "Visites IA"
+
+msgid "Quadrante"
+msgstr "Quadrant"
+
+msgid "Otimizar agora"
+msgstr "Optimiser maintenant"
+
+msgid "Revisar llms.txt"
+msgstr "Réviser llms.txt"
+
+msgid "Editar post"
+msgstr "Modifier l'article"
+
+msgid "Ver URLs"
+msgstr "Voir les URLs"
+
+msgid "posts analisados"
+msgstr "articles analysés"
+
+msgid "visitas no período"
+msgstr "visites sur la période"
+
+msgid "total"
+msgstr "total"
+
+msgid "Nenhum post com GEO Score encontrado. Analise alguns posts primeiro."
+msgstr ""
+"Aucun article avec GEO Score trouvé. Analysez d'abord quelques articles."
+
+msgid "Nenhuma URL registrada para este bot."
+msgstr "Aucune URL enregistrée pour ce bot."
+
+msgid "Erro ao carregar a matriz."
+msgstr "Erreur lors du chargement de la matrice."
+
+msgid "URLs visitadas por"
+msgstr "URLs visitées par"
+
+msgid "Tipo"
+msgstr "Type"
+
+msgid ""
+"Define o valor de corte para classificar os posts. Posts com GEO Score igual"
+" ou acima do limiar são considerados \"score alto\". Abaixo, \"score "
+"baixo\". Alterar o limiar redistribui os posts entre os quadrantes."
+msgstr ""
+"Définit la valeur de coupure pour classer les articles. Les articles avec un"
+" GEO Score égal ou supérieur au seuil sont considérés comme \"score élevé\"."
+" En dessous, \"score bas\". Modifier le seuil redistribue les articles entre"
+" les quadrants."
+
+msgid "Altíssimo — usuário pediu ao assistente para acessar"
+msgstr ""
+"Très élevé — l'utilisateur a demandé à l'assistant d'accéder à cette URL"
+
+msgid "Alto — IA buscando para responder perguntas"
+msgstr "Élevé — l'IA recherche pour répondre aux questions"
+
+msgid "Médio — coleta ou indexação tradicional"
+msgstr "Moyen — collecte ou indexation traditionnelle"
+
+msgid "O que cada categoria significa"
+msgstr "Ce que signifie chaque catégorie"
+
+msgid ""
+"Detecção baseada em User-Agent (autodeclarado pelo bot). Eficácia estimada: "
+"60–100% conforme configuração de cache. Bots sem visitas são reconhecidos "
+"mas ainda não rastrearam este site."
+msgstr ""
+"Détection basée sur le User-Agent (auto-déclaré par le bot). Efficacité "
+"estimée : 60–100% selon la configuration du cache. Les bots sans visites "
+"sont reconnus mais n'ont pas encore exploré ce site."
+
+msgid "Advanced AI Bot Tracker"
+msgstr "AI Bot Tracker Avancé"
+
+msgid "URLs visited by"
+msgstr "URLs visitées par"
+
+msgid "No URLs recorded for this bot."
+msgstr "Aucune URL enregistrée pour ce bot."
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Visits"
+msgstr "Visites"
+
+msgid "Page"
+msgstr "Page"
+
+msgid "%s bot visits recorded"
+msgstr "%s visites de bots enregistrées"
+
+msgid "No bot visits recorded yet"
+msgstr "Aucune visite de bot enregistrée"
+
+msgid "Tracking since"
+msgstr "Suivi depuis"
+
+msgid "visits prior to this date are not recoverable."
+msgstr "les visites antérieures à cette date ne sont pas récupérables."
+
+msgid "Visits per day"
+msgstr "Visites par jour"
+
+msgid "7 days"
+msgstr "7 jours"
+
+msgid "30 days"
+msgstr "30 jours"
+
+msgid "90 days"
+msgstr "90 jours"
+
+msgid "Visits per bot"
+msgstr "Visites par bot"
+
+msgid "Show bots with no visits"
+msgstr "Afficher les bots sans visites"
+
+msgid "Category"
+msgstr "Catégorie"
+
+msgid "GEO Value"
+msgstr "Valeur GEO"
+
+msgid "Highest — user asked the assistant to access"
+msgstr "Maximum — l'utilisateur a demandé à l'assistant d'accéder"
+
+msgid "High — AI crawling to answer questions"
+msgstr "Élevé — IA explorant pour répondre aux questions"
+
+msgid "Medium — training data or traditional indexing"
+msgstr "Moyen — données d'entraînement ou indexation traditionnelle"
+
+msgid "View URLs"
+msgstr "Voir les URLs"
+
+msgid ""
+"Detection based on User-Agent (self-reported by the bot). Estimated "
+"accuracy: 60–100% depending on cache configuration. Bots with no visits are "
+"recognized but have not yet crawled this site."
+msgstr ""
+"Détection basée sur le User-Agent (autodéclaré par le bot). Précision "
+"estimée : 60–100% selon la configuration du cache. Les bots sans visites "
+"sont reconnus mais n'ont pas encore exploré ce site."
+
+msgid "What each category means"
+msgstr "Ce que signifie chaque catégorie"
+
+msgid "Filter:"
+msgstr "Filtrer :"
+
+msgid "All"
+msgstr "Tous"
+
+msgid "Opportunity"
+msgstr "Opportunité"
+
+msgid "Visibility"
+msgstr "Visibilité"
+
+msgid "Low priority"
+msgstr "Basse priorité"
+
+msgid "High score + bots arriving — complete GEO cycle"
+msgstr "Score élevé + bots arrivants — cycle GEO complet"
+
+msgid "Low score + bots arriving — optimize now, bot already came"
+msgstr ""
+"Score bas + bots arrivants — optimiser maintenant, le bot est déjà venu"
+
+msgid "High score + no bots — review llms.txt and robots.txt"
+msgstr "Score élevé + sans bots — réviser llms.txt et robots.txt"
+
+msgid "Low score + no bots — optimize later"
+msgstr "Score bas + sans bots — optimiser plus tard"
+
+msgid "AI Visits"
+msgstr "Visites IA"
+
+msgid "Quadrant"
+msgstr "Quadrant"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "No posts in this quadrant."
+msgstr "Aucun article dans ce quadrant."
+
+msgid "Optimize now"
+msgstr "Optimiser maintenant"
+
+msgid "Review llms.txt"
+msgstr "Réviser llms.txt"
+
+msgid "with no visits"
+msgstr "sans visites"
+
+msgid "bots with visits"
+msgstr "bots avec visites"
+
+msgid "Highest GEO value"
+msgstr "Valeur GEO maximale"
+
+msgid "High GEO value"
+msgstr "Valeur GEO élevée"
+
+msgid "Training data collection"
+msgstr "Collecte de données d'entraînement"
+
+msgid "Traditional indexing"
+msgstr "Indexation traditionnelle"
+
+msgid "Accesses URL at a human user's request"
+msgstr "Accède à l'URL à la demande d'un utilisateur humain"
+
+msgid "Crawls the web to answer user questions"
+msgstr "Explore le web pour répondre aux questions"
+
+msgid "Collects data to train AI models"
+msgstr "Collecte des données pour entraîner des modèles d'IA"
+
+msgid "Indexes pages for traditional search results"
+msgstr "Indexe les pages pour les résultats de recherche traditionnels"
+
+msgid "GEO Score vs AI Visits"
+msgstr "Score GEO vs Visites IA"
+
+msgid "Schema Markup Blog Post"
+msgstr "Schema Markup Blog Post"
+
+msgid "Schema Markup WooCommerce"
+msgstr "Schema Markup WooCommerce"
+
+msgid "Schema Markup Organization"
+msgstr "Schema Markup Organization"
+
+msgid ""
+"Generates Schema.org/Organization automatically on the homepage. Helps AI "
+"engines identify your site as a recognized entity — critical for GEO "
+"visibility."
+msgstr ""
+"Genere Schema.org/Organization automatiquement sur la page d'accueil. Aide "
+"les IA a identifier votre site comme une entite reconnue — essentiel pour la"
+" visibilite GEO."
+
+msgid "Organization"
+msgstr "Organization"
+
+msgid "Site name, URL, description and logo"
+msgstr "Nom du site, URL, description et logo"
+
+msgid "Social media links (configure below)"
+msgstr "Liens reseaux sociaux (configurer ci-dessous)"
+
+msgid "Files for Language Models"
+msgstr "Fichiers pour Modèles de Langage"
+
+msgid "Access Control"
+msgstr "Contrôle d'Accès"
+
+msgid "Install and activate WooCommerce to use this feature."
+msgstr "Installez et activez WooCommerce pour utiliser cette fonctionnalité."
+
+msgid "Social media profiles (sameAs)"
+msgstr "Profils de réseaux sociaux (sameAs)"
+
+msgid "Add social profile"
+msgstr "Ajouter un réseau social"
+
+msgid ""
+"Add your official social media profile URLs. These are included as sameAs in"
+" the Organization Schema, strengthening your entity identity for AI engines."
+msgstr ""
+"Ajoutez les URLs officielles de vos profils de réseaux sociaux. Elles sont "
+"incluses comme sameAs dans le Schema Organization, renforçant l'identité de "
+"votre entité pour les moteurs d'IA."
+
+msgid "Social media links (configured below)"
+msgstr "Liens de réseaux sociaux (configurer ci-dessous)"
+
+msgid "Enter your official social media URL..."
+msgstr "Entrez l'URL de votre réseau social officiel..."
+
+msgid ""
+"Add your official social media URLs. They are included in the Organization "
+"Schema, strengthening your entity for AI engines."
+msgstr ""
+"Ajoutez les URLs officielles de vos réseaux sociaux. Elles sont incluses "
+"dans le Schema Organization, renforçant votre entité pour les moteurs d'IA."
+
+msgid "View post"
+msgstr "Voir l'article"
+
+msgid "Generate ACP .well-known/agent.json"
+msgstr "Générer ACP .well-known/agent.json"
+
+msgid ""
+"Declares your store capabilities (currency, payment methods, policies) for "
+"AI commerce agents following the ACP (Agentic Commerce Protocol) standard."
+msgstr ""
+"Déclare les capacités de votre boutique pour les agents IA de commerce "
+"suivant le standard ACP (Agentic Commerce Protocol)."
+
+msgid ""
+"Full site content: posts, pages and categories with summaries for AIs to "
+"read everything."
+msgstr ""
+"Contenu complet du site : articles, pages et catégories avec résumés pour "
+"que les IA lisent tout."
+
+msgid ""
+"Site index with links and descriptions. This is the first file AIs look for."
+msgstr ""
+"Index du site avec liens et descriptions. C'est le premier fichier que les "
+"IA recherchent."
+
+msgid ""
+"Site technical sheet: identity, topics, structured data and indexing rules "
+"for AIs."
+msgstr ""
+"Fiche technique du site : identité, thèmes, données structurées et règles "
+"d'indexation pour les IA."
+
+msgid "Waiting for files"
+msgstr "En attente des fichiers"
+
+msgid ""
+"The robots.txt filter is active. Directives will appear automatically once "
+"you generate the LLM files (llm-full.txt, llms.txt or ai.txt)."
+msgstr ""
+"Le filtre robots.txt est actif. Les directives apparaîtront automatiquement "
+"lorsque vous générerez les fichiers LLM (llm-full.txt, llms.txt ou ai.txt)."
+
+msgid "Onboarding"
+msgstr "Onboarding"
+
+msgid "Skip setup"
+msgstr "Passer la configuration"
+
+msgid "Welcome"
+msgstr "Bienvenue"
+
+msgid "LLM Files"
+msgstr "Fichiers LLM"
+
+msgid "Done"
+msgstr "Terminé"
+
+msgid "Welcome to GEO Rank Optimizer"
+msgstr "Bienvenue dans GEO Rank Optimizer"
+
+msgid ""
+"Let's set up your site to be found and cited by AI models like ChatGPT, "
+"Claude, Gemini and Perplexity. This will take about 2 minutes."
+msgstr ""
+"Configurons votre site pour qu'il soit trouvé et cité par les modèles d'IA "
+"comme ChatGPT, Claude, Gemini et Perplexity. Cela prendra environ 2 minutes."
+
+msgid "Generate LLM files so AIs can read your site"
+msgstr "Générer les fichiers LLM pour que les IA puissent lire votre site"
+
+msgid "Configure robots.txt for AI crawlers"
+msgstr "Configurer robots.txt pour les robots d'IA"
+
+msgid "Check AI visibility and analyze recent posts"
+msgstr "Vérifier la visibilité IA et analyser les articles récents"
+
+msgid "Add competitors to track"
+msgstr "Ajouter des concurrents à surveiller"
+
+msgid "Get Started"
+msgstr "Commencer"
+
+msgid "Generate LLM Files"
+msgstr "Générer les Fichiers LLM"
+
+msgid ""
+"These files help AI models understand your site. They are the first thing AI"
+" crawlers look for."
+msgstr ""
+"Ces fichiers aident les modèles d'IA à comprendre votre site. Ce sont les "
+"premiers fichiers que les robots d'IA recherchent."
+
+msgid "Full site content for AIs"
+msgstr "Contenu complet du site pour les IA"
+
+msgid "Site index for AIs"
+msgstr "Index du site pour les IA"
+
+msgid "Technical sheet for AIs"
+msgstr "Fiche technique pour les IA"
+
+msgid "Created"
+msgstr "Créé"
+
+msgid "Pending"
+msgstr "En attente"
+
+msgid "Generate All Files"
+msgstr "Générer Tous les Fichiers"
+
+msgid "Skip"
+msgstr "Passer"
+
+msgid "Continue"
+msgstr "Continuer"
+
+msgid "Generating..."
+msgstr "Génération..."
+
+msgid "Error"
+msgstr "Erreur"
+
+msgid "Configure robots.txt"
+msgstr "Configurer robots.txt"
+
+msgid ""
+"Add explicit permissions in robots.txt so AI crawlers can access your LLM "
+"files."
+msgstr ""
+"Ajoute des permissions explicites dans robots.txt pour que les robots d'IA "
+"accèdent à vos fichiers LLM."
+
+msgid "robots.txt is already configured with GEO directives."
+msgstr "Le robots.txt est déjà configuré avec les directives GEO."
+
+msgid "robots.txt needs to be updated with GEO directives."
+msgstr "Le robots.txt doit être mis à jour avec les directives GEO."
+
+msgid "Updating..."
+msgstr "Mise à jour..."
+
+msgid "robots.txt updated!"
+msgstr "robots.txt mis à jour !"
+
+msgid "AI Visibility"
+msgstr "Visibilité pour les Agents d'IA"
+
+msgid ""
+"Check your site's visibility for AI engines and analyze your most recent "
+"posts."
+msgstr ""
+"Vérifiez la visibilité de votre site pour les moteurs d'IA et analysez vos "
+"articles les plus récents."
+
+msgid "Analyze Recent Posts"
+msgstr "Analyser les Articles Récents"
+
+msgid ""
+"Run a GEO analysis on your 5 most recent posts to see their optimization "
+"score."
+msgstr ""
+"Lancez une analyse GEO sur vos 5 articles les plus récents pour voir leur "
+"score d'optimisation."
+
+msgid "Analyze 5 Posts"
+msgstr "Analyser 5 Articles"
+
+msgid "Done!"
+msgstr "Terminé !"
+
+msgid "No published posts found."
+msgstr "Aucun article publié trouvé."
+
+msgid "Track Competitors"
+msgstr "Surveiller les Concurrents"
+
+msgid ""
+"Add competitor URLs to monitor their AI visibility compared to yours. You "
+"can add more later."
+msgstr ""
+"Ajoutez des URLs de concurrents pour surveiller leur visibilité IA par "
+"rapport à la vôtre. Vous pourrez en ajouter plus tard."
+
+msgid "Save & Continue"
+msgstr "Enregistrer et Continuer"
+
+msgid "Setup complete!"
+msgstr "Configuration terminée !"
+
+msgid ""
+"Your site is now optimized to be found and cited by AI models. Head to the "
+"Dashboard to see your GEO Score and start optimizing your posts."
+msgstr ""
+"Votre site est maintenant optimisé pour être trouvé et cité par les modèles "
+"d'IA. Rendez-vous au Dashboard pour voir votre GEO Score et commencer à "
+"optimiser vos articles."
+
+msgid "Go to Dashboard"
+msgstr "Aller au Dashboard"
+
+msgid "Go to Settings"
+msgstr "Aller aux Paramètres"
+
+msgid ""
+"Let's set up your site to be found and cited by AI models like ChatGPT, "
+"Claude, Gemini, Perplexity and others. This will take about 2 minutes."
+msgstr ""
+"Configurons votre site pour qu'il soit trouvé et cité par les modèles d'IA "
+"comme ChatGPT, Claude, Gemini, Perplexity et autres. Cela prendra environ 2 "
+"minutes."
+
+msgid "Add a competitor to track"
+msgstr "Ajouter un concurrent à surveiller"
+
+msgid "Track Competitor"
+msgstr "Surveiller un Concurrent"
+
+msgid ""
+"Add a competitor URL to monitor their AI visibility compared to yours. You "
+"can add more later."
+msgstr ""
+"Ajoutez l'URL d'un concurrent pour surveiller sa visibilité IA par rapport à"
+" la vôtre. Vous pourrez en ajouter plus tard."
+
+msgid "Unlock the full power of GEO Rank Optimizer"
+msgstr "Débloquez toute la puissance de GEO Rank Optimizer"
+
+msgid "Social Networks"
+msgstr "Réseaux Sociaux"
+
+msgid ""
+"Check if your site is visible and accessible to AI models like ChatGPT, "
+"Claude, Gemini and Perplexity."
+msgstr ""
+"Vérifiez si votre site est visible et accessible aux modèles d'IA comme "
+"ChatGPT, Claude, Gemini et Perplexity."
+
+msgid ""
+"You are already tracking a competitor. Manage this monitoring in the "
+"Competitors menu."
+msgstr ""
+"Vous suivez déjà un concurrent. Gérez ce suivi dans le menu Concurrents."
+
+msgid "GEO Diagnosis for Blog Posts"
+msgstr "Diagnostic GEO pour les articles de Blog"
+
+msgid "AI Bot Tracker (we monitor 50 bots)"
+msgstr "AI Bot Tracker (nous surveillons 50 bots)"
+
+msgid "Schema Markup Post Generation Blog"
+msgstr "Génération de Schema Markup pour les articles de Blog"
+
+msgid "Schema Markup Organization Generation"
+msgstr "Génération de Schema Markup d'Organisation"
+
+msgid "Open Graph Generation"
+msgstr "Génération Open Graph"
+
+msgid "Generation of llm-full.txt, llms.txt, ai.txt"
+msgstr "Génération de llm-full.txt, llms.txt, ai.txt"
+
+msgid "Dashboard with Score and History"
+msgstr "Tableau de bord avec score et historique"
+
+msgid "Languages: EN, ES, PT, DE and FR"
+msgstr "Langues : EN, ES, PT, DE et FR"
+
+msgid "Free Plan +"
+msgstr "Plan Gratuit +"
+
+msgid "Rewriting a Blog Post with AI"
+msgstr "Réécriture d'article de Blog avec IA"
+
+msgid "Integration with GPT, Claude, and Gemini"
+msgstr "Intégration avec GPT, Claude et Gemini"
+
+msgid "Automatic and scheduled LLMs"
+msgstr "LLMs automatiques et planifiés"
+
+msgid "AI Bot Tracker - Advanced"
+msgstr "AI Bot Tracker - Avancé"
+
+msgid "Free Plan + Pro Plan +"
+msgstr "Plan Gratuit + Plan Pro +"
+
+msgid "Product Rewriting with AI"
+msgstr "Réécriture de produits avec IA"
+
+msgid "GEO Product Diagnosis"
+msgstr "Diagnostic GEO des produits"
+
+msgid "Schema Markup for Products"
+msgstr "Schema Markup pour les produits"
+
+msgid "Generating llms-shop.txt"
+msgstr "Génération de llms-shop.txt"
+
+msgid "Generating .well-known/agent.json (ACP)"
+msgstr "Génération de .well-known/agent.json (ACP)"
+
+msgid "WooCommerce Dashboard for Products"
+msgstr "Tableau de bord WooCommerce pour les produits"
+
+msgid "Model"
+msgstr "Modèle"
+
+msgid "Loading models..."
+msgstr "Chargement des modèles..."
+
+msgid "No models found"
+msgstr "Aucun modèle trouvé"
+
+msgid "Location:"
+msgstr "Emplacement :"
+
+msgid "LLM File Accessibility Issue Detected"
+msgstr "Problème d'accessibilité des fichiers LLM détecté"
+
+msgid ""
+"The following files may not be accessible to AI crawlers. Verified "
+"automatically by the plugin."
+msgstr ""
+"Les fichiers suivants peuvent ne pas être accessibles aux robots "
+"d'exploration IA. Vérifié automatiquement par le plugin."
+
+msgid "Last checked: %s"
+msgstr "Dernière vérification : %s"
+
+msgid "Invalid file (soft-404)"
+msgstr "Fichier invalide (soft-404)"
+
+msgid "Heading Hierarchy"
+msgstr "Hiérarchie des Titres"
+
+msgid "Logical H1→H2→H3 sequence with no skipped levels"
+msgstr "Séquence logique H1→H2→H3 sans niveaux ignorés"
+
+msgid "One H1, sufficient H2 by post length, no jumps"
+msgstr "Un H1, suffisamment de H2 selon la longueur, sans sauts"
+
+msgid "Heading hierarchy has jumps"
+msgstr "La hiérarchie des titres a des sauts"
+
+msgid ""
+"Found heading levels skipping (e.g., H2 → H4) — keep H1→H2→H3 in sequence so"
+" AI can map topic structure"
+msgstr ""
+"Sauts de niveau détectés (ex. H2 → H4) — gardez H1→H2→H3 en séquence pour "
+"que les IAs cartographient la structure"
+
+msgid "Not enough H2 headings for content length"
+msgstr "Pas assez de titres H2 pour la longueur du contenu"
+
+msgid ""
+"Long posts need more sections — add H2 headings to break content into "
+"scannable parts"
+msgstr ""
+"Les longs articles ont besoin de plus de sections — ajoutez des H2 pour "
+"diviser le contenu"
+
+msgid "Number of lists (UL/OL)"
+msgstr "Nombre de listes (UL/OL)"
+
+msgid "Main keyword density (1-2% ideal, with word-boundary matching)"
+msgstr ""
+"Densité du mot-clé principal (1-2 % idéal, avec correspondance par limite de"
+" mot)"
+
+msgid "Lexical diversity and co-occurrence with the main keyword"
+msgstr "Diversité lexicale et cooccurrence avec le mot-clé principal"
+
+msgid "Vocabulary diversity ratio + significant co-occurring terms"
+msgstr "Ratio de diversité lexicale + termes cooccurrents significatifs"
+
+msgid "Capitalization-based detection (compound names + acronyms)"
+msgstr "Détection par majuscules (noms composés + acronymes)"
+
+msgid "Connectives per paragraph (≥0.5 ideal)"
+msgstr "Connecteurs par paragraphe (≥0,5 idéal)"
+
+msgid "Average depth per H2 section (≥100 words)"
+msgstr "Profondeur moyenne par section H2 (≥100 mots)"
+
+msgid "BlogPosting (base) + FAQPage and HowTo if detected"
+msgstr "BlogPosting (base) + FAQPage et HowTo si détectés"
+
+msgid "URL Slug Quality"
+msgstr "Qualité du Slug d'URL"
+
+msgid "Readable URL slug (words instead of numbers)"
+msgstr "Slug d'URL lisible (mots au lieu de chiffres)"
+
+msgid "2-6 keyword-based words, max 60 chars"
+msgstr "2-6 mots-clés, max 60 caractères"
+
+msgid "AI parsability of the URL"
+msgstr "Lisibilité de l'URL par l'IA"
+
+msgid "Reading Complexity"
+msgstr "Complexité de Lecture"
+
+msgid "Sentence and word length complexity"
+msgstr "Complexité de longueur des phrases et des mots"
+
+msgid "10-20 words/sentence + 4-7 chars/word"
+msgstr "10-20 mots/phrase + 4-7 caractères/mot"
+
+msgid "Most-frequent significant word: ≤2% of total"
+msgstr "Mot significatif le plus fréquent : ≤2 % du total"
+
+msgid "Sequence and example markers"
+msgstr "Marqueurs de séquence et d'exemple"
+
+msgid "< 20% words over 8 chars (50% in DE due to compound words)"
+msgstr ""
+"< 20 % de mots de plus de 8 caractères (50 % en DE en raison des mots "
+"composés)"
+
+msgid "Answer clarity: too many sentences upfront"
+msgstr "Clarté de la réponse : trop de phrases en tête"
+
+msgid "Examples per paragraph (≥0.4 ideal)"
+msgstr "Exemples par paragraphe (≥0,4 idéal)"
+
+msgid "4+ paragraphs with structured definitions"
+msgstr "4+ paragraphes avec définitions structurées"
+
+msgid "% of H2/H3 sections containing a definition pattern"
+msgstr "% de sections H2/H3 contenant un modèle de définition"
+
+msgid "2-4 external links"
+msgstr "2-4 liens externes"
+
+msgid "Alt text on all images"
+msgstr "Texte alternatif sur toutes les images"
+
+msgid "Embedded video presence"
+msgstr "Présence de vidéo intégrée"
+
+msgid "iframe/video tag or YouTube/Vimeo URL"
+msgstr "Balise iframe/video ou URL YouTube/Vimeo"
+
+msgid "Code wrapped in <pre>/<code>"
+msgstr "Code dans <pre>/<code>"
+
+msgid "Use of <pre>/<code> for code blocks"
+msgstr "Utilisation de <pre>/<code> pour les blocs de code"
+
+msgid "Table with header row (<th>)"
+msgstr "Tableau avec ligne d'en-tête (<th>)"
+
+msgid "Quoted citations from sources"
+msgstr "Citations entre guillemets de sources"
+
+msgid "≥2 blockquotes for max score"
+msgstr "≥2 blockquotes pour le score maximum"
+
+msgid "Original publication age"
+msgstr "Âge de la publication originale"
+
+msgid "Up to 1 year is fresh"
+msgstr "Jusqu'à 1 an est considéré comme récent"
+
+msgid "Days since last edit"
+msgstr "Jours depuis la dernière modification"
+
+msgid "≤30 days ideal"
+msgstr "≤30 jours idéal"
+
+msgid "≥3 sources with anchor text"
+msgstr "≥3 sources avec texte d'ancrage"
+
+msgid ""
+"Are you sure you want to delete ALL AI Bot Tracker data?\n"
+"\n"
+"This action CANNOT be undone!"
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer TOUTES les données de l'AI Bot Tracker ?\n"
+"\n"
+"Cette action NE PEUT PAS être annulée !"
+
+msgid "Deleting..."
+msgstr "Suppression..."
+
+msgid "AI Bot Tracker deleted successfully!"
+msgstr "AI Bot Tracker supprimé avec succès !"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid "Weak freshness signals for AI re-crawling"
+msgstr "Signaux d'actualisation faibles pour la re-lecture par l'IA"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid ""
+"AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + "
+"dateModified in JSON-LD — keep both recent and structured"
+msgstr ""
+"Les agents IA (Gemini, ChatGPT, Claude) décident de la re-lecture à partir "
+"de post_modified + dateModified en JSON-LD — gardez les deux récents et "
+"structurés"
+
+#: includes/Optimizer/GeoIaWpAiOptimizer.php
+msgid "Keep content fresh and ensure JSON-LD dateModified is rendered"
+msgstr ""
+"Gardez le contenu à jour et assurez-vous que dateModified est rendu dans le "
+"JSON-LD"
+
+msgid "Wait %d seconds before re-analyzing this competitor."
+msgstr "Attendez %d secondes avant de réanalyser ce concurrent."
+
+msgid ""
+"Include key specs in the text (e.g. \"6.5-inch screen\", \"100% cotton\") — "
+"not only in attribute fields"
+msgstr ""
+"Incluez les specs clés dans le texte (ex : \"écran de 6,5 pouces\", \"100% "
+"coton\") — pas seulement dans les champs d'attributs"

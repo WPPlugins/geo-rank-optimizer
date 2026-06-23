@@ -1,0 +1,48 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n > 1);",
+        "lang": "fr_FR"
+      },
+      "Good": [
+        "Bon"
+      ],
+      "Needs Improvement": [
+        "Doit être amélioré"
+      ],
+      "No analyzed posts yet.": [
+        "Aucun article analysé pour le moment."
+      ],
+      "Copied!": [
+        "Copié !"
+      ],
+      "Excellent": [
+        "Excellent"
+      ],
+      "Error generating link.": [
+        "Erreur lors de la génération du lien."
+      ],
+      "Average Score": [
+        "Score moyen"
+      ],
+      "No posts need urgent attention.": [
+        "Aucun post ne nécessite une attention urgente."
+      ],
+      "Edit post": [
+        "Modifier le post"
+      ],
+      "Export & Share": [
+        "Exporter et Partager"
+      ],
+      "Generating link...": [
+        "Génération du lien..."
+      ],
+      "Analyzing more posts to build the history.": [
+        "Analysez plus de posts pour construire l'historique."
+      ]
+    }
+  }
+}

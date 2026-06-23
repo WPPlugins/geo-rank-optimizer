@@ -1,0 +1,36 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n > 1);",
+        "lang": "fr_FR"
+      },
+      "Good": [
+        "Bon"
+      ],
+      "Needs Improvement": [
+        "Doit être amélioré"
+      ],
+      "Critical": [
+        "Critique"
+      ],
+      "See Recommendations": [
+        "Voir les recommandations"
+      ],
+      "Excellent": [
+        "Excellent"
+      ],
+      "View Post": [
+        "Voir l'article"
+      ],
+      "Edit Post": [
+        "Modifier le Post"
+      ],
+      "Analyze Again": [
+        "Analyser à nouveau"
+      ]
+    }
+  }
+}

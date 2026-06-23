@@ -1,0 +1,36 @@
+{
+  "domain": "messages",
+  "locale_data": {
+    "messages": {
+      "": {
+        "domain": "messages",
+        "plural-forms": "nplurals=2; plural=(n != 1);",
+        "lang": "de_DE"
+      },
+      "Updating...": [
+        "Wird aktualisiert..."
+      ],
+      "Error": [
+        "Fehler"
+      ],
+      "Done!": [
+        "Fertig!"
+      ],
+      "robots.txt updated!": [
+        "robots.txt aktualisiert!"
+      ],
+      "Continue": [
+        "Weiter"
+      ],
+      "Generating...": [
+        "Wird generiert..."
+      ],
+      "Analyzing...": [
+        "Analyse läuft..."
+      ],
+      "Created": [
+        "Erstellt"
+      ]
+    }
+  }
+}

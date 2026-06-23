@@ -1,0 +1,360 @@
+/**
+ * GEO Rank Optimizer - Admin Base Styles (Material Design)
+ * Complementary to admin-modern.css
+ *
+ * @package GeoOptimizer
+ * @subpackage Assets
+ */
+
+/* Base overrides to align with Material Design theme */
+.georankopt-admin {
+    background: var(--md-background, #f5f5f5);
+}
+
+.geo-admin-header {
+    background: transparent;
+}
+
+.georankopt-header {
+    padding: 24px 0;
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.georankopt-logo h1 {
+    margin: 0 0 8px 0;
+    font-size: 26px;
+    font-weight: 300;
+    font-family: 'Roboto', sans-serif;
+    color: var(--md-on-surface, #212121);
+    background: none;
+    -webkit-background-clip: unset;
+    -webkit-text-fill-color: unset;
+    background-clip: unset;
+}
+
+.georankopt-logo .subtitle {
+    margin: 0;
+    color: var(--md-on-surface-medium, #666);
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+}
+
+.georankopt-tabs {
+    display: flex;
+    gap: 0;
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.nav-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 24px;
+    color: var(--md-on-surface-medium, #666);
+    text-decoration: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    background: transparent;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    transition: all 250ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-tab:hover {
+    color: var(--md-primary, #f7194e);
+    background: var(--md-primary-surface, rgba(247, 25, 78, 0.08));
+}
+
+.nav-tab-active {
+    color: var(--md-primary, #f7194e);
+    border-bottom-color: var(--md-primary, #f7194e);
+    background: var(--md-primary-surface, rgba(247, 25, 78, 0.08));
+}
+
+.nav-tab .dashicons {
+    font-size: 18px;
+}
+
+.georankopt-content {
+    padding: 0;
+}
+
+/* Metabox Styles */
+.georankopt-metabox {
+    padding: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.georankopt-score-display {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    background: var(--md-surface-variant, #fafafa);
+    border: none;
+}
+
+.georankopt-score-display.georankopt-score-excellent {
+    background: var(--md-success-surface, rgba(76, 175, 80, 0.08));
+    border: none;
+}
+
+.georankopt-score-display.georankopt-score-good {
+    background: var(--md-warning-surface, rgba(255, 152, 0, 0.08));
+    border: none;
+}
+
+.georankopt-score-display.georankopt-score-needs-improvement {
+    background: var(--md-error-surface, rgba(244, 67, 54, 0.08));
+    border: none;
+}
+
+.score-circle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--md-primary, #f7194e);
+    color: white;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.12), 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.score-value {
+    font-family: 'Roboto', sans-serif;
+    font-size: 32px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.score-max {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    color: #ffffff;
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.score-info p {
+    margin: 5px 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+.status {
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.last-analysis {
+    font-size: 12px;
+    color: var(--md-on-surface-light, #9e9e9e);
+}
+
+.georankopt-categories {
+    margin-bottom: 16px;
+}
+
+.georankopt-categories h4 {
+    margin: 0 0 12px 0;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+}
+
+.category-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.category-name {
+    flex: 0 0 100px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--md-on-surface-medium, #666);
+}
+
+.category-bar {
+    flex: 1;
+    height: 6px;
+    background: var(--md-secondary-light, #e0e0e0);
+    border-radius: 9999px;
+    overflow: hidden;
+}
+
+.category-progress {
+    height: 100%;
+    background: var(--md-primary, #f7194e);
+    border-radius: 9999px;
+}
+
+.category-score {
+    flex: 0 0 40px;
+    text-align: right;
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.georankopt-no-analysis {
+    padding: 24px;
+    text-align: center;
+    background: var(--md-surface-variant, #fafafa);
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.georankopt-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.georankopt-actions .button {
+    flex: 1;
+    min-width: 140px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    border-radius: 9999px;
+}
+
+.georankopt-loading {
+    text-align: center;
+    padding: 24px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.georankopt-error {
+    padding: 16px;
+    background: var(--md-error-surface, rgba(244, 67, 54, 0.08));
+    border: none;
+    border-radius: 8px;
+    border-left: 4px solid var(--md-error, #f44336);
+    color: var(--md-error, #f44336);
+    font-family: 'Roboto', sans-serif;
+}
+
+.error-message {
+    margin: 0;
+}
+
+/* Recommendation Item Styles */
+.recommendation-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.recommendation-title {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--md-on-surface, #212121);
+    line-height: 1.4;
+}
+
+.recommendation-description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 12px;
+    color: var(--md-on-surface-medium, #666);
+    line-height: 1.5;
+    margin-top: 2px;
+}
+
+.recommendation-impact {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 11px;
+    color: var(--md-success, #4caf50);
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+.recommendation-impact::before {
+    content: '↑';
+}
+
+/* Utility Classes */
+.text-center { text-align: center; }
+.text-muted { color: var(--md-on-surface-medium, #666); }
+.text-success { color: var(--md-success, #4caf50); }
+.text-warning { color: var(--md-warning, #ff9800); }
+.text-danger { color: var(--md-error, #f44336); }
+
+/* Responsive */
+@media (max-width: 768px) {
+    .georankopt-header {
+        padding: 16px 0;
+    }
+
+    .georankopt-logo h1 {
+        font-size: 20px;
+    }
+
+    .score-display {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .georankopt-actions {
+        flex-direction: column;
+    }
+
+    .georankopt-actions .button {
+        min-width: auto;
+    }
+}
+
+/* Animations */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.spinner {
+    animation: spin 1s linear infinite;
+}
+
+/* ── Admin Header com Logo ─────────────────────────────────────────── */
+.georankopt-admin.wrap {
+    background: transparent;
+}
+
+.geo-admin-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 16px 0 20px;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+}
+
+.geo-admin-logo {
+    height: 44px;
+    width: auto;
+    display: block;
+}
+
+.geo-admin-subtitle {
+    font-size: 13px;
+    color: #6b7280;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+    line-height: 38px;
+}

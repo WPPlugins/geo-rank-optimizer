@@ -285,6 +285,8 @@ class GeoIaWpAdmin {
                         <span class="dashicons dashicons-star-filled geo-pro-star"></span>
                         <?php echo esc_html(__('Pro Version', 'geo-rank-optimizer')); ?>
                     </a>
+
+                    <?php $this->render_sidebar_upsell( $active_tab ); ?>
                 </nav>
 
             <div class="tab-content">
@@ -316,6 +318,49 @@ class GeoIaWpAdmin {
         ?>
             </div><!-- .tab-content -->
             </div><!-- .geo-layout-wrapper -->
+        </div>
+        <?php
+    }
+
+    /**
+     * Renderiza o card contextual da versão Pro no rodapé da barra lateral.
+     *
+     * O conteúdo muda conforme a aba ativa, destacando o recurso Pro mais
+     * relevante para a tela em que o usuário está. Texto estático, sem
+     * requisições remotas, restrito às telas do próprio plugin.
+     *
+     * @param string $active_tab Aba atualmente selecionada.
+     */
+    private function render_sidebar_upsell( $active_tab ) {
+        // A própria aba Pro já é a página de vendas: não exibir o card nela.
+        if ( $active_tab === 'pro' ) {
+            return;
+        }
+
+        $messages = [
+            'dashboard'   => __( 'Rewriting with AI, scheduled LLMs, advanced Bot Tracker and much more!', 'geo-rank-optimizer' ),
+            'diagnostics' => __( 'Integrate with GPT, Claude or Gemini and get your post rewritten and optimized for GEO', 'geo-rank-optimizer' ),
+            'bot-tracker' => __( 'See the daily history and which URLs each bot accessed.', 'geo-rank-optimizer' ),
+            'competitors' => __( 'Monitor up to 10 competitors instead of 1.', 'geo-rank-optimizer' ),
+            'settings'    => __( 'Generate and update your LLM files automatically.', 'geo-rank-optimizer' ),
+            'onboarding'  => __( 'GPT, Claude or Gemini optimizing your posts for you.', 'geo-rank-optimizer' ),
+        ];
+
+        if ( ! isset( $messages[ $active_tab ] ) ) {
+            $active_tab = 'dashboard';
+        }
+
+        $pro_url = admin_url( 'admin.php?page=geo-rank-optimizer&tab=pro' );
+        ?>
+        <div class="geo-sidebar-upsell">
+            <a href="<?php echo esc_url( $pro_url ); ?>" class="geo-sidebar-upsell-inner">
+                <span class="geo-sidebar-upsell-text"><?php echo esc_html( $messages[ $active_tab ] ); ?></span>
+                <span class="geo-sidebar-upsell-cta"><?php esc_html_e( 'Unlock now', 'geo-rank-optimizer' ); ?> &rarr;</span>
+                <span class="geo-sidebar-upsell-guarantee">
+                    <span class="dashicons dashicons-lock"></span>
+                    <?php esc_html_e( '30-day guarantee', 'geo-rank-optimizer' ); ?>
+                </span>
+            </a>
         </div>
         <?php
     }

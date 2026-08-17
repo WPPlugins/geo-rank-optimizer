@@ -213,6 +213,88 @@
     padding-top: 14px;
 }
 
+/* ── Card contextual da Versão Pro no rodapé da sidebar ───
+   O botao Pro e o card formam um bloco unico. O card so e renderizado fora da
+   aba Pro, e nessa situacao o botao nunca tem .nav-tab-active — por isso
+   :not(.nav-tab-active) identifica com precisao o estado "fundido", sem
+   precisar de :has() nem de um wrapper extra no HTML. */
+.geo-sidebar-nav .nav-tab-pro:not(.nav-tab-active) {
+    /* A regra base .geo-sidebar-nav .nav-tab aplica border-left: 3px e o bloco
+       Pro repinta essa borda de vermelho, deixando o botao 3px mais largo a
+       esquerda que o card. Zerar alinha os dois exatamente. */
+    border-left: none !important;
+    margin: 8px 8px 0 !important;
+    padding-top: 10px !important;
+    padding-bottom: 10px !important;
+    border-radius: 8px 8px 0 0 !important;
+    box-shadow: none !important;
+    width: auto !important;
+}
+
+.geo-sidebar-nav .nav-tab-pro:not(.nav-tab-active):hover {
+    /* Sem deslocamento vertical: o botao esta colado ao card. */
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.geo-sidebar-upsell {
+    margin: 0 8px 4px;
+}
+
+.geo-sidebar-upsell-inner {
+    display: block;
+    background: #fff0f3;
+    border-radius: 0 0 8px 8px;
+    padding: 10px 12px 11px;
+    text-decoration: none;
+    box-shadow: none;
+    transition: background 0.2s ease;
+}
+
+.geo-sidebar-upsell-inner:hover,
+.geo-sidebar-upsell-inner:focus {
+    background: #ffe3e9;
+    box-shadow: none;
+}
+
+.geo-sidebar-upsell-text {
+    display: block;
+    font-size: 12px;
+    line-height: 1.45;
+    color: #4a1b0c;
+    margin-bottom: 8px;
+}
+
+.geo-sidebar-upsell-cta {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    color: #fff;
+    background: #f7194e;
+    border-radius: 4px;
+    padding: 6px 10px;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.geo-sidebar-upsell-inner:hover .geo-sidebar-upsell-cta {
+    background: #d4143f;
+}
+
+.geo-sidebar-upsell-guarantee {
+    display: block;
+    font-size: 10px;
+    color: #993c1d;
+    text-align: center;
+}
+
+.geo-sidebar-upsell-guarantee .dashicons {
+    font-size: 11px;
+    width: 11px;
+    height: 11px;
+    vertical-align: text-bottom;
+}
+
 /* Mantém compatibilidade — classe antiga não quebra nada */
 .nav-tab-wrapper-with-button { display: none; }
 
@@ -1771,6 +1853,11 @@
     .geo-sidebar-nav .nav-tab-pro {
         border-top: none;
         padding-top: 10px;
+    }
+
+    .geo-sidebar-upsell {
+        flex-basis: 100%;
+        width: 100%;
     }
 
     .tab-content {

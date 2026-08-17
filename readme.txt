@@ -1,11 +1,11 @@
 === GEO Rank Optimizer - Generative Engine Optimization ===
 Contributors: alexbarbosa
 Plugin URI: https://georankoptimizer.com/
-Author URI: https://georankoptimizer.com/
+Author URI: https://alexbarbosa.com/
 Tags: geo, generative engine optimization, ai, llm, generative search
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.19
+Stable tag: 3.9.21
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -107,6 +107,12 @@ The Competitor Analysis feature checks whether a competitor publishes AI/GEO opt
 
 == Upgrade Notice ==
 
+= 3.9.21 =
+Refines the contextual Pro block in the sidebar: merged with the Pro button, clearer call to action.
+
+= 3.9.20 =
+Adds contextual Pro feature information in the plugin sidebar and fixes untranslated LLM accessibility messages. Recommended update.
+
 = 3.9.19 =
 Maintenance and accuracy release: cleaner free build (removed unused integration code) plus several diagnostic improvements. Recommended update.
 
@@ -114,6 +120,18 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 == Changelog ==
 
 For the complete version history, see CHANGELOG.md in the plugin directory.
+
+= 3.9.21 =
+**Refined contextual Pro block in the sidebar**
+* The Pro Version button and the contextual card are now a single visual block. Fixed a 3px left misalignment between them caused by the base sidebar rule applying a 3px left border that the Pro button repainted in its own colour.
+* Removed the duplicated "Pro Version" heading from the card, since the button directly above already carries it.
+* The call to action is now a solid button ("Unlock now") with a 30-day guarantee note, replacing the previous plain text link.
+* The Dashboard message now reads "Rewriting with AI, scheduled LLMs, advanced Bot Tracker and much more!". Translated into all five bundled locales.
+
+= 3.9.20 =
+**Contextual Pro information in the sidebar and translation fixes**
+* Added a contextual Pro Version card at the bottom of the plugin sidebar, showing the Pro feature relevant to the screen the user is on. It only appears inside the plugin's own admin pages, uses static local text and makes no remote requests.
+* Fixed missing translations for the LLM file accessibility messages, which were displayed in English regardless of the site language. All five bundled locales now translate them.
 
 = 3.9.19 =
 **Cleanup: free build no longer contains unused AI-provider code**

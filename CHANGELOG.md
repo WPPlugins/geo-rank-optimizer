@@ -1,5 +1,19 @@
 # Changelog — GEO Rank Optimizer
 
+## [3.9.21] — 2026-08-17
+### Changed
+- **Pro button and contextual card merged into one block (FREE).** The red Pro Version tab and the upsell card below it now read as a single unit: the button keeps only its top corners rounded and the card only its bottom ones. Because the card is suppressed on the Pro tab, `:not(.nav-tab-active)` identifies the merged state exactly — no `:has()` and no extra HTML wrapper needed.
+- **Fixed 3px left misalignment.** `.geo-sidebar-nav .nav-tab` applies `border-left: 3px solid transparent` as the active-tab indicator, and `.nav-tab-pro:not(.nav-tab-active)` repainted it with `border-color: #f7194e !important`, making the red button 3px wider on the left than the card. The merged state now sets `border-left: none`.
+- **Card simplified and call to action strengthened.** Dropped the duplicated "Pro Version" label (the button above already states it), switched the card tint from purple to the brand pink so it reads as part of the red button, and replaced the plain text link with a solid "Unlock now" button plus a 30-day guarantee line. Dashboard copy updated to "Rewriting with AI, scheduled LLMs, advanced Bot Tracker and much more!". All new strings translated into pt_BR, es_ES, fr_FR and de_DE.
+- Removed the hover `translateY(-1px)` on the Pro button in the merged state, which would otherwise open a visible seam between the two halves.
+
+## [3.9.20] — 2026-08-17
+### Added
+- **Contextual Pro card in the plugin sidebar (FREE).** A compact "Pro Version" card now renders as the last item inside `.geo-sidebar-nav`, below the Pro Version tab. Its message changes with the active tab, surfacing the Pro feature relevant to the current screen (Dashboard, Post Optimization, AI Bot Tracker, Competitors, Settings, Onboarding). The card is suppressed on the Pro tab itself, which is already the sales page. Implementation is a single private method `render_sidebar_upsell()` in `GeoIaWpAdmin.php` plus one call before `</nav>` — the card is placed inside the nav because `.geo-layout-wrapper` is a row flex container and a sibling after `</nav>` would become a third column. Static local text only: no remote requests, no tracking, no admin-wide notices, confined to the plugin's own pages per WordPress.org guideline 11.
+
+### Fixed
+- **Untranslated LLM accessibility messages.** The seven hint strings returned by `GeoIaWpCore::get_accessibility_hint()` were correctly wrapped in `__()` but had never been extracted to the `.pot`, so they were missing from all five locales and always rendered in English — visible in the Dashboard accessibility alert even on pt_BR sites. Added to `.pot` and to the pt_BR, en_US, es_ES, fr_FR and de_DE catalogues, with `.mo` files recompiled. FREE and PRO.
+
 ## [3.9.7] — 2026-05-27
 ### Fixed
 - **Diagnostics action buttons: red rectangular border on focus removed.** Follow-up to 3.9.5/3.9.6. The `:focus-visible` change in 3.9.6 removed the blue ring, but the focus state still did not restore the pill `border-radius`, so the pink button border rendered as a red rectangle until the user clicked elsewhere. Added `border-radius: 999px` (plus padding) to the `:focus` and `:focus-visible` rules for `.geo-diag-btn`. The pill shape is now preserved across base, hover, active, mouse-focus, and keyboard-focus states. CSS-only fix, FREE and PRO.

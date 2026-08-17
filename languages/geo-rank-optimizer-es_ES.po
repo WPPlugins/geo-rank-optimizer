@@ -4173,3 +4173,75 @@ msgid ""
 msgstr ""
 "Incluye specs clave en el texto (ej: \"pantalla de 6,5 pulgadas\", \"100% "
 "algodón\") — no solo en los campos de atributos"
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Your server returns HTTP 200 for non-existent URLs (soft-404). This may be caused by a CDN, page builder, or server-level redirect catching all requests. Check your CDN or hosting configuration."
+msgstr "Su servidor devuelve HTTP 200 para URL inexistentes (soft-404). Esto puede deberse a un CDN, un maquetador de páginas o una redirección a nivel de servidor que captura todas las solicitudes. Revise la configuración de su CDN u hosting."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Access is blocked (403 Forbidden). Common causes: security plugin rules (.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your security plugin and .htaccess."
+msgstr "El acceso está bloqueado (403 Forbidden). Causas habituales: reglas de un plugin de seguridad (.htaccess), WAF/firewall o restricciones del hosting sobre archivos .txt. Revise su plugin de seguridad y el .htaccess."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Access is blocked. Check your server security configuration."
+msgstr "El acceso está bloqueado. Revise la configuración de seguridad de su servidor."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "The server did not respond in time. This may indicate a CDN or firewall silently blocking external requests. Check your Cloudflare or CDN settings."
+msgstr "El servidor no respondió a tiempo. Esto puede indicar que un CDN o firewall bloquea silenciosamente las solicitudes externas. Revise la configuración de Cloudflare o de su CDN."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "File not found (404). Go to Settings → LLM Files and click \"Generate Now\" to create this file."
+msgstr "Archivo no encontrado (404). Vaya a Configuración → Archivos LLM y haga clic en \"Generar Ahora\" para crear este archivo."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "The URL is being redirected, likely to your homepage. A catch-all redirect rule is intercepting the request. Check your .htaccess and any redirect plugins."
+msgstr "La URL está siendo redirigida, probablemente a su página de inicio. Una regla de redirección general está interceptando la solicitud. Revise su .htaccess y los plugins de redirección."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Unexpected response from server. Check your hosting configuration or contact your hosting provider."
+msgstr "Respuesta inesperada del servidor. Revise la configuración del hosting o contacte con su proveedor."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Rewriting with AI, scheduled LLMs and advanced Bot Tracker."
+msgstr "Reescritura con IA, LLM programados y Bot Tracker avanzado."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Integrate with GPT, Claude or Gemini and get your post rewritten and optimized for GEO"
+msgstr "Integre GPT, Claude o Gemini y obtenga la reescritura de su artículo optimizada para GEO"
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "See the daily history and which URLs each bot accessed."
+msgstr "Vea el historial diario y qué URL visitó cada bot."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Monitor up to 10 competitors instead of 1."
+msgstr "Monitorice hasta 10 competidores en lugar de 1."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Generate and update your LLM files automatically."
+msgstr "Genere y actualice sus archivos LLM automáticamente."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "GPT, Claude or Gemini optimizing your posts for you."
+msgstr "GPT, Claude o Gemini optimizando sus artículos por usted."
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "Discover Pro"
+msgstr "Descubrir Pro"
+
+#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
+msgid "See plans"
+msgstr "Ver planes"
+
+#: includes/Admin/GeoIaWpAdmin.php
+msgid "Rewriting with AI, scheduled LLMs, advanced Bot Tracker and much more!"
+msgstr "Reescritura con IA, LLM programados, Bot Tracker avanzado ¡y mucho más!"
+
+#: includes/Admin/GeoIaWpAdmin.php
+msgid "Unlock now"
+msgstr "Desbloquear ahora"
+
+#: includes/Admin/GeoIaWpAdmin.php
+msgid "30-day guarantee"
+msgstr "Garantía de 30 días"

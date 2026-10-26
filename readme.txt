@@ -2,15 +2,15 @@
 Contributors: alexbarbosa
 Plugin URI: https://georankoptimizer.com/
 Author URI: https://alexbarbosa.com/
-Tags: geo, generative engine optimization, ai, llm, generative search
+Tags: generative engine optimization, answer engine optimization, llms.txt, aeo, ai seo
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.21
+Stable tag: 3.9.24
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Be found and cited by AI. Optimize your WordPress site for ChatGPT, Claude, Gemini, Perplexity, and other AI models.
+GEO and AEO for WordPress: be cited by ChatGPT, Claude, Gemini and Perplexity. AI SEO diagnostics, llms.txt, schema and AI bot tracking.
 
 == Description ==
 
@@ -18,20 +18,39 @@ Be found and cited by AI. Optimize your WordPress site for ChatGPT, Claude, Gemi
 
 For a long time, the goal was to master SEO and rank on Google. Now the game has changed: with GEO (Generative Engine Optimization), your site can be found and cited by AI models like ChatGPT, Claude, Gemini, Perplexity, and others.
 
+GEO Rank Optimizer covers both sides of AI search. **GEO (Generative Engine Optimization)** is about being the source a generative engine cites by name. **AEO (Answer Engine Optimization)** is about structuring your content so those engines can lift it as the direct answer. This plugin is the AI SEO layer that handles both, on top of whatever you already do for Google.
+
+= Who it is for =
+
+This plugin is built for bloggers and publishers who want their articles quoted instead of ignored, WooCommerce stores that want their products named when someone asks an AI for a recommendation, agencies running AI visibility for client sites, and anyone who wants to know whether AI crawlers are actually reading their content.
+
+It is designed to sit alongside your existing SEO plugin, not replace it. GEO Rank Optimizer reads the data you already filled in — it picks up meta titles, Open Graph fields and focus keywords from Yoast SEO, Rank Math and All in One SEO instead of asking you to type them again, and its AI crawler rules are appended to robots.txt after those plugins run, so it never overwrites what they wrote.
+
 **With the GEO Rank Optimizer plugin:**
 
-* Full GEO Diagnostics for each post based on 40 different criteria, with practical improvement recommendations.
+* **A GEO Score panel right in the post editor.** Open any post, click Analyze, and the sidebar panel scores it against 40+ criteria and lists exactly what to fix — no leaving the editor, no separate dashboard, no account to connect.
+* **A GEO Score column on your Posts list.** See at a glance which articles are ready to be cited and which are dragging your site down, and fix the weakest ones first.
+* Full GEO Diagnostics for each post across 8 categories, with practical improvement recommendations.
 * AI Bot Tracker — monitor which AI bots are visiting your site, how often, and which pages they read.
 * Automatic generation of llm-full.txt, llms.txt, ai.txt, and robots.txt — the files AI models read to understand your site.
 * AI bot access control via robots.txt.
 * Structured Schema Markup and Open Graph generation for posts.
-* Dashboard with your site's average score, score history, and lists of your highest and lowest performing posts.
+* Agent-readiness check for the emerging ACP and UCP manifests (see below).
+* Dashboard with your site''''s average score, score history, and lists of your highest and lowest performing posts.
 * Dashboard export and public sharing.
 * Competitor analysis for AI visibility.
 
 No complex setup required: install, activate, and your site starts speaking the language of AI.
 
 **The future of search isn't a link. It's a citation.**
+
+= Agent Ready: the ACP and UCP manifests =
+
+AI agents are starting to browse — and buy — on their own, and before they do they look for a manifest at /.well-known/agent.json. GEO Rank Optimizer checks whether your site publishes one, and whether it publishes the UCP manifest alongside it, right on the dashboard next to your llms.txt and ai.txt status.
+
+It runs the same check against any competitor you enter, so you can see who in your market is already agent-ready and who is not. This is still an emerging standard, which is exactly why it is worth knowing where you stand before your competitors do.
+
+Generating the agent.json manifest for a WooCommerce store, following the ACP (Agentic Commerce Protocol) standard, is available in Pro + WooCommerce, together with llms-shop.txt — a structured product catalog for commerce agents.
 
 = Analysis Categories =
 
@@ -61,9 +80,19 @@ Traditional SEO focuses on ranking in search results. GEO focuses on being **cit
 
 GEO stands for Generative Engine Optimization. It's the practice of optimizing content to be better understood, summarized, and cited by AI engines like ChatGPT, Google AI Overview, Perplexity, and others.
 
+= What is the difference between GEO and AEO? =
+
+AEO (Answer Engine Optimization) is about structuring your content so an answer engine can lift it as the direct answer — clear question-style headings, a short answer near the top, lists and tables, and valid schema. GEO (Generative Engine Optimization) is about being the source the engine cites by name once it has that answer. They overlap heavily, and this plugin scores and fixes both.
+
 = Does this plugin require Yoast SEO or other plugins? =
 
 No. GEO Rank Optimizer works completely independently without requiring any other SEO plugins.
+
+= Will it conflict with Yoast SEO or Rank Math? =
+
+It is built to run alongside them. GEO Rank Optimizer reads the meta titles, Open Graph fields and focus keywords you already set in Yoast SEO, Rank Math or All in One SEO rather than asking you to fill them in twice, and its AI crawler rules are appended to robots.txt after those plugins have run, so your existing directives are preserved.
+
+One thing to be aware of: if your SEO plugin already outputs Article or Organization schema and you also enable schema output here, both will be present on the page. If that is your setup, turn off schema generation in one of the two plugins.
 
 = How is the GEO Score calculated? =
 
@@ -107,6 +136,15 @@ The Competitor Analysis feature checks whether a competitor publishes AI/GEO opt
 
 == Upgrade Notice ==
 
+= 3.9.24 =
+Listing update: new Agent Ready section covering the ACP and UCP manifest checks, and the editor score moved to the top of the feature list. No functional changes.
+
+= 3.9.23 =
+Maintenance release: version parity with the PRO build. No functional changes in the free version.
+
+= 3.9.22 =
+Directory listing update: new tags, clearer short description, and new sections explaining GEO vs AEO, who the plugin is for, and how it works alongside Yoast SEO and Rank Math. No functional changes.
+
 = 3.9.21 =
 Refines the contextual Pro block in the sidebar: merged with the Pro button, clearer call to action.
 
@@ -120,6 +158,26 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 == Changelog ==
 
 For the complete version history, see CHANGELOG.md in the plugin directory.
+
+= 3.9.24 =
+**Listing: Agent Ready section and feature order**
+* Added an "Agent Ready" section documenting the /.well-known/agent.json (ACP) and /.well-known/ucp checks on your own site and on competitors — capabilities the plugin already had but that the listing never mentioned.
+* The GEO Score panel in the post editor and the GEO Score column on the Posts list are now the first two items in the feature list, ahead of the diagnostics detail.
+* Corrected "40 different criteria" to "40+ criteria across 8 categories", matching the FAQ.
+* No functional changes: readme.txt only.
+
+= 3.9.23 =
+**Maintenance: version sync**
+* Internal version bump to keep parity with the PRO build. No functional changes in the free version (the WooCommerce bulk analysis is PRO-only).
+
+= 3.9.22 =
+**Directory listing: tags, positioning and compatibility clarity**
+* Replaced three tags that were not ranking (`ai`, `geo`, `llm`) with `answer engine optimization`, `llms.txt` and `ai seo`, keeping `generative engine optimization` and adding `aeo`.
+* Rewrote the short description to cover GEO, AEO, AI SEO, llms.txt and schema within the 150-character limit.
+* Added a paragraph distinguishing GEO (being cited) from AEO (being the answer), and a "Who it is for" section naming the audiences the plugin serves.
+* Documented that the plugin reads meta titles, Open Graph fields and focus keywords from Yoast SEO, Rank Math and All in One SEO, and that its AI crawler rules are appended to robots.txt after those plugins run.
+* Added two FAQ entries: the difference between GEO and AEO, and compatibility with Yoast SEO and Rank Math, including the note that schema output should be enabled in only one plugin to avoid duplicate markup.
+* No functional changes: readme.txt only.
 
 = 3.9.21 =
 **Refined contextual Pro block in the sidebar**

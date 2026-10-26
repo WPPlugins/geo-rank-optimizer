@@ -1,5 +1,31 @@
 # Changelog — GEO Rank Optimizer
 
+## [3.9.24] — 2026-10-26
+### Changed
+- **"Agent Ready" section added to the description (FREE and PRO).** The dashboard has checked /.well-known/agent.json (ACP) and /.well-known/ucp on the user'''s own site since v3.8.0, `GeoCompetitorAnalyzer` runs the same two checks against competitor URLs, and `GeoAgentJsonGenerator` generates the ACP manifest in PRO + WooCommerce — yet the words "agent.json", "ACP" and "UCP" appeared zero times in readme.txt. Squirrly and ThinkRank, the two largest plugins in this category, do not generate an ACP manifest at all, so this was the rarest asset in the product and it was invisible on the listing. The FREE text names the generator as a Pro + WooCommerce capability; the PRO text describes it in full.
+- **Feature list reordered.** The GEO Score panel in the post editor and the GEO Score column on the Posts list now lead the list. Both already existed (`register_metabox` and `add_score_column`); the list previously opened with the 40-criteria diagnostics, which describes the depth of the analysis rather than the moment the user first sees value.
+- **Accuracy:** the editor panel is described as click-to-analyze, which is what `metabox-score.php` implements — not a score that recalculates as you type.
+- **Accuracy:** "40 different criteria" corrected to "40+ criteria across 8 categories", matching what the FAQ already stated.
+
+### Notes
+- readme.txt only; no PHP, CSS, JS or translation changes.
+
+## [3.9.23] — 2026-10-26
+### Removed
+- **Debug logging in the WooCommerce bulk analysis (PRO).** `GeoWooAdmin::handle_product_bulk_action()` caught an analysis exception and wrote it to `error_log()` behind a `defined('WP_DEBUG') && WP_DEBUG` guard with a `phpcs:ignore`. The guard meant it never ran on a production site, and the file is PRO-only so it never reaches WordPress.org Plugin Check, but the project rule is that no `error_log()` ships in production code. The catch now documents the behaviour and `continue`s: the failing product is skipped, the batch finishes, and it is not counted in `$analyzed`, so the admin notice still reports only the products that succeeded. No change to what a user sees.
+- FREE is a version-sync bump only; the WooCommerce directory does not exist in that build.
+
+## [3.9.22] — 2026-10-26
+### Changed
+- **Directory listing rewritten for search visibility (FREE and PRO).** Three of the five tags (`ai`, `geo`, `llm`) were not placing the plugin in the top 24 results for their own searches, wasting three of the five slots WordPress.org counts. Replaced with `answer engine optimization` (17 plugins compete for it, the leader at 300+ installs), `llms.txt` and `ai seo`; `generative engine optimization` kept as the only tag that ranked, and `aeo` added as the short form users type.
+- **Short description rewritten** to cover GEO, AEO, AI SEO, llms.txt and schema within the 150-character limit, replacing a line that named none of those search terms.
+- **New description sections.** A paragraph distinguishing GEO (being the source an engine cites) from AEO (being the answer it lifts), and a "Who it is for" section naming bloggers, publishers, WooCommerce stores and agencies. The latter also resolves the one readme-readiness check the listing was failing.
+- **Compatibility documented.** The plugin already reads meta titles, Open Graph fields and focus keywords from Yoast SEO, Rank Math and All in One SEO, and `GeoIaWpRobotsManager` hooks at priority 99 to append its AI crawler rules after those plugins rather than overwrite them. None of this was stated on the listing.
+- **Two FAQ entries added:** the difference between GEO and AEO, and compatibility with Yoast SEO and Rank Math. The second states plainly that `GeoIaWpSchemaGenerator` performs no conflict detection, so enabling schema output in both plugins produces duplicate markup — the user should enable it in only one.
+
+### Notes
+- readme.txt only; no PHP, CSS, JS or translation changes.
+
 ## [3.9.21] — 2026-08-17
 ### Changed
 - **Pro button and contextual card merged into one block (FREE).** The red Pro Version tab and the upsell card below it now read as a single unit: the button keeps only its top corners rounded and the card only its bottom ones. Because the card is suppressed on the Pro tab, `:not(.nav-tab-active)` identifies the merged state exactly — no `:has()` and no extra HTML wrapper needed.

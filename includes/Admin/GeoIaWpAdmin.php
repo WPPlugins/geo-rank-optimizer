@@ -281,9 +281,24 @@ class GeoIaWpAdmin {
                         <span class="dashicons dashicons-lightbulb geo-nav-icon"></span>
                         <?php echo esc_html(__('Onboarding', 'geo-rank-optimizer')); ?>
                     </a>
-                    <a href="<?php echo esc_url(admin_url('admin.php?page=geo-rank-optimizer&tab=pro')); ?>" class="nav-tab nav-tab-pro <?php echo $active_tab === 'pro' ? 'nav-tab-active' : ''; ?>">
+                    <?php
+                    // O botão e o card formam um bloco visual único, então os
+                    // dois trocam de cor juntos durante a campanha.
+                    $georankopt_promo_class = \GeoRankOpt\Helpers\GeoIaWpHelpers::is_promo_active() ? ' nav-tab-pro--promo' : '';
+
+                    // Em lojas, o botão nomeia o plano que só elas podem
+                    // comprar. O rótulo mais longo foi medido no botão real:
+                    // cabe em uma linha nos cinco idiomas apenas com o padding
+                    // horizontal reduzido, que a classe --woo aplica.
+                    $georankopt_is_woo  = class_exists( 'WooCommerce' );
+                    $georankopt_pro_label = $georankopt_is_woo
+                        ? __( 'Pro+Woo Version', 'geo-rank-optimizer' )
+                        : __( 'Pro Version', 'geo-rank-optimizer' );
+                    $georankopt_woo_class = $georankopt_is_woo ? ' nav-tab-pro--woo' : '';
+                    ?>
+                    <a href="<?php echo esc_url(admin_url('admin.php?page=geo-rank-optimizer&tab=pro')); ?>" class="nav-tab nav-tab-pro<?php echo esc_attr( $georankopt_promo_class . $georankopt_woo_class ); ?> <?php echo $active_tab === 'pro' ? 'nav-tab-active' : ''; ?>">
                         <span class="dashicons dashicons-star-filled geo-pro-star"></span>
-                        <?php echo esc_html(__('Pro Version', 'geo-rank-optimizer')); ?>
+                        <?php echo esc_html( $georankopt_pro_label ); ?>
                     </a>
 
                     <?php $this->render_sidebar_upsell( $active_tab ); ?>
@@ -343,19 +358,71 @@ class GeoIaWpAdmin {
             'bot-tracker' => __( 'See the daily history and which URLs each bot accessed.', 'geo-rank-optimizer' ),
             'competitors' => __( 'Monitor up to 10 competitors instead of 1.', 'geo-rank-optimizer' ),
             'settings'    => __( 'Generate and update your LLM files automatically.', 'geo-rank-optimizer' ),
-            'onboarding'  => __( 'GPT, Claude or Gemini optimizing your posts for you.', 'geo-rank-optimizer' ),
+            'onboarding'  => __( 'Pro goes further: it rewrites what it finds.', 'geo-rank-optimizer' ),
         ];
 
         if ( ! isset( $messages[ $active_tab ] ) ) {
             $active_tab = 'dashboard';
         }
 
-        $pro_url = admin_url( 'admin.php?page=geo-rank-optimizer&tab=pro' );
+        // Em sites com loja, duas telas recebem o argumento que só vale para
+        // elas. O gerador de agent.json e llms-shop.txt é o recurso mais raro
+        // do plugin e só interessa a quem vende, então não faz sentido ocupar
+        // o card com ele nos sites que não têm WooCommerce.
+        if ( class_exists( 'WooCommerce' ) ) {
+            $georankopt_woo = [
+                'dashboard' => __( 'Your store too: product diagnostics, llms-shop.txt and agent.json.', 'geo-rank-optimizer' ),
+                'settings'  => __( 'Generate llms-shop.txt and agent.json for your store.', 'geo-rank-optimizer' ),
+            ];
+            if ( isset( $georankopt_woo[ $active_tab ] ) ) {
+                $messages[ $active_tab ] = $georankopt_woo[ $active_tab ];
+            }
+        }
+
+        $text = $messages[ $active_tab ];
+
+        // A onboarding tem 6 etapas em páginas próprias (?step=N). Cada uma
+        // recebe o argumento que responde à dúvida daquele momento, em vez
+        // de repetir a mesma mensagem nas seis.
+        if ( 'onboarding' === $active_tab ) {
+            $text = $this->get_onboarding_upsell_text();
+        }
+
+        $promo    = \GeoRankOpt\Helpers\GeoIaWpHelpers::is_promo_active();
+        $pro_url  = admin_url( 'admin.php?page=geo-rank-optimizer&tab=pro' );
+        $classes  = 'geo-sidebar-upsell-inner' . ( $promo ? ' geo-sidebar-upsell-inner--promo' : '' );
         ?>
-        <div class="geo-sidebar-upsell">
-            <a href="<?php echo esc_url( $pro_url ); ?>" class="geo-sidebar-upsell-inner">
-                <span class="geo-sidebar-upsell-text"><?php echo esc_html( $messages[ $active_tab ] ); ?></span>
-                <span class="geo-sidebar-upsell-cta"><?php esc_html_e( 'Unlock now', 'geo-rank-optimizer' ); ?> &rarr;</span>
+        <div class="geo-sidebar-upsell<?php echo $promo ? ' geo-sidebar-upsell--promo' : ''; ?>">
+            <a href="<?php echo esc_url( $pro_url ); ?>" class="<?php echo esc_attr( $classes ); ?>">
+                <span class="geo-sidebar-upsell-text"><?php echo esc_html( $text ); ?></span>
+
+                <?php if ( $promo ) :
+                    $georankopt_pct  = \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_percent();
+                    $georankopt_code = \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_code();
+                    ?>
+                <span class="geo-sidebar-promo">
+                    <span class="geo-sidebar-promo-label"><?php esc_html_e( 'Black Friday', 'geo-rank-optimizer' ); ?></span>
+                    <span class="geo-sidebar-promo-off">
+                        <?php
+                        /* translators: %d: discount percentage. */
+                        printf( esc_html__( '%d%% OFF', 'geo-rank-optimizer' ), (int) $georankopt_pct );
+                        ?>
+                    </span>
+                    <span class="geo-sidebar-promo-code">
+                        <span class="geo-sidebar-promo-code-label"><?php esc_html_e( 'Coupon:', 'geo-rank-optimizer' ); ?></span>
+                        <span class="geo-sidebar-promo-code-value"><?php echo esc_html( $georankopt_code ); ?></span>
+                    </span>
+                </span>
+                <?php endif; ?>
+
+                <span class="geo-sidebar-upsell-cta">
+                    <?php
+                    echo $promo
+                        ? esc_html__( 'Get the discount', 'geo-rank-optimizer' )
+                        : esc_html__( 'Unlock now', 'geo-rank-optimizer' );
+                    ?>
+                    &rarr;
+                </span>
                 <span class="geo-sidebar-upsell-guarantee">
                     <span class="dashicons dashicons-lock"></span>
                     <?php esc_html_e( '30-day guarantee', 'geo-rank-optimizer' ); ?>
@@ -363,6 +430,44 @@ class GeoIaWpAdmin {
             </a>
         </div>
         <?php
+    }
+
+    /**
+     * Texto do card para a etapa atual da onboarding.
+     *
+     * As etapas são páginas separadas (?step=1 a 6), então o parâmetro já
+     * chega no servidor e não é preciso JavaScript. Cada texto se apoia no
+     * que a pessoa acabou de fazer naquela tela.
+     *
+     * @return string
+     */
+    private function get_onboarding_upsell_text() {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- leitura do passo da onboarding, sem efeito colateral.
+        $georankopt_step = isset( $_GET['step'] ) ? absint( $_GET['step'] ) : 1;
+        $georankopt_step = max( 1, min( 6, $georankopt_step ) );
+
+        $georankopt_by_step = [
+            // 1 — Boas-vindas: a pessoa ainda não sabe o que o plugin faz.
+            1 => __( 'Pro goes further: it rewrites what it finds.', 'geo-rank-optimizer' ),
+            // 2 — Arquivos LLM: acabou de gerar na mão e se pergunta se terá de repetir.
+            2 => __( 'In Pro, these files regenerate on their own.', 'geo-rank-optimizer' ),
+            // 3 — robots.txt: define quem pode entrar; o Pro mostra quem entrou.
+            3 => __( 'Pro shows which bots came and what they read.', 'geo-rank-optimizer' ),
+            // 4 — Visibilidade: viu a nota dos posts, agora quer corrigir.
+            4 => __( 'Pro rewrites the post with GPT, Claude or Gemini.', 'geo-rank-optimizer' ),
+            // 5 — Concorrentes: esbarrou no limite de 1.
+            5 => __( 'Monitor 10 competitors in Pro, not just 1.', 'geo-rank-optimizer' ),
+            // 6 — Concluído: maior boa vontade do fluxo.
+            6 => __( 'From here, Pro keeps it all running for you.', 'geo-rank-optimizer' ),
+        ];
+
+        // A etapa 6 é o momento de maior boa vontade do fluxo. Numa loja, é
+        // onde cabe dizer que existe um plano próprio para ela.
+        if ( 6 === $georankopt_step && class_exists( 'WooCommerce' ) ) {
+            return __( 'Your store has a plan of its own, with agent.json and llms-shop.txt.', 'geo-rank-optimizer' );
+        }
+
+        return $georankopt_by_step[ $georankopt_step ];
     }
 
     /**
@@ -542,7 +647,7 @@ class GeoIaWpAdmin {
 .geo-bt-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
 .geo-bt-kpi-value { margin: 0 0 4px; font-family: 'Roboto', sans-serif; font-size: 28px; font-weight: 500; color: var(--md-on-surface); line-height: 1; }
 .geo-bt-stars { font-size: 14px; color: #f59e0b; letter-spacing: 1px; margin-bottom: 2px; }
-.geo-bt-kpi-sub { font-size: 11px; color: var(--md-on-surface-medium); margin: 0; }
+.geo-bt-kpi-sub { font-size: 19px; line-height: 1.3; color: var(--md-on-surface-medium); margin: 0; }
 .geo-bt-table-card { background: var(--md-surface); border-radius: var(--md-radius-md); box-shadow: var(--md-elevation-1); overflow: hidden; margin-bottom: 16px; }
 .geo-bt-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid rgba(0,0,0,.06); gap: 8px; flex-wrap: wrap; }
 .geo-bt-toolbar h3 { margin: 0; font-family: 'Roboto', sans-serif; font-size: 14px; font-weight: 500; color: var(--md-on-surface); }
@@ -615,6 +720,12 @@ table.geo-bt-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .geo-coupon-code { font-family:monospace; font-size:18px; font-weight:700; letter-spacing:3px; color:#fbbf24; background:rgba(251,191,36,.12); border:1.5px dashed rgba(251,191,36,.4); padding:6px 14px; border-radius:8px; }
 .geo-coupon-copy { display:inline-flex; align-items:center; gap:4px; background:rgba(251,191,36,.15); border:1px solid rgba(251,191,36,.4); color:#fbbf24; border-radius:6px; padding:5px 10px; font-size:12px; font-weight:600; cursor:pointer; transition:background .15s; }
 .geo-coupon-copy:hover { background:rgba(251,191,36,.3); }
+/* Variante Black Friday: caixa preta sobre o hero escuro, com o desconto
+   em destaque. Só é emitida enquanto a campanha estiver no ar. */
+.geo-coupon-box--bf { background:#0d0d0d; border-color:rgba(251,191,36,.55); box-shadow:0 8px 28px rgba(0,0,0,.45); }
+.geo-coupon-box--bf .geo-coupon-label { color:#fbbf24; }
+.geo-coupon-box--bf .geo-coupon-discount { font-size:28px; letter-spacing:-.5px; margin-bottom:16px; }
+.geo-coupon-coupon-label { font-size:11px; font-weight:600; letter-spacing:.5px; color:rgba(255,255,255,.72); margin-bottom:5px; }
 .geo-coupon-copy .dashicons { font-size:14px!important; width:14px!important; height:14px!important; }
 .geo-coupon-expires { font-size:11px; color:rgba(255,255,255,.6); margin-bottom:8px; }
 .geo-countdown { display:flex; align-items:center; justify-content:center; gap:4px; }
@@ -638,7 +749,12 @@ table.geo-bt-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 /* Disclaimer below plans */
 .geo-plans-disclaimer { font-size:12px; color:#9ca3af; margin:0 0 32px; line-height:1.5; }
 .geo-plans-disclaimer strong { color:#6b7280; font-weight:600; }
-.geo-plans-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; margin-bottom:32px; align-items:start; }
+/* O badge "Mais Popular" é absoluto em top:-13px, ou seja, sobe acima da
+   grid. Como .tab-content > * aplica overflow-x:hidden e a spec converte
+   overflow-y de visible para auto nesse caso, tudo que ultrapassa o topo
+   era cortado. O padding reserva o espaço dentro da caixa e a margem
+   negativa devolve o espaçamento original, sem mexer no overflow. */
+.geo-plans-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; margin-top:-16px; padding-top:16px; margin-bottom:32px; align-items:stretch; }
 
 .geo-plan-card { background:#fff; border:1px solid #e5e7eb; border-radius:16px; padding:28px 24px; position:relative; display:flex; flex-direction:column; }
 

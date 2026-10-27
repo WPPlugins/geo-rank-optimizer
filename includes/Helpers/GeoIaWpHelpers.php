@@ -351,4 +351,87 @@ class GeoIaWpHelpers {
         return trailingslashit( get_home_path() );
     }
 
+    /* ──────────────────────────────────────────────────────────────────
+     * Campanha promocional
+     *
+     * Ponto único de verdade para cupom, desconto e prazo. Tudo que exibe
+     * a oferta (card da barra lateral e caixa de cupom da página Pro)
+     * consulta estes métodos.
+     *
+     * Passada a data, is_promo_active() devolve false e as duas telas
+     * voltam sozinhas ao estado normal, sem precisar de nova versão. Isso
+     * é deliberado: banner de Black Friday ainda no ar em março é motivo
+     * de reclamação no diretório.
+     *
+     * Para a próxima campanha, basta alterar as três constantes abaixo.
+     * ────────────────────────────────────────────────────────────────── */
+
+    /** Código do cupom, tem de existir no Freemius com o mesmo desconto. */
+    const PROMO_CODE = 'BLACK50';
+
+    /** Percentual de desconto, usado nos textos exibidos. */
+    const PROMO_PERCENT = 50;
+
+    /** Fim da campanha. Prazo único, idêntico em todos os fusos. */
+    const PROMO_ENDS_AT = '2026-11-29 23:59:59';
+
+    /** Fuso em que o prazo acima é lido. */
+    const PROMO_TIMEZONE = 'America/Sao_Paulo';
+
+    /**
+     * Timestamp do fim da campanha.
+     *
+     * Converte o prazo para UTC a partir do fuso da campanha, não do fuso
+     * do site. Assim o cronômetro mostra o mesmo tempo restante para todo
+     * mundo, e a oferta acaba no mesmo instante no mundo inteiro.
+     *
+     * @return int Unix timestamp.
+     */
+    public static function get_promo_ends_at() {
+        static $georankopt_ts = null;
+
+        if ( null === $georankopt_ts ) {
+            try {
+                $georankopt_dt = new \DateTime(
+                    self::PROMO_ENDS_AT,
+                    new \DateTimeZone( self::PROMO_TIMEZONE )
+                );
+                $georankopt_ts = $georankopt_dt->getTimestamp();
+            } catch ( \Exception $e ) {
+                // Fuso inválido não pode derrubar a tela: trata como
+                // encerrada, que é o estado seguro (nada é exibido).
+                $georankopt_ts = 0;
+            }
+        }
+
+        return $georankopt_ts;
+    }
+
+    /**
+     * A campanha ainda está no ar?
+     *
+     * @return bool
+     */
+    public static function is_promo_active() {
+        return time() < self::get_promo_ends_at();
+    }
+
+    /**
+     * Código do cupom.
+     *
+     * @return string
+     */
+    public static function get_promo_code() {
+        return self::PROMO_CODE;
+    }
+
+    /**
+     * Percentual de desconto.
+     *
+     * @return int
+     */
+    public static function get_promo_percent() {
+        return self::PROMO_PERCENT;
+    }
+
 }

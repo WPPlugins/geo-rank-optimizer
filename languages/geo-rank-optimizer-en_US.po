@@ -2828,19 +2828,29 @@ msgid "Weak freshness signals for AI re-crawling"
 msgstr "Weak freshness signals for AI re-crawling"
 
 #: includes/Optimizer/GeoIaWpAiOptimizer.php
-msgid "AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + dateModified in JSON-LD — keep both recent and structured"
-msgstr "AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + dateModified in JSON-LD — keep both recent and structured"
+msgid ""
+"AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + "
+"dateModified in JSON-LD — keep both recent and structured"
+msgstr ""
+"AI agents (Gemini, ChatGPT, Claude) decide re-crawl from post_modified + "
+"dateModified in JSON-LD — keep both recent and structured"
 
 #: includes/Optimizer/GeoIaWpAiOptimizer.php
 msgid "Keep content fresh and ensure JSON-LD dateModified is rendered"
 msgstr "Keep content fresh and ensure JSON-LD dateModified is rendered"
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Your server returns HTTP 200 for non-existent URLs (soft-404). This may be caused by a CDN, page builder, or server-level redirect catching all requests. Check your CDN or hosting configuration."
+msgid ""
+"Your server returns HTTP 200 for non-existent URLs (soft-404). This may be "
+"caused by a CDN, page builder, or server-level redirect catching all "
+"requests. Check your CDN or hosting configuration."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Access is blocked (403 Forbidden). Common causes: security plugin rules (.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your security plugin and .htaccess."
+msgid ""
+"Access is blocked (403 Forbidden). Common causes: security plugin rules "
+"(.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your"
+" security plugin and .htaccess."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
@@ -2848,19 +2858,28 @@ msgid "Access is blocked. Check your server security configuration."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The server did not respond in time. This may indicate a CDN or firewall silently blocking external requests. Check your Cloudflare or CDN settings."
+msgid ""
+"The server did not respond in time. This may indicate a CDN or firewall "
+"silently blocking external requests. Check your Cloudflare or CDN settings."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "File not found (404). Go to Settings → LLM Files and click \"Generate Now\" to create this file."
+msgid ""
+"File not found (404). Go to Settings → LLM Files and click \"Generate Now\" "
+"to create this file."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The URL is being redirected, likely to your homepage. A catch-all redirect rule is intercepting the request. Check your .htaccess and any redirect plugins."
+msgid ""
+"The URL is being redirected, likely to your homepage. A catch-all redirect "
+"rule is intercepting the request. Check your .htaccess and any redirect "
+"plugins."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Unexpected response from server. Check your hosting configuration or contact your hosting provider."
+msgid ""
+"Unexpected response from server. Check your hosting configuration or contact"
+" your hosting provider."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
@@ -2868,7 +2887,9 @@ msgid "Rewriting with AI, scheduled LLMs and advanced Bot Tracker."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Integrate with GPT, Claude or Gemini and get your post rewritten and optimized for GEO"
+msgid ""
+"Integrate with GPT, Claude or Gemini and get your post rewritten and "
+"optimized for GEO"
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
@@ -2881,10 +2902,6 @@ msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Generate and update your LLM files automatically."
-msgstr ""
-
-#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "GPT, Claude or Gemini optimizing your posts for you."
 msgstr ""
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
@@ -2909,4 +2926,72 @@ msgstr ""
 
 #: includes/Admin/GeoIaWpAdmin.php
 msgid "30-day guarantee"
+msgstr ""
+
+msgid "Read to answer someone"
+msgstr ""
+
+msgid "Indexed for AI answers"
+msgstr ""
+
+msgid "Collected for model training"
+msgstr ""
+
+msgid "Search engine indexing"
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro goes further: it rewrites what it finds."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "In Pro, these files regenerate on their own."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro shows which bots came and what they read."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro rewrites the post with GPT, Claude or Gemini."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Monitor 10 competitors in Pro, not just 1."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "From here, Pro keeps it all running for you."
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Black Friday"
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "%d%% OFF"
+msgstr ""
+
+#. Sidebar Pro card (3.9.31)
+msgid "Get the discount"
+msgstr ""
+
+#. Sidebar Pro card (3.9.32)
+msgid "Coupon:"
+msgstr ""
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store too: product diagnostics, llms-shop.txt and agent.json."
+msgstr ""
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Generate llms-shop.txt and agent.json for your store."
+msgstr ""
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store has a plan of its own, with agent.json and llms-shop.txt."
+msgstr ""
+
+#. Sidebar Pro button, WooCommerce variant
+msgid "Pro+Woo Version"
 msgstr ""

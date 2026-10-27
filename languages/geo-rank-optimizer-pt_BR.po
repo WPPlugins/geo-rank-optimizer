@@ -3011,7 +3011,7 @@ msgid "Connection error."
 msgstr "Erro de conexão."
 
 msgid "OpenAI connected successfully!"
-msgstr "Open conectada com sucesso!"
+msgstr "OpenAI conectada com sucesso!"
 
 msgid "Anthropic (Claude) connected successfully!"
 msgstr "Anthropic (Claude) conectada com sucesso!"
@@ -3056,7 +3056,7 @@ msgid "Invalid data."
 msgstr "Dados inválidos."
 
 msgid "OpenAI error."
-msgstr "Erro no Open."
+msgstr "Erro na OpenAI."
 
 msgid "Anthropic error."
 msgstr "Erro no Anthropic."
@@ -4396,7 +4396,7 @@ msgid ""
 "choice: OpenAI/GPT, Anthropic/Claude or Google/Gemini, via API keys."
 msgstr ""
 "A <strong>Reescrita de conteúdo com IA</strong> é feita com a integração de "
-"uma IA de sua escolha: Open/GPT, Anthropic/Claude ou Google/Gemini, via "
+"uma IA de sua escolha: OpenAI/GPT, Anthropic/Claude ou Google/Gemini, via "
 "chaves de API."
 
 msgid "All future features included"
@@ -4897,17 +4897,17 @@ msgstr "Otimizar agora"
 msgid "Review llms.txt"
 msgstr "Revisar llms.txt"
 
-msgid "Highest GEO value"
-msgstr "Maior valor GEO"
+msgid "Read to answer someone"
+msgstr "Lido para responder a alguém"
 
-msgid "High GEO value"
-msgstr "Alto valor GEO"
+msgid "Indexed for AI answers"
+msgstr "Indexado para respostas de IA"
 
-msgid "Training data collection"
-msgstr "Coleta de treino"
+msgid "Collected for model training"
+msgstr "Coleta para treino de modelos"
 
-msgid "Traditional indexing"
-msgstr "Indexação tradicional"
+msgid "Search engine indexing"
+msgstr "Indexação de buscadores"
 
 msgid "Accesses URL at a human user's request"
 msgstr "Acessa a URL a pedido de um usuário humano"
@@ -5490,40 +5490,78 @@ msgstr ""
 " no JSON-LD"
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Your server returns HTTP 200 for non-existent URLs (soft-404). This may be caused by a CDN, page builder, or server-level redirect catching all requests. Check your CDN or hosting configuration."
-msgstr "Seu servidor retorna HTTP 200 para URLs inexistentes (soft-404). Isso pode ser causado por um CDN, construtor de páginas ou redirecionamento no servidor capturando todas as requisições. Verifique a configuração do seu CDN ou da hospedagem."
+msgid ""
+"Your server returns HTTP 200 for non-existent URLs (soft-404). This may be "
+"caused by a CDN, page builder, or server-level redirect catching all "
+"requests. Check your CDN or hosting configuration."
+msgstr ""
+"Seu servidor retorna HTTP 200 para URLs inexistentes (soft-404). Isso pode "
+"ser causado por um CDN, construtor de páginas ou redirecionamento no "
+"servidor capturando todas as requisições. Verifique a configuração do seu "
+"CDN ou da hospedagem."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Access is blocked (403 Forbidden). Common causes: security plugin rules (.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your security plugin and .htaccess."
-msgstr "O acesso está bloqueado (403 Forbidden). Causas comuns: regras de plugin de segurança (.htaccess), WAF/firewall ou restrições da hospedagem a arquivos .txt. Verifique seu plugin de segurança e o .htaccess."
+msgid ""
+"Access is blocked (403 Forbidden). Common causes: security plugin rules "
+"(.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your"
+" security plugin and .htaccess."
+msgstr ""
+"O acesso está bloqueado (403 Forbidden). Causas comuns: regras de plugin de "
+"segurança (.htaccess), WAF/firewall ou restrições da hospedagem a arquivos "
+".txt. Verifique seu plugin de segurança e o .htaccess."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Access is blocked. Check your server security configuration."
-msgstr "O acesso está bloqueado. Verifique a configuração de segurança do seu servidor."
+msgstr ""
+"O acesso está bloqueado. Verifique a configuração de segurança do seu "
+"servidor."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The server did not respond in time. This may indicate a CDN or firewall silently blocking external requests. Check your Cloudflare or CDN settings."
-msgstr "O servidor não respondeu a tempo. Isso pode indicar um CDN ou firewall bloqueando requisições externas silenciosamente. Verifique as configurações do Cloudflare ou do seu CDN."
+msgid ""
+"The server did not respond in time. This may indicate a CDN or firewall "
+"silently blocking external requests. Check your Cloudflare or CDN settings."
+msgstr ""
+"O servidor não respondeu a tempo. Isso pode indicar um CDN ou firewall "
+"bloqueando requisições externas silenciosamente. Verifique as configurações "
+"do Cloudflare ou do seu CDN."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "File not found (404). Go to Settings → LLM Files and click \"Generate Now\" to create this file."
-msgstr "Arquivo não encontrado (404). Vá em Configuração → Arquivos LLM e clique em \"Gerar Agora\" para criar este arquivo."
+msgid ""
+"File not found (404). Go to Settings → LLM Files and click \"Generate Now\" "
+"to create this file."
+msgstr ""
+"Arquivo não encontrado (404). Vá em Configuração → Arquivos LLM e clique em "
+"\"Gerar Agora\" para criar este arquivo."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The URL is being redirected, likely to your homepage. A catch-all redirect rule is intercepting the request. Check your .htaccess and any redirect plugins."
-msgstr "A URL está sendo redirecionada, provavelmente para a sua página inicial. Uma regra de redirecionamento geral está interceptando a requisição. Verifique seu .htaccess e plugins de redirecionamento."
+msgid ""
+"The URL is being redirected, likely to your homepage. A catch-all redirect "
+"rule is intercepting the request. Check your .htaccess and any redirect "
+"plugins."
+msgstr ""
+"A URL está sendo redirecionada, provavelmente para a sua página inicial. Uma"
+" regra de redirecionamento geral está interceptando a requisição. Verifique "
+"seu .htaccess e plugins de redirecionamento."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Unexpected response from server. Check your hosting configuration or contact your hosting provider."
-msgstr "Resposta inesperada do servidor. Verifique a configuração da hospedagem ou entre em contato com seu provedor."
+msgid ""
+"Unexpected response from server. Check your hosting configuration or contact"
+" your hosting provider."
+msgstr ""
+"Resposta inesperada do servidor. Verifique a configuração da hospedagem ou "
+"entre em contato com seu provedor."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Rewriting with AI, scheduled LLMs and advanced Bot Tracker."
 msgstr "Reescrita com IA, LLMs agendados e Bot Tracker avançado."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Integrate with GPT, Claude or Gemini and get your post rewritten and optimized for GEO"
-msgstr "Integre com GPT, Claude ou Gemini e obtenha a reescrita de post otimizada para GEO"
+msgid ""
+"Integrate with GPT, Claude or Gemini and get your post rewritten and "
+"optimized for GEO"
+msgstr ""
+"Integre com GPT, Claude ou Gemini e obtenha a reescrita de post otimizada "
+"para GEO"
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "See the daily history and which URLs each bot accessed."
@@ -5536,10 +5574,6 @@ msgstr "Monitore até 10 concorrentes em vez de 1."
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Generate and update your LLM files automatically."
 msgstr "Gere e atualize seus arquivos LLM automaticamente."
-
-#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "GPT, Claude or Gemini optimizing your posts for you."
-msgstr "GPT, Claude ou Gemini otimizando seus posts por você."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Discover Pro"
@@ -5560,3 +5594,59 @@ msgstr "Desbloquear agora"
 #: includes/Admin/GeoIaWpAdmin.php
 msgid "30-day guarantee"
 msgstr "Garantia de 30 dias"
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro goes further: it rewrites what it finds."
+msgstr "O Pro vai além: ele reescreve o que encontra."
+
+#. Sidebar Pro card (3.9.31)
+msgid "In Pro, these files regenerate on their own."
+msgstr "No Pro, esses arquivos se regeneram sozinhos."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro shows which bots came and what they read."
+msgstr "O Pro mostra quais bots vieram e o que leram."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro rewrites the post with GPT, Claude or Gemini."
+msgstr "O Pro reescreve o post com GPT, Claude ou Gemini."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Monitor 10 competitors in Pro, not just 1."
+msgstr "No Pro você monitora 10 concorrentes, não 1."
+
+#. Sidebar Pro card (3.9.31)
+msgid "From here, Pro keeps it all running for you."
+msgstr "Daqui em diante, o Pro mantém tudo rodando."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Black Friday"
+msgstr "Black Friday"
+
+#. Sidebar Pro card (3.9.31)
+msgid "%d%% OFF"
+msgstr "%d%% OFF"
+
+#. Sidebar Pro card (3.9.31)
+msgid "Get the discount"
+msgstr "Aproveitar o desconto"
+
+#. Sidebar Pro card (3.9.32)
+msgid "Coupon:"
+msgstr "Cupom:"
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store too: product diagnostics, llms-shop.txt and agent.json."
+msgstr "Sua loja também: diagnóstico de produtos, llms-shop.txt e agent.json."
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Generate llms-shop.txt and agent.json for your store."
+msgstr "Gere llms-shop.txt e agent.json para a sua loja."
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store has a plan of its own, with agent.json and llms-shop.txt."
+msgstr "Sua loja tem um plano próprio, com agent.json e llms-shop.txt."
+
+#. Sidebar Pro button, WooCommerce variant
+msgid "Pro+Woo Version"
+msgstr "Versão Pro+Woo"

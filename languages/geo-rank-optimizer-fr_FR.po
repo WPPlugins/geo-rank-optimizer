@@ -57,7 +57,7 @@ msgid "Add internal links"
 msgstr "Ajoutez des liens internes"
 
 msgid "Link to other relevant content on your site"
-msgstr "Lien vers d'autres contenus pertinents sur votre site"
+msgstr "Créez des liens vers d’autres contenus pertinents de votre site"
 
 msgid "Opening paragraph too long"
 msgstr "Paragraphe d'ouverture trop long"
@@ -208,7 +208,7 @@ msgid "Weak Introduction"
 msgstr "Introduction faible"
 
 msgid "Start with an attention-grabbing hook"
-msgstr "Commencez par un accroche captivante"
+msgstr "Commencez par une accroche captivante"
 
 msgid "Missing or weak conclusion"
 msgstr "Conclusion manquante ou faible"
@@ -935,7 +935,7 @@ msgid "Generative Search Optimization"
 msgstr "Optimisation de la recherche générative"
 
 msgid "Opening Length"
-msgstr "Longueur d'Ouverture"
+msgstr "Longueur d’ouverture"
 
 msgid "First paragraph has the ideal extraction window (40-80 words)"
 msgstr "Le premier paragraphe a la fenêtre d'extraction idéale (40-80 mots)"
@@ -971,7 +971,7 @@ msgid "Accurate Extraction by AI"
 msgstr "Extraction précise par IA"
 
 msgid "Opening Definition Pattern"
-msgstr "Modèle de Définition d'Ouverture"
+msgstr "Modèle de définition d’ouverture"
 
 msgid "First sentence uses a definition pattern: \"[Topic] is/means...\""
 msgstr ""
@@ -1346,11 +1346,11 @@ msgid ""
 "When enabled, the plugin automatically generates Schema Markup (JSON-LD) for"
 " your posts."
 msgstr ""
-"Lorsque activé, le plugin génère automatiquement le Schema Markup (JSON-LD) "
-"pour vos articles."
+"Lorsqu’il est activé, le plugin génère automatiquement le Schema Markup "
+"(JSON-LD) pour vos articles."
 
 msgid "Supported schemas:"
-msgstr "Schemas supportés :"
+msgstr "Schémas pris en charge :"
 
 msgid "Open Graph Meta Tags Generation"
 msgstr "Génération de balises méta Open Graph"
@@ -1372,8 +1372,8 @@ msgid ""
 "When enabled, the plugin automatically generates Open Graph meta tags for "
 "your posts and pages."
 msgstr ""
-"Lorsque activé, le plugin génère automatiquement les balises méta Open Graph"
-" pour vos articles et pages."
+"Lorsqu’il est activé, le plugin génère automatiquement les balises méta Open"
+" Graph pour vos articles et pages."
 
 msgid ""
 "An SEO plugin has been detected. Disable Open Graph in the SEO plugin to "
@@ -1526,7 +1526,7 @@ msgid "Take your GEO score to the next level"
 msgstr "Portez votre score GEO au niveau supérieur"
 
 msgid "Get Pro Version"
-msgstr "Obtenir la Version Pro"
+msgstr "Obtenir la version Pro"
 
 msgid "Real-time analysis"
 msgstr "Analyse en temps réel"
@@ -1553,7 +1553,9 @@ msgid "Already have a license?"
 msgstr "Vous avez déjà une licence ?"
 
 msgid "Enter your key below to activate Pro features on this site."
-msgstr "Saisissez votre clé ci-dessous pour activer les fonctionnalités Pro."
+msgstr ""
+"Saisissez votre clé ci-dessous pour activer les fonctionnalités Pro sur ce "
+"site."
 
 msgid "Activate license"
 msgstr "Activer la licence"
@@ -1574,8 +1576,8 @@ msgstr ""
 msgid ""
 "Bullet and numbered lists are extracted 3x more often by AI answer engines"
 msgstr ""
-"Les listes à puces sont extraites 3x plus souvent par les moteurs de réponse"
-" IA"
+"Les listes à puces et numérotées sont extraites 3 fois plus souvent par les "
+"moteurs de réponse IA"
 
 msgid "Above 2% triggers spam filters — vary terms to keep 1-2% density"
 msgstr ""
@@ -1633,7 +1635,8 @@ msgstr ""
 
 msgid "Bullet/numbered lists are extracted 3x more often by AI answer engines"
 msgstr ""
-"Les listes sont extraites 3x plus souvent par les moteurs de réponse IA"
+"Les listes à puces et numérotées sont extraites 3 fois plus souvent par les "
+"moteurs de réponse IA"
 
 msgid "Add blockquotes for citations or code blocks if the topic is technical"
 msgstr ""
@@ -1922,7 +1925,7 @@ msgid "Saved!"
 msgstr "Enregistré !"
 
 msgid "Competitor Analysis"
-msgstr "Analyse des Concurrents"
+msgstr "Analyse des concurrents"
 
 msgid ""
 "Check if your competitors have GEO optimization files (llm-full.txt, "
@@ -1932,7 +1935,7 @@ msgstr ""
 "full.txt, llms.txt, ai.txt)."
 
 msgid "Add Competitor"
-msgstr "Ajouter un Concurrent"
+msgstr "Ajouter un concurrent"
 
 msgid "Analyze"
 msgstr "Analyser"
@@ -2093,22 +2096,22 @@ msgid "Click \"Update\" to analyze this site."
 msgstr "Cliquez sur \"Mettre à jour\" pour analyser ce site."
 
 msgid "Score Over Time"
-msgstr "Score dans le Temps"
+msgstr "Score dans le temps"
 
 msgid "Urgent Posts"
-msgstr "Posts Urgents"
+msgstr "Articles urgents"
 
 msgid "Analyzing more posts to build the history."
-msgstr "Analysez plus de posts pour construire l'historique."
+msgstr "Analyse d’autres articles en cours pour construire l’historique."
 
 msgid "No posts need urgent attention."
-msgstr "Aucun post ne nécessite une attention urgente."
+msgstr "Aucun article ne nécessite une attention urgente."
 
 msgid "Edit post"
-msgstr "Modifier le post"
+msgstr "Modifier l’article"
 
 msgid "Lowest Score Posts"
-msgstr "Posts à faible score et ajustements urgents"
+msgstr "Articles au score le plus bas"
 
 msgid "Analyzed / Excellent (80+)"
 msgstr "Analysés / Excellents (80+)"
@@ -2117,16 +2120,16 @@ msgid "Analyzed / Good (50-79)"
 msgstr "Analysés / Bons (50-79)"
 
 msgid "Analyzed / Need Improvement (<50)"
-msgstr "Analysés / À Améliorer (<60)"
+msgstr "Analysés / À améliorer (<50)"
 
 msgid "View Recommendations"
-msgstr "Voir les Recommandations"
+msgstr "Voir les recommandations"
 
 msgid "Edit Post"
-msgstr "Modifier le Post"
+msgstr "Modifier l’article"
 
 msgid "Focus Keyword"
-msgstr "Mot-clé Principal"
+msgstr "Mot-clé principal"
 
 msgid "Keyword imported automatically from %s. Fill in below to override."
 msgstr ""
@@ -2168,25 +2171,25 @@ msgid "Authority"
 msgstr "Autorité"
 
 msgid "Content Structure"
-msgstr "Structure du Contenu"
+msgstr "Structure du contenu"
 
 msgid "Semantic Analysis"
-msgstr "Analyse Sémantique"
+msgstr "Analyse sémantique"
 
 msgid "Generative Search"
-msgstr "Recherche Générative"
+msgstr "Recherche générative"
 
 msgid "Highest Score Posts"
-msgstr "Articles avec les Meilleures Notes"
+msgstr "Articles au score le plus élevé"
 
 msgid "Export Dashboard as PDF"
-msgstr "Exporter le Tableau de Bord en PDF"
+msgstr "Exporter le tableau de bord en PDF"
 
 msgid "PDF export is available in the Pro plan."
 msgstr "L'export PDF est disponible dans le plan Pro."
 
 msgid "Upgrade to Pro"
-msgstr "Upgrade vers Pro"
+msgstr "Passer à Pro"
 
 msgid "PDF generated successfully!"
 msgstr "PDF généré avec succès !"
@@ -2204,7 +2207,7 @@ msgid "No analyzed posts yet."
 msgstr "Aucun article analysé pour le moment."
 
 msgid "Activate License"
-msgstr "Activer la Licence"
+msgstr "Activer la licence"
 
 msgid "Unlock the full power of GEO Optimizer"
 msgstr "Débloquez toute la puissance de GEO Optimizer"
@@ -2217,7 +2220,7 @@ msgstr ""
 " et gardez votre site optimisé pour les moteurs de recherche génératifs."
 
 msgid "30-day money-back guarantee · Secure checkout by Freemius"
-msgstr "Garantie 30 jours · Paiement sécurisé par Freemius"
+msgstr "Satisfait ou remboursé sous 30 jours · Paiement sécurisé par Freemius"
 
 msgid "Auto-generate AI files"
 msgstr "Générer les fichiers IA automatiquement"
@@ -2230,7 +2233,7 @@ msgstr ""
 " publication ou mise à jour."
 
 msgid "PDF Dashboard Export"
-msgstr "Exporter le Tableau de Bord en PDF"
+msgstr "Export PDF du tableau de bord"
 
 msgid ""
 "Export a complete PDF report of your GEO scores, AI visibility status and "
@@ -2240,7 +2243,7 @@ msgstr ""
 " et meilleurs/pires articles."
 
 msgid "Priority Support"
-msgstr "Support Prioritaire"
+msgstr "Support prioritaire"
 
 msgid "Get direct access to our support team with priority response times."
 msgstr ""
@@ -2255,10 +2258,11 @@ msgid ""
 "rewrites, WooCommerce integration and more."
 msgstr ""
 "Toutes les prochaines fonctionnalités Pro incluses automatiquement : "
-"réécriture IA, WooCommerce ACP et plus."
+"historique des scores, réécriture par IA, intégration WooCommerce et plus "
+"encore."
 
 msgid "Manage Account"
-msgstr "Gérer le Compte"
+msgstr "Gérer le compte"
 
 msgid "PRO VERSION"
 msgstr "VERSION PRO"
@@ -2361,10 +2365,10 @@ msgid "Show/hide key"
 msgstr "Afficher/masquer la clé"
 
 msgid "Test Connection"
-msgstr "Tester la Connexion"
+msgstr "Tester la connexion"
 
 msgid "Preferred AI"
-msgstr "IA Préférée"
+msgstr "IA préférée"
 
 msgid "Which AI will be used for GEO rewriting."
 msgstr "Quelle IA sera utilisée pour la réécriture GEO."
@@ -2379,13 +2383,13 @@ msgid "Connection error."
 msgstr "Erreur de connexion."
 
 msgid "OpenAI connected successfully!"
-msgstr "Open connectée avec succès !"
+msgstr "OpenAI connecté avec succès !"
 
 msgid "Anthropic (Claude) connected successfully!"
-msgstr "Anthropic (Claude) connectée avec succès !"
+msgstr "Anthropic (Claude) connecté avec succès !"
 
 msgid "Google Gemini connected successfully!"
-msgstr "Google Gemini connectée avec succès !"
+msgstr "Google Gemini connecté avec succès !"
 
 msgid "Authentication error. Check your key."
 msgstr "Erreur d'authentification. Vérifiez votre clé."
@@ -2400,14 +2404,14 @@ msgid "Unknown provider."
 msgstr "Fournisseur inconnu."
 
 msgid "GEO Optimizer Pro — Optimize Post"
-msgstr "GEO Optimizer Pro — Optimiser le post"
+msgstr "GEO Optimizer Pro — Optimiser l’article"
 
 msgid ""
 "Analyze the diagnostics below and click \"GEO Boost\" to optimize this post "
 "with AI."
 msgstr ""
-"Analysez le diagnostic ci-dessous et cliquez sur \"GEO Boost\" pour "
-"optimiser ce post avec l'IA."
+"Analysez le diagnostic ci-dessous et cliquez sur « GEO Boost » pour "
+"optimiser cet article avec l’IA."
 
 msgid "No AI API key configured. Go to Settings → AI Integrations."
 msgstr ""
@@ -2424,7 +2428,7 @@ msgid "Invalid data."
 msgstr "Données invalides."
 
 msgid "OpenAI error."
-msgstr "Erreur Open."
+msgstr "Erreur OpenAI."
 
 msgid "Anthropic error."
 msgstr "Erreur Anthropic."
@@ -2465,8 +2469,8 @@ msgstr "éléments FAQ détectés — Un Schema FAQPage sera généré"
 
 msgid "Select the post below and click GEO Optimizer Pro to optimize with AI."
 msgstr ""
-"Sélectionnez le post et cliquez sur GEO Optimizer Pro pour optimiser avec "
-"l'IA."
+"Sélectionnez l’article ci-dessous et cliquez sur GEO Optimizer Pro pour "
+"l’optimiser avec l’IA."
 
 msgid "Post updated! Re-analyzing…"
 msgstr "Article mis à jour ! Ré-analyse…"
@@ -2496,13 +2500,13 @@ msgid "Choose the optimization mode:"
 msgstr "Choisissez le mode d'optimisation :"
 
 msgid "Fast Mode"
-msgstr "Mode Rapide"
+msgstr "Mode rapide"
 
 msgid "1 optimization. Fixes the most evident problems."
 msgstr "1 optimisation. Corrige les problèmes les plus évidents."
 
 msgid "Deep Mode"
-msgstr "Mode Profond"
+msgstr "Mode approfondi"
 
 msgid ""
 "2 sequential optimizations. Fixes advanced problems. Takes twice as long."
@@ -2511,7 +2515,7 @@ msgstr ""
 "fois plus de temps."
 
 msgid "Start Optimization"
-msgstr "Démarrer l'Optimisation"
+msgstr "Démarrer l’optimisation"
 
 msgid "First optimization… (1/2)"
 msgstr "Première optimisation… (1/2)"
@@ -2535,13 +2539,13 @@ msgid "Score after applying"
 msgstr "Score après application"
 
 msgid "1 Optimization"
-msgstr "1 Optimisation"
+msgstr "1 optimisation"
 
 msgid "Fixes problems with personalized prompt."
 msgstr "Corrige les problèmes avec un prompt personnalisé."
 
 msgid "2 Sequential Optimizations"
-msgstr "2 Optimisations Séquentielles"
+msgstr "2 optimisations séquentielles"
 
 msgid "Fixes problems and adds a review."
 msgstr "Corrige les problèmes et ajoute une révision."
@@ -2550,7 +2554,7 @@ msgid "Not analyzed yet"
 msgstr "Pas encore analysé"
 
 msgid "Advanced Mode"
-msgstr "Mode Avancé"
+msgstr "Mode avancé"
 
 msgid "Meta description saved automatically"
 msgstr "Meta description enregistrée automatiquement"
@@ -2574,8 +2578,8 @@ msgid ""
 "When enabled, automatically generates Schema Markup (JSON-LD) for all "
 "WooCommerce products."
 msgstr ""
-"Quand activé, génère automatiquement le Schema Markup (JSON-LD) pour tous "
-"les produits WooCommerce."
+"Lorsqu’il est activé, génère automatiquement le Schema Markup (JSON-LD) pour"
+" tous les produits WooCommerce."
 
 msgid "Schemas generated:"
 msgstr "Schémas générés :"
@@ -2621,10 +2625,10 @@ msgid "Analisados / Excelente (80+)"
 msgstr "Analysés / Excellent (80+)"
 
 msgid "Analisados / Bom (50-79)"
-msgstr "Analysés / Bon (60-79)"
+msgstr "Analysés / Bon (50-79)"
 
 msgid "Analisados / Precisa Melhorar (<50)"
-msgstr "Analysés / À améliorer (<60)"
+msgstr "Analysés / À améliorer (<50)"
 
 msgid "Não Analisados"
 msgstr "Non analysés"
@@ -2827,19 +2831,19 @@ msgid "Analyzing product…"
 msgstr "Analyse du produit en cours…"
 
 msgid "Schema: Aggregate Rating"
-msgstr "Schema: Note globale"
+msgstr "Schema : note globale"
 
 msgid "Schema: Additional Properties"
-msgstr "Schema: Propriétés supplémentaires"
+msgstr "Schema : propriétés supplémentaires"
 
 msgid "Schema: Brand"
-msgstr "Schema: Marque"
+msgstr "Schema : marque"
 
 msgid "Schema: Offers / Price"
-msgstr "Schema: Offres / Prix"
+msgstr "Schema : offres / prix"
 
 msgid "Schema: SKU"
-msgstr "Schema: SKU"
+msgstr "Schema : SKU"
 
 msgid "Schema Product"
 msgstr "Schema Product"
@@ -2863,7 +2867,7 @@ msgid "All Pro features are ACTIVE."
 msgstr "Toutes les fonctionnalités Pro sont ACTIVES."
 
 msgid "Generate llms-shop.txt file"
-msgstr "Generer le fichier llms-shop.txt"
+msgstr "Générer le fichier llms-shop.txt"
 
 msgid "Generate Now — Pro + WooCommerce"
 msgstr "Générer maintenant — Pro + WooCommerce"
@@ -2908,30 +2912,33 @@ msgstr ""
 "accèdent à llm-full.txt, llms.txt, llms-shop.txt (WooCommerce) et ai.txt."
 
 msgid "Generates whenever a product is published"
-msgstr "Genere a chaque publication de produit"
+msgstr "Génère à chaque publication de produit"
 
 msgid "Regenerates the product catalog once a day"
-msgstr "Regenere le catalogue une fois par jour"
+msgstr "Régénère le catalogue de produits une fois par jour"
 
 msgid "Regenerates the product catalog once a week"
-msgstr "Regenere le catalogue une fois par semaine"
+msgstr "Régénère le catalogue de produits une fois par semaine"
 
 msgid "Enable Schema Markup Generation for Blog Posts"
-msgstr "Activer la Generation de Schema Markup pour les Articles de Blog"
+msgstr "Activer la génération de Schema Markup pour les articles de blog"
 
 msgid "Generate .well-known/agent.json"
-msgstr "Generer .well-known/agent.json"
+msgstr "Générer .well-known/agent.json"
 
 msgid ""
 "Declares your store capabilities (currency, payment methods, policies) for "
 "AI commerce agents following the ACP standard."
 msgstr ""
-"Declare les capacites de votre boutique pour les agents IA commerce (ACP)."
+"Déclare les capacités de votre boutique (devise, moyens de paiement, "
+"politiques) aux agents IA de commerce, selon le standard ACP."
 
 msgid ""
 "Auto-updates when store settings change (currency, payment methods, "
 "policies)."
-msgstr "Se met a jour automatiquement avec les parametres de la boutique."
+msgstr ""
+"Se met à jour automatiquement quand les réglages de la boutique changent "
+"(devise, moyens de paiement, politiques)."
 
 msgid "Posts Dashboard"
 msgstr "Tableau de bord des articles"
@@ -3008,7 +3015,7 @@ msgid "Bot rules saved successfully!"
 msgstr "Règles des robots enregistrées avec succès !"
 
 msgid "AI Bot Access Control"
-msgstr "Contrôle d'Accès des Robots IA"
+msgstr "Contrôle d’accès des robots IA"
 
 msgid "All bots at default"
 msgstr "Tous les robots par défaut"
@@ -3029,7 +3036,7 @@ msgid "Default"
 msgstr "Par défaut"
 
 msgid "Save Bot Rules"
-msgstr "Enregistrer les Règles des Robots"
+msgstr "Enregistrer les règles des robots"
 
 msgid ""
 "Control which AI bots and crawlers can access your site. Rules are appended "
@@ -3102,16 +3109,16 @@ msgid "Free"
 msgstr "Gratuit"
 
 msgid "Free Plan"
-msgstr "Plan Gratuit"
+msgstr "Plan gratuit"
 
 msgid "Pro Plan"
 msgstr "Plan Pro"
 
 msgid "Most Popular"
-msgstr "Plus Populaire"
+msgstr "Le plus populaire"
 
 msgid "Everything in Free"
-msgstr "Tout du Gratuit"
+msgstr "Tout ce que contient Gratuit"
 
 msgid "AI content rewriting"
 msgstr "Réécriture de contenu par IA"
@@ -3120,13 +3127,13 @@ msgid "Auto-generate and schedule llm-full.txt, llms.txt, ai.txt"
 msgstr "Génération automatique et planifiée de llm-full.txt, llms.txt, ai.txt"
 
 msgid "Competitor Analysis (10 units)"
-msgstr "Analyse des Concurrents (10 unités)"
+msgstr "Analyse des concurrents (10 unités)"
 
 msgid "Upgrade to Pro + WooCommerce"
-msgstr "Upgrade vers Pro + WooCommerce"
+msgstr "Passer à Pro + WooCommerce"
 
 msgid "Everything in Free & Pro"
-msgstr "Tout du Gratuit et Pro"
+msgstr "Tout ce que contiennent Gratuit et Pro"
 
 msgid "AI rewriting for products"
 msgstr "Réécriture de produits par IA"
@@ -3165,7 +3172,7 @@ msgid "Dashboard with score & history"
 msgstr "Tableau de bord avec score et historique"
 
 msgid "Competitor Analysis (1 unit)"
-msgstr "Analyse des Concurrents (1 unité)"
+msgstr "Analyse des concurrents (1 unité)"
 
 msgid "llm-full.txt, llms.txt, ai.txt generation"
 msgstr "Génération de llm-full.txt, llms.txt, ai.txt"
@@ -3177,9 +3184,9 @@ msgid ""
 "The <strong>AI content rewriting</strong> uses an AI integration of your "
 "choice: OpenAI/GPT, Anthropic/Claude or Google/Gemini, via API keys."
 msgstr ""
-"La <strong>Réécriture de contenu par IA</strong> est effectuée avec "
-"l'intégration d'une IA de votre choix : Open/GPT, Anthropic/Claude ou "
-"Google/Gemini, via des clés API."
+"La <strong>réécriture de contenu par IA</strong> utilise l’intégration IA de"
+" votre choix : OpenAI/GPT, Anthropic/Claude ou Google/Gemini, via des clés "
+"API."
 
 msgid "All future features included"
 msgstr "Toutes les fonctionnalités futures incluses"
@@ -3188,17 +3195,17 @@ msgid ""
 "Free plan: %1$d competitor. <a href=\"%2$s\">Upgrade to Pro</a> for up to "
 "%3$d."
 msgstr ""
-"Plan gratuit : %1$d concurrent. <a href=\"%2$s\">Passer à Pro</a> pour "
-"jusqu'à %3$d.\"%s\">Passer à Pro</a> pour jusqu'à %d."
+"Plan gratuit : %1$d concurrent. <a href=\"%2$s\">Passer à Pro</a> pour en "
+"gérer jusqu’à %3$d."
 
 msgid "Post Diagnostics & Optimization"
-msgstr "Diagnostic & Optimisation"
+msgstr "Diagnostic et optimisation des articles"
 
 msgid "GEO Optimizer - Pro Version"
 msgstr "GEO Optimizer - Version Pro"
 
 msgid "Export & Share"
-msgstr "Exporter et Partager"
+msgstr "Exporter et partager"
 
 msgid ""
 "Public link — valid for 7 days. Anyone with this link can view the "
@@ -3226,22 +3233,22 @@ msgid "Copied!"
 msgstr "Copié !"
 
 msgid "Dashboard Report"
-msgstr "Rapport du Tableau de Bord"
+msgstr "Rapport du tableau de bord"
 
 msgid "WooCommerce Dashboard Report"
-msgstr "Rapport du Tableau de Bord WooCommerce"
+msgstr "Rapport du tableau de bord WooCommerce"
 
 msgid "Dashboard para Posts"
-msgstr "Tableau de Bord pour les Articles"
+msgstr "Tableau de bord des articles"
 
 msgid "Dashboard para Produtos (WooCommerce)"
-msgstr "Tableau de Bord pour les Produits (WooCommerce)"
+msgstr "Tableau de bord des produits (WooCommerce)"
 
 msgid "Lowest Score Products"
-msgstr "Produits avec le Score le Plus Bas"
+msgstr "Produits au score le plus bas"
 
 msgid "Highest Score Products"
-msgstr "Produits avec le Score le Plus Élevé"
+msgstr "Produits au score le plus élevé"
 
 msgid "Post"
 msgstr "Article"
@@ -3291,10 +3298,10 @@ msgid "Remove"
 msgstr "Supprimer"
 
 msgid "Export & Share Dashboard"
-msgstr "Exporter et Partager le Tableau de Bord"
+msgstr "Exporter et partager le tableau de bord"
 
 msgid "Post Optimization"
-msgstr "Optimisation de Post"
+msgstr "Optimisation des articles"
 
 msgid "Competitors"
 msgstr "Concurrents"
@@ -3578,17 +3585,17 @@ msgstr "sans visites"
 msgid "bots with visits"
 msgstr "bots avec visites"
 
-msgid "Highest GEO value"
-msgstr "Valeur GEO maximale"
+msgid "Read to answer someone"
+msgstr "Lu pour répondre à quelqu’un"
 
-msgid "High GEO value"
-msgstr "Valeur GEO élevée"
+msgid "Indexed for AI answers"
+msgstr "Indexé pour les réponses IA"
 
-msgid "Training data collection"
-msgstr "Collecte de données d'entraînement"
+msgid "Collected for model training"
+msgstr "Collecté pour l’entraînement des modèles"
 
-msgid "Traditional indexing"
-msgstr "Indexation traditionnelle"
+msgid "Search engine indexing"
+msgstr "Indexation par les moteurs"
 
 msgid "Accesses URL at a human user's request"
 msgstr "Accède à l'URL à la demande d'un utilisateur humain"
@@ -4186,40 +4193,78 @@ msgstr ""
 "coton\") — pas seulement dans les champs d'attributs"
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Your server returns HTTP 200 for non-existent URLs (soft-404). This may be caused by a CDN, page builder, or server-level redirect catching all requests. Check your CDN or hosting configuration."
-msgstr "Votre serveur renvoie HTTP 200 pour des URL inexistantes (soft-404). Cela peut venir d'un CDN, d'un constructeur de pages ou d'une redirection au niveau du serveur qui intercepte toutes les requêtes. Vérifiez la configuration de votre CDN ou de votre hébergement."
+msgid ""
+"Your server returns HTTP 200 for non-existent URLs (soft-404). This may be "
+"caused by a CDN, page builder, or server-level redirect catching all "
+"requests. Check your CDN or hosting configuration."
+msgstr ""
+"Votre serveur renvoie HTTP 200 pour des URL inexistantes (soft-404). Cela "
+"peut venir d'un CDN, d'un constructeur de pages ou d'une redirection au "
+"niveau du serveur qui intercepte toutes les requêtes. Vérifiez la "
+"configuration de votre CDN ou de votre hébergement."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Access is blocked (403 Forbidden). Common causes: security plugin rules (.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your security plugin and .htaccess."
-msgstr "L'accès est bloqué (403 Forbidden). Causes fréquentes : règles d'une extension de sécurité (.htaccess), WAF/pare-feu ou restrictions de l'hébergement sur les fichiers .txt. Vérifiez votre extension de sécurité et votre .htaccess."
+msgid ""
+"Access is blocked (403 Forbidden). Common causes: security plugin rules "
+"(.htaccess), WAF/firewall, or hosting restrictions on .txt files. Check your"
+" security plugin and .htaccess."
+msgstr ""
+"L'accès est bloqué (403 Forbidden). Causes fréquentes : règles d'une "
+"extension de sécurité (.htaccess), WAF/pare-feu ou restrictions de "
+"l'hébergement sur les fichiers .txt. Vérifiez votre extension de sécurité et"
+" votre .htaccess."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Access is blocked. Check your server security configuration."
-msgstr "L'accès est bloqué. Vérifiez la configuration de sécurité de votre serveur."
+msgstr ""
+"L'accès est bloqué. Vérifiez la configuration de sécurité de votre serveur."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The server did not respond in time. This may indicate a CDN or firewall silently blocking external requests. Check your Cloudflare or CDN settings."
-msgstr "Le serveur n'a pas répondu à temps. Cela peut indiquer qu'un CDN ou un pare-feu bloque silencieusement les requêtes externes. Vérifiez les réglages de Cloudflare ou de votre CDN."
+msgid ""
+"The server did not respond in time. This may indicate a CDN or firewall "
+"silently blocking external requests. Check your Cloudflare or CDN settings."
+msgstr ""
+"Le serveur n'a pas répondu à temps. Cela peut indiquer qu'un CDN ou un pare-"
+"feu bloque silencieusement les requêtes externes. Vérifiez les réglages de "
+"Cloudflare ou de votre CDN."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "File not found (404). Go to Settings → LLM Files and click \"Generate Now\" to create this file."
-msgstr "Fichier introuvable (404). Allez dans Configuration → Fichiers LLM et cliquez sur \"Générer maintenant\" pour créer ce fichier."
+msgid ""
+"File not found (404). Go to Settings → LLM Files and click \"Generate Now\" "
+"to create this file."
+msgstr ""
+"Fichier introuvable (404). Allez dans Configuration → Fichiers LLM et "
+"cliquez sur \"Générer maintenant\" pour créer ce fichier."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "The URL is being redirected, likely to your homepage. A catch-all redirect rule is intercepting the request. Check your .htaccess and any redirect plugins."
-msgstr "L'URL est redirigée, probablement vers votre page d'accueil. Une règle de redirection globale intercepte la requête. Vérifiez votre .htaccess et vos extensions de redirection."
+msgid ""
+"The URL is being redirected, likely to your homepage. A catch-all redirect "
+"rule is intercepting the request. Check your .htaccess and any redirect "
+"plugins."
+msgstr ""
+"L'URL est redirigée, probablement vers votre page d'accueil. Une règle de "
+"redirection globale intercepte la requête. Vérifiez votre .htaccess et vos "
+"extensions de redirection."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Unexpected response from server. Check your hosting configuration or contact your hosting provider."
-msgstr "Réponse inattendue du serveur. Vérifiez la configuration de votre hébergement ou contactez votre hébergeur."
+msgid ""
+"Unexpected response from server. Check your hosting configuration or contact"
+" your hosting provider."
+msgstr ""
+"Réponse inattendue du serveur. Vérifiez la configuration de votre "
+"hébergement ou contactez votre hébergeur."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Rewriting with AI, scheduled LLMs and advanced Bot Tracker."
 msgstr "Réécriture par IA, LLM programmés et Bot Tracker avancé."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "Integrate with GPT, Claude or Gemini and get your post rewritten and optimized for GEO"
-msgstr "Intégrez GPT, Claude ou Gemini et obtenez la réécriture de votre article optimisée pour le GEO"
+msgid ""
+"Integrate with GPT, Claude or Gemini and get your post rewritten and "
+"optimized for GEO"
+msgstr ""
+"Intégrez GPT, Claude ou Gemini et obtenez la réécriture de votre article "
+"optimisée pour le GEO"
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "See the daily history and which URLs each bot accessed."
@@ -4232,10 +4277,6 @@ msgstr "Surveillez jusqu'à 10 concurrents au lieu d'un seul."
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Generate and update your LLM files automatically."
 msgstr "Générez et mettez à jour vos fichiers LLM automatiquement."
-
-#: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
-msgid "GPT, Claude or Gemini optimizing your posts for you."
-msgstr "GPT, Claude ou Gemini optimisent vos articles à votre place."
 
 #: includes/Core/GeoIaWpCore.php includes/Admin/GeoIaWpAdmin.php
 msgid "Discover Pro"
@@ -4256,3 +4297,61 @@ msgstr "Débloquer maintenant"
 #: includes/Admin/GeoIaWpAdmin.php
 msgid "30-day guarantee"
 msgstr "Garantie 30 jours"
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro goes further: it rewrites what it finds."
+msgstr "Pro va plus loin : il réécrit ce qu'il trouve."
+
+#. Sidebar Pro card (3.9.31)
+msgid "In Pro, these files regenerate on their own."
+msgstr "Avec Pro, ces fichiers se régénèrent tout seuls."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro shows which bots came and what they read."
+msgstr "Pro montre quels bots sont venus et ce qu'ils ont lu."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Pro rewrites the post with GPT, Claude or Gemini."
+msgstr "Pro réécrit l'article avec GPT, Claude ou Gemini."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Monitor 10 competitors in Pro, not just 1."
+msgstr "Avec Pro, surveillez 10 concurrents au lieu d'un seul."
+
+#. Sidebar Pro card (3.9.31)
+msgid "From here, Pro keeps it all running for you."
+msgstr "À partir d'ici, Pro fait tourner le tout pour vous."
+
+#. Sidebar Pro card (3.9.31)
+msgid "Black Friday"
+msgstr "Black Friday"
+
+#. Sidebar Pro card (3.9.31)
+msgid "%d%% OFF"
+msgstr "-%d%%"
+
+#. Sidebar Pro card (3.9.31)
+msgid "Get the discount"
+msgstr "Profiter de la remise"
+
+#. Sidebar Pro card (3.9.32)
+msgid "Coupon:"
+msgstr "Code promo :"
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store too: product diagnostics, llms-shop.txt and agent.json."
+msgstr ""
+"Votre boutique aussi : diagnostic des produits, llms-shop.txt et agent.json."
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Generate llms-shop.txt and agent.json for your store."
+msgstr "Générez llms-shop.txt et agent.json pour votre boutique."
+
+#. Sidebar Pro card, WooCommerce variant (3.9.35)
+msgid "Your store has a plan of its own, with agent.json and llms-shop.txt."
+msgstr ""
+"Votre boutique a son propre forfait, avec agent.json et llms-shop.txt."
+
+#. Sidebar Pro button, WooCommerce variant
+msgid "Pro+Woo Version"
+msgstr "Version Pro+Woo"

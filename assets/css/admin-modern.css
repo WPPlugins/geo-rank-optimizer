@@ -295,6 +295,113 @@
     vertical-align: text-bottom;
 }
 
+/* ── Campanha promocional: bloco Pro em preto ─────────────────────────
+   Aplicado só enquanto GeoIaWpHelpers::is_promo_active() devolver true.
+   Passada a data, as classes --promo deixam de ser emitidas e o bloco volta
+   ao rosa sozinho, sem precisar remover CSS. */
+
+/* Rótulo mais longo das lojas ("Versão: Pro+Woo"). Medido nos 5 idiomas:
+   com o padding padrão de 14px ele quebra em es, fr, de e en; com 10px cabe
+   em uma linha em todos. Só este botão é afetado. */
+.geo-sidebar-nav .nav-tab-pro--woo:not(.nav-tab-active) {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+.geo-sidebar-nav .nav-tab-pro--promo:not(.nav-tab-active) {
+    background: #111 !important;
+    border-color: #111 !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35) !important;
+}
+
+.geo-sidebar-nav .nav-tab-pro--promo:not(.nav-tab-active):hover {
+    background: #000 !important;
+    border-color: #000 !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45) !important;
+}
+
+.geo-sidebar-upsell-inner--promo {
+    background: #1a1a1a;
+}
+
+.geo-sidebar-upsell-inner--promo:hover,
+.geo-sidebar-upsell-inner--promo:focus {
+    background: #000;
+}
+
+.geo-sidebar-upsell-inner--promo .geo-sidebar-upsell-text {
+    color: #e8e8e8;
+}
+
+/* Bloco da oferta: fica abaixo do texto contextual, não no lugar dele.
+   O texto diz por que querer o Pro; a oferta diz por que agir agora. */
+.geo-sidebar-promo {
+    display: block;
+    text-align: center;
+    margin: 0 0 9px;
+    padding: 8px 6px;
+    border: 1px dashed rgba(251, 191, 36, 0.45);
+    border-radius: 6px;
+    background: rgba(251, 191, 36, 0.08);
+}
+
+.geo-sidebar-promo-label {
+    display: block;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 2px;
+}
+
+.geo-sidebar-promo-off {
+    display: block;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #fbbf24;
+    margin-bottom: 4px;
+}
+
+.geo-sidebar-promo-code {
+    display: block;
+    line-height: 1.3;
+}
+
+/* O rótulo "Cupom:" fica em peso e cor menores que o código, para que o
+   olho pouse no que precisa ser copiado. */
+.geo-sidebar-promo-code-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.72);
+    margin-bottom: 1px;
+}
+
+.geo-sidebar-promo-code-value {
+    display: block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.geo-sidebar-upsell-inner--promo .geo-sidebar-upsell-cta {
+    background: #fbbf24;
+    color: #111;
+    font-weight: 700;
+}
+
+.geo-sidebar-upsell-inner--promo:hover .geo-sidebar-upsell-cta {
+    background: #f59e0b;
+}
+
+.geo-sidebar-upsell-inner--promo .geo-sidebar-upsell-guarantee {
+    color: rgba(255, 255, 255, 0.62);
+}
+
 /* Mantém compatibilidade — classe antiga não quebra nada */
 .nav-tab-wrapper-with-button { display: none; }
 
@@ -1575,6 +1682,47 @@
     letter-spacing: 0.3px;
     border-radius: var(--md-radius-full);
     transition: all var(--md-duration-medium) var(--md-motion-standard);
+}
+
+/* Alinhamento vertical de ícones em QUALQUER botão do plugin.
+   Causa raiz: o dashicon herda o line-height e o vertical-align do wp-admin,
+   que o empurram abaixo da linha de base do rótulo. Já corrigido pontualmente
+   em v3.9.10 (Concorrentes), v3.9.11 (Salvar Configurações) e v3.9.27
+   (botões de exclusão); esta regra geral evita a quarta repetição.
+   Botões com tamanho próprio de ícone (.geo-btn-upgrade-main,
+   .geo-save-config-btn) usam !important e continuam prevalecendo. */
+.geo-rank-optimizer-btn,
+.georankopt-admin .button,
+.georankopt-admin button.button {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+}
+
+.geo-rank-optimizer-btn .dashicons,
+.geo-rank-optimizer-btn .dashicons:before,
+.georankopt-admin .button .dashicons,
+.georankopt-admin .button .dashicons:before,
+.georankopt-admin button.button .dashicons,
+.georankopt-admin button.button .dashicons:before {
+    font-size: 16px !important;
+    width: 16px !important;
+    height: 16px !important;
+    line-height: 1 !important;
+    /* O glifo do dashicon assenta no fundo da sua caixa; tornar o próprio
+       span um flex centralizado é o que realmente centra o desenho — foi
+       assim que a correção de "Gerar Agora"/"Deletar" (v3.9.11) funcionou.
+       Só line-height não resolve. */
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    vertical-align: middle !important;
+    position: static !important;
+    top: auto !important;
 }
 
 .geo-rank-optimizer-btn-primary {

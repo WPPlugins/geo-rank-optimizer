@@ -40,34 +40,32 @@ $georankopt_upgrade_url = $georankopt_fs ? $georankopt_fs->get_upgrade_url() : '
 
             <div class="geo-hero-right">
                 <?php
-                $georankopt_installed_at = (int) get_option( 'georankopt_installed_at', 0 );
-                // Fallback: se não tiver data, usar a data do primeiro post/opção conhecida
-                if ( ! $georankopt_installed_at ) {
-                    $georankopt_installed_at = time();
-                    add_option( 'georankopt_installed_at', $georankopt_installed_at );
-                }
-                $georankopt_coupon_days    = 7;
-                $georankopt_expires_at     = $georankopt_installed_at + ( $georankopt_coupon_days * DAY_IN_SECONDS );
-                $georankopt_now            = time();
-                $georankopt_seconds_left   = max( 0, $georankopt_expires_at - $georankopt_now );
-                $georankopt_coupon_expired = $georankopt_seconds_left === 0;
+                // Campanha promocional. Cupom, desconto e prazo vêm todos do
+                // helper, que é o ponto único de verdade. Fora da janela nada
+                // é renderizado: deixar um "cupom expirado" fixo na tela seria
+                // pior que não mostrar nada.
+                if ( \GeoRankOpt\Helpers\GeoIaWpHelpers::is_promo_active() ) :
 
-                $georankopt_locale = get_locale();
-                $georankopt_labels = [
-                    'pt_BR' => [ 'title' => 'Cupom de boas-vindas', 'discount' => '10% de desconto', 'copy' => 'Copiar', 'copied' => 'Copiado!', 'expires' => 'Expira em', 'expired_title' => 'Cupom expirado', 'expired_sub' => 'O desconto de boas-vindas expirou após 7 dias.', 'days' => 'dias', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'seg' ],
-                    'es_ES' => [ 'title' => 'Cupón de bienvenida', 'discount' => '10% de descuento', 'copy' => 'Copiar', 'copied' => '¡Copiado!', 'expires' => 'Expira en', 'expired_title' => 'Cupón expirado', 'expired_sub' => 'El descuento de bienvenida expiró después de 7 días.', 'days' => 'días', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'seg' ],
-                    'fr_FR' => [ 'title' => 'Coupon de bienvenue', 'discount' => '10% de réduction', 'copy' => 'Copier', 'copied' => 'Copié !', 'expires' => 'Expire dans', 'expired_title' => 'Coupon expiré', 'expired_sub' => 'La réduction de bienvenue a expiré après 7 jours.', 'days' => 'jours', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'sec' ],
-                    'de_DE' => [ 'title' => 'Willkommensgutschein', 'discount' => '10% Rabatt', 'copy' => 'Kopieren', 'copied' => 'Kopiert!', 'expires' => 'Läuft ab in', 'expired_title' => 'Gutschein abgelaufen', 'expired_sub' => 'Der Willkommensrabatt lief nach 7 Tagen ab.', 'days' => 'Tage', 'hrs' => 'Std', 'min' => 'Min', 'sec' => 'Sek' ],
-                ];
-                $georankopt_l = $georankopt_labels[ $georankopt_locale ] ?? [ 'title' => 'Welcome coupon', 'discount' => '10% off', 'copy' => 'Copy', 'copied' => 'Copied!', 'expires' => 'Expires in', 'expired_title' => 'Coupon expired', 'expired_sub' => 'The welcome discount expired after 7 days.', 'days' => 'days', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'sec' ];
-                ?>
-                <div class="geo-coupon-box <?php echo esc_attr( $georankopt_coupon_expired ? 'geo-coupon-expired' : '' ); ?>">
-                    <?php if ( ! $georankopt_coupon_expired ) : ?>
+                    $georankopt_expires_at = \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_ends_at();
+                    $georankopt_code       = \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_code();
+                    $georankopt_pct        = (int) \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_percent();
+
+                    $georankopt_locale = get_locale();
+                    $georankopt_labels = [
+                        'pt_BR' => [ 'title' => 'Oferta de Black Friday', 'discount' => $georankopt_pct . '% de desconto', 'copy' => 'Copiar',   'copied' => 'Copiado!',   'coupon' => 'Cupom:', 'expires' => 'A oferta termina em', 'days' => 'dias',  'hrs' => 'hrs', 'min' => 'min', 'sec' => 'seg' ],
+                        'es_ES' => [ 'title' => 'Oferta de Black Friday', 'discount' => $georankopt_pct . '% de descuento', 'copy' => 'Copiar',   'copied' => '¡Copiado!',  'coupon' => 'Cupón:', 'expires' => 'La oferta termina en', 'days' => 'días', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'seg' ],
+                        'fr_FR' => [ 'title' => 'Offre Black Friday',     'discount' => $georankopt_pct . '% de réduction', 'copy' => 'Copier',   'copied' => 'Copié !',    'coupon' => 'Code promo :', 'expires' => "Fin de l'offre dans",  'days' => 'jours', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'sec' ],
+                        'de_DE' => [ 'title' => 'Black-Friday-Angebot',   'discount' => $georankopt_pct . '% Rabatt',       'copy' => 'Kopieren', 'copied' => 'Kopiert!',   'coupon' => 'Gutschein:', 'expires' => 'Angebot endet in',     'days' => 'Tage',  'hrs' => 'Std', 'min' => 'Min', 'sec' => 'Sek' ],
+                    ];
+                    $georankopt_l = $georankopt_labels[ $georankopt_locale ] ?? [ 'title' => 'Black Friday offer', 'discount' => $georankopt_pct . '% off', 'copy' => 'Copy', 'copied' => 'Copied!', 'coupon' => 'Coupon:', 'expires' => 'Offer ends in', 'days' => 'days', 'hrs' => 'hrs', 'min' => 'min', 'sec' => 'sec' ];
+                    ?>
+                <div class="geo-coupon-box geo-coupon-box--bf">
                     <div class="geo-coupon-label"><?php echo esc_html( $georankopt_l['title'] ); ?></div>
                     <div class="geo-coupon-discount"><?php echo esc_html( $georankopt_l['discount'] ); ?></div>
+                    <div class="geo-coupon-coupon-label"><?php echo esc_html( $georankopt_l['coupon'] ); ?></div>
                     <div class="geo-coupon-code-wrap">
-                        <span class="geo-coupon-code" id="geo-coupon-code">HAPPYBOT10</span>
-                        <button class="geo-coupon-copy" id="geo-coupon-copy" data-code="HAPPYBOT10" data-copied="<?php echo esc_attr( $georankopt_l['copied'] ); ?>">
+                        <span class="geo-coupon-code" id="geo-coupon-code"><?php echo esc_html( $georankopt_code ); ?></span>
+                        <button class="geo-coupon-copy" id="geo-coupon-copy" data-code="<?php echo esc_attr( $georankopt_code ); ?>" data-copied="<?php echo esc_attr( $georankopt_l['copied'] ); ?>">
                             <span class="dashicons dashicons-clipboard"></span>
                             <span id="geo-coupon-copy-label"><?php echo esc_html( $georankopt_l['copy'] ); ?></span>
                         </button>
@@ -84,11 +82,8 @@ $georankopt_upgrade_url = $georankopt_fs ? $georankopt_fs->get_upgrade_url() : '
                         <div class="geo-countdown-sep">:</div>
                         <div class="geo-countdown-unit"><span class="geo-cd-num" id="geo-cd-sec">--</span><span class="geo-cd-label"><?php echo esc_html( $georankopt_l['sec'] ); ?></span></div>
                     </div>
-                    <?php else : ?>
-                    <div class="geo-coupon-label"><?php echo esc_html( $georankopt_l['expired_title'] ); ?></div>
-                    <div class="geo-coupon-expired-msg"><?php echo esc_html( $georankopt_l['expired_sub'] ); ?></div>
-                    <?php endif; ?>
                 </div>
+                <?php endif; ?>
             </div>
         </div>
     </div>

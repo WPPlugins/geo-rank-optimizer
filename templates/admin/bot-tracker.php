@@ -103,10 +103,10 @@ $georankopt_all_rows = array_merge( $georankopt_active_rows, $georankopt_inactiv
 <div class="geo-bt-grid">
 <?php
 $georankopt_kpi_items = array(
-    'ai_assistant'   => array( 'color' => '#7c3aed', 'sub' => __( 'Highest GEO value', 'geo-rank-optimizer' ) ),
-    'ai_search'      => array( 'color' => '#2563eb', 'sub' => __( 'High GEO value',  'geo-rank-optimizer' ) ),
-    'ai_crawler'     => array( 'color' => '#0f766e', 'sub' => __( 'Training data collection','geo-rank-optimizer' ) ),
-    'search_crawler' => array( 'color' => '#b45309', 'sub' => __( 'Traditional indexing', 'geo-rank-optimizer' ) ),
+    'ai_assistant'   => array( 'color' => '#7c3aed', 'sub' => __( 'Read to answer someone', 'geo-rank-optimizer' ) ),
+    'ai_search'      => array( 'color' => '#2563eb', 'sub' => __( 'Indexed for AI answers', 'geo-rank-optimizer' ) ),
+    'ai_crawler'     => array( 'color' => '#0f766e', 'sub' => __( 'Collected for model training', 'geo-rank-optimizer' ) ),
+    'search_crawler' => array( 'color' => '#b45309', 'sub' => __( 'Search engine indexing', 'geo-rank-optimizer' ) ),
 );
 foreach ( $georankopt_kpi_items as $georankopt_cat => $georankopt_meta ) :
     $georankopt_stars = $georankopt_value[ $georankopt_cat ] ?? 1;

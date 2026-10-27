@@ -5,7 +5,7 @@ Author URI: https://alexbarbosa.com/
 Tags: generative engine optimization, answer engine optimization, llms.txt, aeo, ai seo
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.24
+Stable tag: 3.9.39
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -136,6 +136,24 @@ The Competitor Analysis feature checks whether a competitor publishes AI/GEO opt
 
 == Upgrade Notice ==
 
+= 3.9.30 =
+Fixes "OpenAI" appearing as "Open" in all translated languages, plus a broken French string and incorrect score thresholds.
+
+= 3.9.29 =
+Completes the icon alignment fix from 3.9.28, which was not taking effect.
+
+= 3.9.28 =
+Visual fix: icons are now vertically centered in every plugin button, including Test Connection.
+
+= 3.9.27 =
+Visual fix: the trash icons in the Settings danger buttons are now vertically centered with their labels.
+
+= 3.9.26 =
+Readability fix: the AI Bot Tracker card subtitles are now large enough to read.
+
+= 3.9.25 =
+The AI Bot Tracker cards now explain what each kind of visit means instead of repeating the star ranking.
+
 = 3.9.24 =
 Listing update: new Agent Ready section covering the ACP and UCP manifest checks, and the editor score moved to the top of the feature list. No functional changes.
 
@@ -156,8 +174,38 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 
 
 == Changelog ==
+= 3.9.39 =
+* Interface: the contextual help in the sidebar now follows the screen you are on, and sites running WooCommerce see information about the store features.
+* Fixed: the "Most Popular" badge was cut off at the top of the plans page, and the three plan cards now share the same height.
 
-For the complete version history, see CHANGELOG.md in the plugin directory.
+= 3.9.30 =
+**Translation fixes: "OpenAI" was rendering as "Open" in every language**
+* A find-and-replace over the translation catalogues had turned "OpenAI" into "Open" in Portuguese, Spanish, French and German — visible in the connection-test message, the API error message and the Pro feature description. Fixed in all four.
+* French: repaired a broken string that appended duplicate HTML and extra placeholders after the link, which rendered as literal markup on screen.
+* French: corrected three score thresholds that disagreed with the original (60 where the source says 50).
+* French: restored missing accents in eight WooCommerce strings, fixed a gender error, replaced anglicisms, restored content dropped from four strings, and applied French sentence-case capitalisation across roughly 50 labels.
+
+= 3.9.29 =
+**Fix: the button icon alignment rule now actually applies**
+* The general rule added in 3.9.28 was being overridden and was missing the one declaration that matters: making the icon span itself a centered flex box. A dashicon's glyph sits at the bottom of its own box, so `line-height: 1` alone never centered it. Both corrected.
+
+= 3.9.28 =
+**Fix: dashicon alignment in every plugin button, once**
+* The "Test Connection" buttons had the same misaligned-icon problem just fixed in the delete buttons. Rather than patch a fourth button class, the alignment is now a single rule covering every button inside the plugin's admin pages, so new buttons inherit it automatically.
+
+= 3.9.27 =
+**Fix: trash icons misaligned in the Settings danger buttons**
+* The icons in "Delete All Analyses" and "Delete AI Bot Tracker" sat below the label baseline. The `.button-danger .dashicons` rule set only the colour, so the icon inherited wp-admin's line-height and dropped. Same fix already applied to the Save Settings button in v3.9.11. CSS-only change.
+
+= 3.9.26 =
+**AI Bot Tracker: larger card subtitles**
+* The subtitle under each KPI card went from 11px to 19px, with line-height added so it stays readable at the new size. The text explaining what each kind of bot visit means was too small to register next to the 28px figure above it.
+
+= 3.9.25 =
+**AI Bot Tracker: the four cards now say what each visit means**
+* The card subtitles no longer repeat the star ranking. "Highest GEO value" and "High GEO value" said nothing about what actually happened; they now read "Read to answer someone" and "Indexed for AI answers". The stars continue to carry the ranking.
+* AI Assistant visits (ChatGPT-User, Google-Agent, Perplexity-User and similar) only fire when a real person asks an assistant something and it fetches the page to answer. That is the closest observable signal to being used in an AI answer, and the card now says so.
+* Translated into all five bundled locales.
 
 = 3.9.24 =
 **Listing: Agent Ready section and feature order**

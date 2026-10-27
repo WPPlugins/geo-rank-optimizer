@@ -1,5 +1,88 @@
 # Changelog — GEO Rank Optimizer
 
+## 3.9.37
+**The sidebar button names the Pro+Woo plan on stores**
+* On sites running WooCommerce, the Pro button in the sidebar now reads "Pro+Woo". Sites without a store keep "Pro Version". The longer wording was measured in the real button and wraps onto two lines in all five bundled languages, so the short form is used.
+
+## 3.9.35
+**The Pro card now speaks to WooCommerce stores**
+* On sites running WooCommerce, the contextual Pro card on the Dashboard, on Settings and at the end of the onboarding now mentions the product diagnostics, llms-shop.txt and the agent.json manifest, which are what the Pro + WooCommerce plan adds. Sites without a store keep the previous wording.
+
+## 3.9.34
+**Plan cards now share the same height**
+* The three plan cards used to size themselves to their own content, so the one with fewest features ended higher than the others and the call-to-action buttons sat at different heights. The grid now stretches them to a common height and the buttons line up at the bottom.
+
+## 3.9.33
+**Fix: plan cards were wider than the hero above them**
+* The plans table was rendering outside its own container, so the three cards spread wider than the hero box above them. A stray closing tag introduced in 3.9.31 was closing the page wrapper early, and the grid escaped its 1000px limit. Hero and plans are aligned again.
+
+## 3.9.32
+**Fix: "Most Popular" badge was clipped, and a clearer coupon label**
+* The "Most Popular" badge on the Pro plan card was cut off at the top. The badge sits 13px above the plans grid, and the grid inherits overflow-x: hidden from its parent, which per the CSS spec turns overflow-y into auto and clips anything above the box. The grid now reserves that space with padding and offsets it with a negative margin, leaving the overflow rule untouched. Present since the plans table was introduced, in both builds.
+* The coupon code is now preceded by a "Coupon:" label in the sidebar card and on the Pro page, translated into all five bundled locales.
+
+## 3.9.31
+**Contextual Pro card per onboarding step, and Black Friday offer**
+* The Pro card in the sidebar now shows a different message on each of the six onboarding steps, matching what the user is doing on that screen, instead of repeating one message across all of them.
+* Removed the duplicate message that repeated the Diagnostics card's pitch on the onboarding screen.
+* Added a time-limited Black Friday offer to the Pro card and to the Pro page, replacing the previous 7-day welcome coupon.
+* The offer has a hardcoded end date and disappears on its own, with no further release needed.
+
+## [3.9.30] — 2026-10-26
+### Fixed
+- **"OpenAI" rendered as "Open" in all four locales (FREE and PRO).** Three strings in each of pt_BR, es_ES, fr_FR and de_DE had the brand name mangled: the connection-success message, the API error message, and the Pro feature description listing the providers. The cause looks like a global find-and-replace of "AI" over the catalogues, which ate the "AI" in "OpenAI". Twelve strings corrected. This was visible to users on the Settings screen whenever they tested an OpenAI key.
+- **French: broken markup and duplicate placeholders.** The free-plan competitor limit string ended with `."%s">Passer à Pro</a> pour jusqu'à %d.` appended after the correct text — stray HTML plus two extra placeholders that do not exist in the original. It rendered as literal markup. This was almost certainly one of the three warnings GlotPress flags on this locale.
+- **French: three score thresholds contradicted the source.** "Need Improvement (<50)" was translated as "(<60)", and "Bom (50-79)" as "Bon (60-79)". The numbers now match the original.
+- **French: eight WooCommerce strings shipped without accents** (`Generer`, `Genere`, `Regenere`, `Declare`, `capacites`, `parametres`, `a jour`, `a chaque`). Restored.
+- **French: content dropped in translation.** `Declares your store capabilities (currency, payment methods, policies)...` had lost the parenthetical and the ACP reference; `All upcoming Pro features...` had lost "score history" and changed "WooCommerce integration" to "WooCommerce ACP"; the 30-day guarantee string had lost "money-back"; "Bullet and numbered lists" had lost "numbered". All restored.
+- **French: grammar and register.** `un accroche` → `une accroche` (gender); `Lorsque activé` → `Lorsqu'il est activé` (three occurrences); `Schemas supportés` → `Schémas pris en charge` (anglicism); `Upgrade vers Pro` → `Passer à Pro` (two occurrences, and it was already translated correctly elsewhere in the same file).
+- **French: capitalisation.** Roughly 50 labels used English title case ("Analyse des Concurrents", "Modifier le Post", "Mot-clé Principal"). French uses sentence case; corrected throughout. Also normalised `Schema:` to `Schema :` in five product labels, matching the spacing used elsewhere in the file.
+- **French: terminology consistency.** "post" replaced with "article" in the strings that still used the English word, matching the rest of the catalogue.
+
+### Notes
+- Translation catalogues only; no PHP, CSS or JS changes. All `.mo` files recompiled.
+- 87 corrections in fr_FR, 3 each in pt_BR, es_ES and de_DE.
+
+## [3.9.29] — 2026-10-26
+### Fixed
+- **The general dashicon alignment rule from 3.9.28 did not take effect.** Two causes, found by comparing it against the v3.9.11 fix that demonstrably worked:
+  1. **Missing the decisive declaration.** A dashicon's glyph sits at the bottom of its own 20px box, so `line-height: 1` does not centre the drawing. The rule that worked for "Gerar Agora" / "Deletar" makes the icon span itself `display: inline-flex` with `align-items: center; justify-content: center`, centring the glyph inside the box. The general rule now does the same.
+  2. **Specificity.** `admin-modern.css` carries per-button rules at higher specificity, including an ID selector (`#georankopt-reset-all-analysis .dashicons`), so a plain two-class rule lost. The general rule now uses `!important`, matching every previous successful fix in this file.
+- Selector widened to `.georankopt-admin button.button` as well, and `position: static` / `padding: 0` added to neutralise any inherited offsets.
+
+### Notes
+- CSS only. The per-button rules from v3.9.10 and v3.9.11 are left in place; they are consistent with the general rule and harmless.
+
+## [3.9.28] — 2026-10-26
+### Fixed
+- **Dashicon vertical alignment made a single general rule (FREE and PRO).** The `.geo-ai-test-btn` "Test Connection" buttons showed the same misalignment fixed in v3.9.27 for `.button-danger` — the fourth occurrence of this bug, after v3.9.10 (Competitors) and v3.9.11 (Save Settings). Root cause is always the same: a dashicon inside a `.button` inherits wp-admin's `line-height` and `vertical-align`, which drop it below the label's baseline, and the button is an inline-block with no cross-axis alignment.
+- Instead of patching a fourth class, `.georankopt-admin .button` and `.geo-rank-optimizer-btn` now declare `display: inline-flex; align-items: center; gap: 6px`, and their dashicons get explicit 16px sizing with `line-height: 1`. This covers all 16 button classes in use across the admin templates, and any button added later inherits it.
+- The per-class rules added in v3.9.27 were reduced back to colour only, since the general rule handles geometry. Buttons that intentionally use a different icon size (`.geo-btn-upgrade-main` at 17px, `.geo-save-config-btn` at 16px) declare `!important` and continue to win.
+
+### Notes
+- CSS only; no markup, logic or translation changes.
+
+## [3.9.27] — 2026-10-26
+### Fixed
+- **Trash icons misaligned in `.button-danger` (FREE and PRO).** The icons in "Delete All Analyses" and "Delete AI Bot Tracker" rendered below the baseline of their labels. Root cause: `.button-danger .dashicons` declared `color` only, so the dashicon kept wp-admin's inherited `line-height` and vertical-align, and the button itself was a plain inline-block with no cross-axis alignment. The buttons are now `inline-flex` with `align-items: center` and `gap: 6px`, and the icon gets explicit 16px sizing with `line-height: 1`, `flex-shrink: 0` and `vertical-align: middle` — the same pattern used for `.geo-save-config-btn` in v3.9.11 and for the Competitors buttons in v3.9.10. CSS-only; no markup or logic changes.
+
+## [3.9.26] — 2026-10-26
+### Changed
+- **`.geo-bt-kpi-sub` font size raised from 11px to 19px (FREE and PRO), with `line-height: 1.3` added.** v3.9.25 rewrote these subtitles to explain what each category of bot visit means, but at 11px the text was dwarfed by the 28px figure above it and did not register. CSS-only change in the inline admin stylesheet.
+
+## [3.9.25] — 2026-10-26
+### Changed
+- **AI Bot Tracker KPI card subtitles rewritten (FREE and PRO).** The four cards in `templates/admin/bot-tracker.php` carried subtitles that duplicated information the stars already conveyed: AI Assistant said "Highest GEO value" and AI Search said "High GEO value". The two most valuable categories were therefore the two that explained the least, while the two lowest ("Training data collection", "Traditional indexing") did state what they meant. The legend that explains each category sits far below the fold, so the meaning was lost at the moment the user reads the number.
+  - `Highest GEO value` → `Read to answer someone`
+  - `High GEO value` → `Indexed for AI answers`
+  - `Training data collection` → `Collected for model training`
+  - `Traditional indexing` → `Search engine indexing`
+- The rationale: AI Assistant bots are user-triggered — they fetch a page only because a person asked an assistant a question at that moment. It is the strongest server-side signal that content was used to answer someone, and unlike an API-based citation check it is observed fact rather than a proxy. The card now states that plainly.
+- All four strings translated in pt_BR, es_ES, fr_FR and de_DE; `.mo` files recompiled.
+
+### Notes
+- Template and translation files only; no logic changes.
+
 ## [3.9.24] — 2026-10-26
 ### Changed
 - **"Agent Ready" section added to the description (FREE and PRO).** The dashboard has checked /.well-known/agent.json (ACP) and /.well-known/ucp on the user'''s own site since v3.8.0, `GeoCompetitorAnalyzer` runs the same two checks against competitor URLs, and `GeoAgentJsonGenerator` generates the ACP manifest in PRO + WooCommerce — yet the words "agent.json", "ACP" and "UCP" appeared zero times in readme.txt. Squirrly and ThinkRank, the two largest plugins in this category, do not generate an ACP manifest at all, so this was the rarest asset in the product and it was invisible on the listing. The FREE text names the generator as a Pro + WooCommerce capability; the PRO text describes it in full.

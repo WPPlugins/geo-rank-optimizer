@@ -5,7 +5,7 @@ Author URI: https://alexbarbosa.com/
 Tags: generative engine optimization, answer engine optimization, llms.txt, aeo, ai seo
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.60
+Stable tag: 3.9.62
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -179,6 +179,12 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 
 
 == Changelog ==
+= 3.9.62 =
+* Translations: texts not yet translated on translate.wordpress.org now use the translation included in the plugin instead of appearing in English. The community translation keeps priority.
+
+= 3.9.61 =
+* Interface: buttons and cards keep their rounded shape after being clicked.
+
 = 3.9.60 =
 * Dashboard: a Summary row at the top shows AI visits in the last 7 days, how many AI files your site has, and how many competitors you track and how many of them have llms.txt, each linking to its screen.
 * Upgrade page: describes Brand in AI, the new Pro feature that checks whether ChatGPT, Claude and Gemini mention your brand.

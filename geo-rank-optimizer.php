@@ -2,7 +2,7 @@
 /**
  * Plugin Name: GEO Rank Optimizer - Generative Engine Optimization
  * Description: Optimize your WordPress blog posts for AI engines, improving clarity, structure, and context to increase the chances of understanding, summarization, and citation in generative search responses.
- * Version:           3.9.60
+ * Version:           3.9.62
  * Plugin URI: https://georankoptimizer.com/
  * Author: Alex Barbosa
  * Author URI: https://alexbarbosa.com
@@ -81,7 +81,7 @@ if ( function_exists( 'georankopt_fs' ) ) {
     }
 
     // ── Plugin constants ──────────────────────────────────────────────────────
-    define( 'GEORANKOPT_VERSION', '3.9.60' );
+    define( 'GEORANKOPT_VERSION', '3.9.62' );
     define( 'GEORANKOPT_PLUGIN_DIR',      plugin_dir_path( __FILE__ ) );
     define( 'GEORANKOPT_PLUGIN_URL',      plugin_dir_url( __FILE__ ) );
     define( 'GEORANKOPT_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
@@ -196,6 +196,42 @@ if ( function_exists( 'georankopt_fs' ) ) {
         require_once GEORANKOPT_INCLUDES_DIR . 'BotTracker/GeoBotTracker.php';
         \GeoRankOpt\BotTracker\GeoBotTracker::get_instance();
     }
+
+    /**
+     * Traducoes: o pacote do translate.wordpress.org continua valendo e a
+     * traducao que vem no plugin completa os textos que faltam nele.
+     *
+     * Quando existe wp-content/languages/plugins/geo-rank-optimizer-{locale}.mo,
+     * o WordPress usa so esse arquivo, e os textos que os voluntarios ainda nao
+     * traduziram aparecem em ingles. Aqui os dois arquivos sao carregados.
+     * WP 6.5+ (WP_Translation_Controller): o primeiro arquivo carregado tem
+     * prioridade, entao o pacote vem antes. WP 6.0 a 6.4 (MO::merge_with): o
+     * ultimo sobrescreve, entao a ordem e invertida. Sem pacote, nada muda.
+     */
+    function georankopt_load_bundled_translations() {
+        $georankopt_locale = determine_locale();
+        if ( 'en_US' === $georankopt_locale ) {
+            return;
+        }
+        $georankopt_pack    = WP_LANG_DIR . '/plugins/geo-rank-optimizer-' . $georankopt_locale . '.mo';
+        $georankopt_bundled = GEORANKOPT_LANGUAGES_DIR . 'geo-rank-optimizer-' . $georankopt_locale . '.mo';
+        $georankopt_has_pack = file_exists( $georankopt_pack ) || file_exists( substr( $georankopt_pack, 0, -3 ) . '.l10n.php' );
+        if ( ! $georankopt_has_pack || ! file_exists( $georankopt_bundled ) ) {
+            return;
+        }
+        if ( class_exists( 'WP_Translation_Controller' ) ) {
+            if ( ! is_textdomain_loaded( 'geo-rank-optimizer' ) ) {
+                load_textdomain( 'geo-rank-optimizer', $georankopt_pack, $georankopt_locale );
+            }
+            load_textdomain( 'geo-rank-optimizer', $georankopt_bundled, $georankopt_locale );
+        } else {
+            unload_textdomain( 'geo-rank-optimizer' );
+            load_textdomain( 'geo-rank-optimizer', $georankopt_bundled, $georankopt_locale );
+            load_textdomain( 'geo-rank-optimizer', $georankopt_pack, $georankopt_locale );
+        }
+    }
+    add_action( 'init', 'georankopt_load_bundled_translations', -1 );
+    add_action( 'change_locale', 'georankopt_load_bundled_translations' );
 
     add_action( 'init', 'georankopt_init', 0 );
 

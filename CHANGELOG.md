@@ -1,5 +1,13 @@
 # Changelog — GEO Rank Optimizer
 
+## 3.9.62
+
+- georankopt_load_bundled_translations() (main file, init -1 and change_locale): when a translate.wordpress.org language pack exists in WP_LANG_DIR/plugins for the current locale, loads the pack and the bundled languages/*.mo together. WP 6.5+ (WP_Translation_Controller, first loaded file wins): pack first, bundled fills missing strings. WP 6.0-6.4 (MO::merge_with, last wins): bundled first, then pack. No pack or en_US: no change. Tested against WP 6.7 l10n classes.
+
+## 3.9.61
+
+- WordPress 6.x core `a:focus` sets border-radius 2px and a blue ring (specificity 0,1,1), so after a click the plan buttons, sidebar promo/brand blocks, Summary cards, export button and urgent-edit icon lost their shape. Added `#wpbody a.<class>:focus` rules restoring each shape, and the own shadow on mouse focus; keyboard focus keeps the ring.
+
 ## 3.9.60
 
 - Version parity with the Pro build (OpenAI max_completion_tokens fix). No functional changes in the free build.

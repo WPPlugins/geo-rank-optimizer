@@ -10,7 +10,8 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 // handle_public_share), both of which validate the nonce/token before include.
 // The template never reads $_GET directly.
 $georankopt_scope  = isset( $georankopt_pdf_scope ) ? $georankopt_pdf_scope : 'posts';
-$georankopt_is_woo = ( $georankopt_scope === 'woo' );
+// A versao gratuita nao tem as estatisticas de produtos: o relatorio e sempre de posts.
+$georankopt_is_woo = false;
 
 $georankopt_site_name = get_bloginfo( 'name' );
 $georankopt_site_url  = get_bloginfo( 'url' );
@@ -28,10 +29,7 @@ $georankopt_top       = isset( $georankopt_stats['top_posts'] )         ? $geora
 
 // WooCommerce stats override
 if ( $georankopt_is_woo ) {
-    if ( ! isset( $georankopt_woo_stats ) ) {
-        require_once GEORANKOPT_INCLUDES_DIR . 'Admin/GeoIaWpAdmin.php';
-        $georankopt_woo_stats = \GeoRankOpt\Admin\GeoIaWpAdmin::get_instance()->get_woo_dashboard_stats_public();
-    }
+    $georankopt_woo_stats = isset( $georankopt_woo_stats ) ? $georankopt_woo_stats : [];
     $georankopt_avg       = isset( $georankopt_woo_stats['avg_score'] )        ? $georankopt_woo_stats['avg_score']        : 0;
     $georankopt_total     = isset( $georankopt_woo_stats['total_products'] )    ? $georankopt_woo_stats['total_products']    : 0;
     $georankopt_analyzed  = isset( $georankopt_woo_stats['analyzed'] )          ? $georankopt_woo_stats['analyzed']          : 0;

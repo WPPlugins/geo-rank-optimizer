@@ -1,5 +1,13 @@
 # Changelog — GEO Rank Optimizer
 
+## 3.9.64
+
+- Hotfix (free): dashboard.php called GeoCompetitorAnalyzer::get_instance()->get_max(), which exists only in the Pro build: fatal error on the free Dashboard since 3.9.59. Now uses GeoCompetitorAnalyzer::MAX. pdf-export.php in the free build no longer accepts scope=woo (get_woo_dashboard_stats_public() is Pro only). audit.py now fails when a template calls a GeoRankOpt method that does not exist in that build.
+
+## 3.9.63
+
+- Hotfix: the 3.9.61 build script truncated assets/css/admin-modern.css (open 'w' before read), leaving only the new focus rules (1.5 KB). 3.9.61 and 3.9.62 shipped without admin styles. Restored the 3.9.60 file plus the 3.9.61 focus block. audit.py now fails if admin-modern.css is under 100 KB.
+
 ## 3.9.62
 
 - georankopt_load_bundled_translations() (main file, init -1 and change_locale): when a translate.wordpress.org language pack exists in WP_LANG_DIR/plugins for the current locale, loads the pack and the bundled languages/*.mo together. WP 6.5+ (WP_Translation_Controller, first loaded file wins): pack first, bundled fills missing strings. WP 6.0-6.4 (MO::merge_with, last wins): bundled first, then pack. No pack or en_US: no change. Tested against WP 6.7 l10n classes.

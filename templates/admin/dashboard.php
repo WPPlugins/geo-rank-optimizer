@@ -79,7 +79,7 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
         return 'found' === ( $georankopt_c['results']['llms.txt']['status'] ?? '' );
     } ) );
     $georankopt_sum_own    = file_exists( \GeoRankOpt\Helpers\GeoIaWpHelpers::get_llm_root_path() . 'llms.txt' );
-    $georankopt_sum_max    = \GeoRankOpt\Competitor\GeoCompetitorAnalyzer::get_instance()->get_max( false );
+    $georankopt_sum_max    = \GeoRankOpt\Competitor\GeoCompetitorAnalyzer::MAX;
     // Arquivos para IA: o mesmo resultado da seção Visibilidade, abaixo.
     $georankopt_sum_vis    = (array) ( get_option( 'georankopt_site_visibility', [] )['results'] ?? [] );
     $georankopt_sum_fkeys  = [ 'llm-full.txt', 'llms.txt', 'ai.txt', 'robots.txt' ];

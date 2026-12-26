@@ -5,7 +5,7 @@ Author URI: https://alexbarbosa.com/
 Tags: generative engine optimization, answer engine optimization, llms.txt, aeo, ai seo
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.62
+Stable tag: 3.9.64
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -179,6 +179,10 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 
 
 == Changelog ==
+= 3.9.64 =
+* Fix: the Dashboard of the free version showed a critical error instead of loading.
+* Fix: restores the admin screen styles that were missing in 3.9.62.
+
 = 3.9.62 =
 * Translations: texts not yet translated on translate.wordpress.org now use the translation included in the plugin instead of appearing in English. The community translation keeps priority.
 

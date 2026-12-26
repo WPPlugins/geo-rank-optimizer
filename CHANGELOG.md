@@ -1,5 +1,18 @@
 # Changelog — GEO Rank Optimizer
 
+## 3.9.60
+
+- Version parity with the Pro build (OpenAI max_completion_tokens fix). No functional changes in the free build.
+
+## 3.9.59
+**Brand in AI (Pro) and the new upgrade page**
+* Dashboard: Summary row (AI Bot Tracker card style, clickable) with AI visits in the last 7 days and the change vs the 7 days before (new GeoBotTracker::count_visits_window), AI files found (llm-full.txt, llms.txt, ai.txt, robots.txt, from the Visibility check) and competitors registered vs the plan limit with how many have llms.txt. The free build shows no Brand in AI card. Dashboard layout: every section uses the same heading (icon, title, rule); AI Agent Visibility has the Update button in its heading and its content in one card (removes the stray </div> that closed the section early); Posts and WooCommerce indicators use the AI Bot Tracker cards; the average score uses the admin locale decimal separator.
+* Upgrade page: compact strip instead of the large hero, coupon shown as a ticket, Brand in AI card with an illustrative example, plan buttons at the top of each card, "Your current plan" on the free card and a NEW item in the Pro and Pro + Woo lists.
+* Sidebar (free): coupon shown as a ticket, plus a fixed Brand in AI block that links to the upgrade page. The free build contains no Brand in AI code.
+* Upgrade page: single title with a "New in Pro" badge, plan titles removed, lower Brand in AI box, and a description that says the plugin checks only the AIs whose key is connected and that queries are billed to the user's AI account.
+* Readme: new "Does AI mention your brand? (Pro)" section and a "Pro:" line in the feature list.
+* Campaign: coupon HAPPY27, 27% off, until 2027-01-31 23:59 (America/Sao_Paulo).
+
 ## 3.9.37
 **The sidebar button names the Pro+Woo plan on stores**
 * On sites running WooCommerce, the Pro button in the sidebar now reads "Pro+Woo". Sites without a store keep "Pro Version". The longer wording was measured in the real button and wraps onto two lines in all five bundled languages, so the short form is used.

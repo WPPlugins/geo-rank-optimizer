@@ -88,7 +88,6 @@ class GeoIaWpAdmin {
         add_action('wp_ajax_georankopt_generate_file', [$this, 'ajax_generate_file']);
         add_action('wp_ajax_georankopt_delete_file', [$this, 'ajax_delete_file']);
         add_action('wp_ajax_georankopt_save_config', [$this, 'ajax_save_config']);
-        add_action('wp_ajax_georankopt_list_models', [$this, 'ajax_list_models']);
         add_action('wp_ajax_georankopt_get_post_analysis', [$this, 'ajax_get_post_analysis']);
         add_action('wp_ajax_georankopt_reset_all_analysis', [$this, 'ajax_reset_all_analysis']);
         add_action('wp_ajax_georankopt_bot_tracker_reset',        [$this, 'ajax_bot_tracker_reset']);
@@ -401,14 +400,14 @@ class GeoIaWpAdmin {
                     $georankopt_code = \GeoRankOpt\Helpers\GeoIaWpHelpers::get_promo_code();
                     ?>
                 <span class="geo-sidebar-promo">
-                    <span class="geo-sidebar-promo-label"><?php esc_html_e( 'Black Friday', 'geo-rank-optimizer' ); ?></span>
                     <span class="geo-sidebar-promo-off">
                         <?php
                         /* translators: %d: discount percentage. */
-                        printf( esc_html__( '%d%% OFF', 'geo-rank-optimizer' ), (int) $georankopt_pct );
+                        printf( esc_html__( '%d%% discount', 'geo-rank-optimizer' ), (int) $georankopt_pct );
                         ?>
                     </span>
-                    <span class="geo-sidebar-promo-code">
+                    <span class="geo-sidebar-promo-ticket">
+                        <span class="dashicons dashicons-tickets-alt" aria-hidden="true"></span>
                         <span class="geo-sidebar-promo-code-label"><?php esc_html_e( 'Coupon:', 'geo-rank-optimizer' ); ?></span>
                         <span class="geo-sidebar-promo-code-value"><?php echo esc_html( $georankopt_code ); ?></span>
                     </span>
@@ -427,6 +426,20 @@ class GeoIaWpAdmin {
                     <span class="dashicons dashicons-lock"></span>
                     <?php esc_html_e( '30-day guarantee', 'geo-rank-optimizer' ); ?>
                 </span>
+            </a>
+
+            <?php
+            // Bloco fixo do recurso "Marca nas IAs", que existe só no Pro.
+            // Leva à página Versão Pro, onde o recurso é explicado. Não há
+            // aba nem tela do recurso na versão gratuita.
+            ?>
+            <a href="<?php echo esc_url( $pro_url . '#geo-brand-promo' ); ?>" class="geo-sidebar-brand">
+                <span class="dashicons dashicons-format-chat" aria-hidden="true"></span>
+                <span class="geo-sidebar-brand-text">
+                    <span class="geo-sidebar-brand-title"><?php esc_html_e( 'Does AI cite your brand?', 'geo-rank-optimizer' ); ?></span>
+                    <span class="geo-sidebar-brand-sub"><?php esc_html_e( 'Brand in AI', 'geo-rank-optimizer' ); ?> &middot; Pro</span>
+                </span>
+                <span class="dashicons dashicons-arrow-right-alt2 geo-sidebar-brand-arrow" aria-hidden="true"></span>
             </a>
         </div>
         <?php
@@ -1128,6 +1141,51 @@ table.geo-bt-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 
 .widget-actions .button {
     width: 100%;
+}
+/* ── versao-pro.php: layout compacto (3.9.40) ──
+   Faixa no lugar do banner grande, cupom em etiqueta, card do recurso
+   "Marca nas IAs" e botões no topo dos planos, para os planos aparecerem
+   na primeira rolagem em monitores menores. */
+.geo-upgrade-hero--compact { padding:18px 24px; margin-bottom:16px; }
+.geo-upgrade-hero--compact .geo-hero-inner { gap:20px; flex-wrap:wrap; }
+.geo-upgrade-hero--compact .geo-upgrade-badge { margin-bottom:8px; }
+.geo-upgrade-hero--compact h2 { font-size:19px; margin:0 0 6px; white-space:normal; }
+.geo-upgrade-hero--compact .geo-upgrade-guarantee { margin:0!important; }
+.geo-upgrade-hero--compact .geo-btn-activate-license { margin-top:10px; }
+.geo-coupon-box--compact { padding:12px 16px; min-width:0; }
+.geo-coupon-box--compact .geo-coupon-discount { font-size:20px; color:#fbbf24; margin-bottom:8px; letter-spacing:0; }
+.geo-coupon-ticket { display:flex; align-items:center; gap:8px; border:1.5px dashed #fbbf24; border-radius:8px; padding:5px 6px 5px 10px; margin-bottom:8px; }
+.geo-coupon-ticket > .dashicons { color:#fbbf24; font-size:18px; width:18px; height:18px; }
+.geo-coupon-ticket-text { color:#fff; font-size:13px; white-space:nowrap; }
+.geo-coupon-ticket .geo-coupon-code { font-size:15px; letter-spacing:2px; color:#fff; background:none; border:0; padding:0; border-radius:0; }
+.geo-coupon-ticket .geo-coupon-copy { background:#fbbf24; border-color:#fbbf24; color:#111; padding:3px 9px; }
+.geo-coupon-ticket .geo-coupon-copy:hover { background:#f59e0b; }
+.geo-countdown--inline { display:flex; align-items:baseline; justify-content:center; gap:2px; font-size:12px; color:rgba(255,255,255,.65); }
+.geo-countdown--inline .geo-countdown-label { margin-right:5px; }
+.geo-countdown--inline .geo-cd-num { font-size:13px; }
+.geo-countdown--inline .geo-cd-label { font-size:11px; margin:0; text-transform:none; letter-spacing:0; color:rgba(255,255,255,.65); }
+.geo-countdown--inline .geo-countdown-sep { font-size:12px; margin:0 3px; }
+
+.geo-brand-promo { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:16px; align-items:center; background:#1a1a1a; border:1.5px solid rgba(251,191,36,.55); border-radius:14px; padding:12px 18px; margin-bottom:28px; color:#e8e8e8; }
+.geo-brand-promo .geo-brand-promo-title { display:flex; align-items:center; flex-wrap:wrap; gap:8px; color:#fff; font-size:16px; margin:0 0 5px; line-height:1.25; }
+.geo-brand-promo-badge { background:#fbbf24; color:#111; font-size:10px; font-weight:700; letter-spacing:.8px; text-transform:uppercase; padding:3px 7px; border-radius:4px; line-height:1.2; }
+.geo-brand-promo .geo-brand-promo-desc { color:rgba(255,255,255,.75); font-size:12.5px; line-height:1.45; margin:0; }
+.geo-brand-promo-example { align-self:center; border:1px dashed rgba(251,191,36,.45); background:rgba(251,191,36,.08); border-radius:10px; padding:8px 12px; }
+.geo-brand-promo-example-q { font-size:11px; color:rgba(255,255,255,.6); margin-bottom:4px; }
+.geo-brand-promo-table { width:100%; border-collapse:collapse; font-size:12.5px; }
+.geo-brand-promo-table th { text-align:left; font-weight:500; color:rgba(255,255,255,.55); padding:1px 8px 1px 0; }
+.geo-brand-promo-table td { color:#e8e8e8; padding:1px 8px 1px 0; }
+.geo-brand-promo-table td:first-child { color:#fff; font-weight:600; }
+.geo-brand-promo-table td.is-yes { color:#fbbf24; }
+
+.geo-plan-card .geo-plan-header { margin-bottom:14px; }
+.geo-plan-cta { margin-bottom:18px; }
+.geo-plan-btn--current { background:#f3f4f6; color:#6b7280!important; cursor:default; box-shadow:none; }
+.geo-plan-features .geo-plan-feature--new { align-items:center; font-weight:600; color:#111; }
+.geo-new-badge { background:#fbbf24; color:#111; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.5px; padding:2px 6px; border-radius:4px; flex-shrink:0; }
+
+@media (max-width: 900px) {
+    .geo-brand-promo { grid-template-columns:1fr; }
 }
 GEO_TMPL_CSS;
         wp_add_inline_style( 'georankopt-admin-modern', $georankopt_templates_css );

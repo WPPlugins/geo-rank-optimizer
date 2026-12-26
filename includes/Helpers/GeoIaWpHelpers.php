@@ -367,13 +367,13 @@ class GeoIaWpHelpers {
      * ────────────────────────────────────────────────────────────────── */
 
     /** Código do cupom, tem de existir no Freemius com o mesmo desconto. */
-    const PROMO_CODE = 'BLACK50';
+    const PROMO_CODE = 'HAPPY27';
 
     /** Percentual de desconto, usado nos textos exibidos. */
-    const PROMO_PERCENT = 50;
+    const PROMO_PERCENT = 27;
 
     /** Fim da campanha. Prazo único, idêntico em todos os fusos. */
-    const PROMO_ENDS_AT = '2026-11-29 23:59:59';
+    const PROMO_ENDS_AT = '2027-01-31 23:59:59';
 
     /** Fuso em que o prazo acima é lido. */
     const PROMO_TIMEZONE = 'America/Sao_Paulo';

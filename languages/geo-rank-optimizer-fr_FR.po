@@ -4355,3 +4355,185 @@ msgstr ""
 #. Sidebar Pro button, WooCommerce variant
 msgid "Pro+Woo Version"
 msgstr "Version Pro+Woo"
+
+#. AI model list
+msgid "The provider returned no chat models for this key."
+msgstr "Le fournisseur n'a renvoyé aucun modèle de chat pour cette clé."
+
+#. AI model list
+msgid "The provider rejected this API key."
+msgstr "Le fournisseur a refusé cette clé d'API."
+
+#. AI model list
+msgid "The provider answered with HTTP %d."
+msgstr "Le fournisseur a répondu avec HTTP %d."
+
+#. AI model list
+msgid "The provider answer could not be read."
+msgstr "La réponse du fournisseur n'a pas pu être lue."
+
+#. AI model list
+msgid "Refresh list"
+msgstr "Actualiser la liste"
+
+#. AI model list
+msgid ""
+"The model saved here is not in the provider's current list. It may have been"
+" discontinued."
+msgstr ""
+"Le modèle enregistré ici ne figure pas dans la liste actuelle du "
+"fournisseur. Il a peut-être été retiré."
+
+#. AI model list
+msgid "Showing the last list retrieved: the provider could not be reached."
+msgstr ""
+"Affichage de la dernière liste obtenue : le fournisseur est injoignable."
+
+#. AI model list
+msgid "Could not reach the provider."
+msgstr "Impossible de joindre le fournisseur."
+
+# 3.9.40: Marca nas IAs, página Versão Pro e cupom HAPPY27
+#, php-format
+msgid "%d%% discount"
+msgstr "%d%% de réduction"
+
+msgid "AI"
+msgstr "IA"
+
+msgid "Add the questions your customers ask ChatGPT, Claude and Gemini. The plugin asks each AI and shows whether your brand appears and whether your site is cited as a source. It uses the AI key you already connect in Pro. No new account."
+msgstr "Enregistrez les questions que vos clients posent à ChatGPT, Claude et Gemini. Le plugin interroge chaque IA et indique si votre marque apparaît et si votre site est cité comme source. Il utilise la clé d'IA que vous connectez déjà dans Pro. Aucun nouveau compte."
+
+msgid "Best clothing stores in Rio de Janeiro?"
+msgstr "Meilleurs magasins de vêtements à Paris ?"
+
+msgid "Brand in AI"
+msgstr "Marque dans les IA"
+
+msgid "Brand mentioned"
+msgstr "Marque citée"
+
+msgid "Copy"
+msgstr "Copier"
+
+msgid "Does AI cite your brand?"
+msgstr "L'IA cite-t-elle votre marque ?"
+
+msgid "Does AI talk about your brand?"
+msgstr "Les IA parlent-elles de votre marque ?"
+
+msgid "Example"
+msgstr "Exemple"
+
+msgid "New"
+msgstr "Nouveau"
+
+msgid "New in Pro"
+msgstr "Nouveau dans Pro"
+
+msgid "No"
+msgstr "Non"
+
+msgid "Offer ends in"
+msgstr "Fin de l'offre dans"
+
+#, php-format
+msgid "Position %d"
+msgstr "%de position"
+
+msgid "Site cited"
+msgstr "Site cité"
+
+msgid "Yes"
+msgstr "Oui"
+
+msgid "Your current plan"
+msgstr "Votre forfait actuel"
+
+msgctxt "days, short"
+msgid "d"
+msgstr "j"
+
+msgctxt "hours, short"
+msgid "h"
+msgstr "h"
+
+msgctxt "minutes, short"
+msgid "m"
+msgstr "min"
+
+msgctxt "seconds, short"
+msgid "s"
+msgstr "s"
+
+msgid "Add the questions your customers ask the AIs. The plugin asks the AI you connected in Pro (ChatGPT, Claude or Gemini) and shows whether your brand appears and whether your site is cited as a source. To see more AIs, connect each one's key. Queries are billed to your AI account."
+msgstr "Enregistrez les questions que vos clients posent aux IA. Le plugin interroge l'IA que vous avez connectée dans Pro (ChatGPT, Claude ou Gemini) et indique si votre marque apparaît et si votre site est cité comme source. Pour voir plus d'IA, connectez la clé de chacune. Les requêtes sont facturées sur votre compte d'IA."
+
+msgid "Example with 3 AIs connected"
+msgstr "Exemple avec 3 IA connectées"
+
+msgid "In the Pro plan you connect your ChatGPT, Claude and/or Gemini key. The new feature shows whether your brand and your site are cited in searches."
+msgstr "Dans le forfait Pro, vous connectez votre clé ChatGPT, Claude et/ou Gemini. La nouvelle fonction indique si votre marque et votre site sont cités dans les recherches."
+
+msgid "To see more results in the AIs, connect each one's key. Queries are billed to each AI account."
+msgstr "Pour voir plus de résultats dans les IA, connectez la clé de chacune. Les requêtes sont facturées sur chaque compte d'IA."
+
+msgid "Summary"
+msgstr "Résumé"
+
+msgid "AI visits"
+msgstr "Visites d'IA"
+
+msgid "Last 7 days"
+msgstr "7 derniers jours"
+
+#, php-format
+msgid "%s vs the previous 7 days"
+msgstr "%s par rapport aux 7 jours précédents"
+
+msgid "No check yet"
+msgstr "Aucune vérification pour l'instant"
+
+#, php-format
+msgid "average position %s"
+msgstr "position moyenne %s"
+
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d sur %2$d"
+
+msgid "No competitor added yet"
+msgstr "Aucun concurrent ajouté"
+
+msgid "have llms.txt (you have it)"
+msgstr "ont un llms.txt (vous aussi)"
+
+msgid "have llms.txt (you do not)"
+msgstr "ont un llms.txt (pas vous)"
+
+msgid "Average GEO Score"
+msgstr "GEO Score moyen"
+
+#, php-format
+msgid "%d post analyzed"
+msgid_plural "%d posts analyzed"
+msgstr[0] "%d article analysé"
+msgstr[1] "%d articles analysés"
+
+msgid "AI files"
+msgstr "Fichiers pour l'IA"
+
+msgid "Click Update in AI Agent Visibility"
+msgstr "Cliquez sur Mettre à jour dans Visibilité pour les agents IA"
+
+msgid "you have it"
+msgstr "vous l'avez"
+
+msgid "you do not"
+msgstr "vous non"
+
+#, php-format
+msgid "%d has llms.txt"
+msgid_plural "%d have llms.txt"
+msgstr[0] "%d a un llms.txt"
+msgstr[1] "%d ont un llms.txt"

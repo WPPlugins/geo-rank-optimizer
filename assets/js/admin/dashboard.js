@@ -22,6 +22,14 @@ const geoDashboardWooData = georankoptDashboard.wooStats;
 jQuery(document).ready(function($) {
 
     // ── Visibilidade para Agentes ─────────────────────────────────────────
+    // Score com a vírgula ou o ponto do idioma do painel (51,8 em português).
+    function geoFmtScore(v) {
+        var num = Number(v);
+        if (!isFinite(num)) { return v; }
+        try { return num.toLocaleString(document.documentElement.lang || undefined, { maximumFractionDigits: 1 }); }
+        catch (e) { return String(num); }
+    }
+
     $('#geo-refresh-visibility').on('click', function () {
         const $btn  = $(this);
         const $body = $('#geo-visibility-body');
@@ -49,7 +57,7 @@ jQuery(document).ready(function($) {
         $('[data-stat="total_posts"]').text(stats.total_posts);
         $('[data-stat="analyzed"]').text(stats.analyzed);
         $('[data-stat="not_analyzed"]').text(stats.not_analyzed);
-        $('[data-stat="avg_score"]').text(stats.avg_score);
+        $('[data-stat="avg_score"]').text(geoFmtScore(stats.avg_score));
         $('[data-stat="excellent"]').text(stats.excellent);
         $('[data-stat="good"]').text(stats.good);
         $('[data-stat="needs_improvement"]').text(stats.needs_improvement);

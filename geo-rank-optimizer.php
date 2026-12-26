@@ -2,7 +2,7 @@
 /**
  * Plugin Name: GEO Rank Optimizer - Generative Engine Optimization
  * Description: Optimize your WordPress blog posts for AI engines, improving clarity, structure, and context to increase the chances of understanding, summarization, and citation in generative search responses.
- * Version:           3.9.39
+ * Version:           3.9.60
  * Plugin URI: https://georankoptimizer.com/
  * Author: Alex Barbosa
  * Author URI: https://alexbarbosa.com
@@ -81,7 +81,7 @@ if ( function_exists( 'georankopt_fs' ) ) {
     }
 
     // ── Plugin constants ──────────────────────────────────────────────────────
-    define( 'GEORANKOPT_VERSION', '3.9.39' );
+    define( 'GEORANKOPT_VERSION', '3.9.60' );
     define( 'GEORANKOPT_PLUGIN_DIR',      plugin_dir_path( __FILE__ ) );
     define( 'GEORANKOPT_PLUGIN_URL',      plugin_dir_url( __FILE__ ) );
     define( 'GEORANKOPT_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );

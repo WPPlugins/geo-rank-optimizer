@@ -546,6 +546,30 @@ class GeoBotTracker {
     }
 
     /**
+     * Visitas num intervalo de dias: as dos últimos $days dias, recuados
+     * $offset dias. count_visits_window( 7, 0 ) = últimos 7 dias;
+     * count_visits_window( 7, 7 ) = os 7 dias anteriores a esses.
+     */
+    public static function count_visits_window( int $days = 7, int $offset = 0 ): int {
+        global $wpdb;
+        $table = self::table_name();
+
+        // phpcs:disable WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- $table always from table_name(), never from user input
+        $total = $wpdb->get_var( // phpcs:ignore WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching -- direct query required, no suitable caching layer
+            $wpdb->prepare(
+                // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+                "SELECT COUNT(*) FROM `{$table}`
+                 WHERE visited_at >= DATE_SUB(NOW(), INTERVAL %d DAY)
+                   AND visited_at < DATE_SUB(NOW(), INTERVAL %d DAY)",
+                $days + $offset,
+                $offset
+            )
+        );
+        // phpcs:enable WordPress.DB.PreparedSQL.InterpolatedNotPrepared
+        return (int) $total;
+    }
+
+    /**
      * Exporta todas as visitas do período como array CSV-ready.
      */
     public static function get_visits_for_export( int $days = 90 ): array {

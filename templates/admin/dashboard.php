@@ -67,6 +67,97 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
     </div>
     <?php endif; ?>
 
+    <!-- ══ Resumo: um número de cada tela, com link para ela ══ -->
+    <?php
+    
+    $georankopt_sum_visits = \GeoRankOpt\BotTracker\GeoBotTracker::count_visits_window( 7, 0 );
+    $georankopt_sum_prev   = \GeoRankOpt\BotTracker\GeoBotTracker::count_visits_window( 7, 7 );
+    $georankopt_sum_trend  = $georankopt_sum_prev > 0 ? (int) round( 100 * ( $georankopt_sum_visits - $georankopt_sum_prev ) / $georankopt_sum_prev ) : null;
+    $georankopt_sum_comp   = (array) \GeoRankOpt\Competitor\GeoCompetitorAnalyzer::get_instance()->get_competitors();
+    $georankopt_sum_ctotal = count( $georankopt_sum_comp );
+    $georankopt_sum_cllms  = count( array_filter( $georankopt_sum_comp, function ( $georankopt_c ) {
+        return 'found' === ( $georankopt_c['results']['llms.txt']['status'] ?? '' );
+    } ) );
+    $georankopt_sum_own    = file_exists( \GeoRankOpt\Helpers\GeoIaWpHelpers::get_llm_root_path() . 'llms.txt' );
+    $georankopt_sum_max    = \GeoRankOpt\Competitor\GeoCompetitorAnalyzer::get_instance()->get_max( false );
+    // Arquivos para IA: o mesmo resultado da seção Visibilidade, abaixo.
+    $georankopt_sum_vis    = (array) ( get_option( 'georankopt_site_visibility', [] )['results'] ?? [] );
+    $georankopt_sum_fkeys  = [ 'llm-full.txt', 'llms.txt', 'ai.txt', 'robots.txt' ];
+    $georankopt_sum_ffound = count( array_filter( $georankopt_sum_fkeys, function ( $georankopt_f ) use ( $georankopt_sum_vis ) {
+        return 'found' === ( $georankopt_sum_vis[ $georankopt_f ]['status'] ?? '' );
+    } ) );
+    ?>
+    <div class="geo-section-heading" style="margin-bottom:12px;">
+        <h2 class="geo-section-heading-title">
+            <span class="dashicons dashicons-chart-area"></span>
+            <?php esc_html_e( 'Summary', 'geo-rank-optimizer' ); ?>
+        </h2>
+    </div>
+    <div class="geo-bt-grid geo-sum-grid">
+        <a class="geo-bt-kpi-card geo-sum-card" href="<?php echo esc_url( admin_url( 'admin.php?page=geo-rank-optimizer&tab=bot-tracker' ) ); ?>">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#7c3aed"></span><?php esc_html_e( 'AI visits', 'geo-rank-optimizer' ); ?></p>
+            <p class="geo-bt-kpi-value"><?php echo esc_html( number_format_i18n( $georankopt_sum_visits ) ); ?></p>
+            <p class="geo-sum-sub">
+                <?php
+                if ( null === $georankopt_sum_trend ) {
+                    esc_html_e( 'Last 7 days', 'geo-rank-optimizer' );
+                } else {
+                    $georankopt_sum_cls = $georankopt_sum_trend >= 0 ? 'is-up' : 'is-down';
+                    echo '<span class="' . esc_attr( $georankopt_sum_cls ) . '">';
+                    /* translators: %s: change in percent, such as +12%. */
+                    printf( esc_html__( '%s vs the previous 7 days', 'geo-rank-optimizer' ), esc_html( ( $georankopt_sum_trend > 0 ? '+' : '' ) . $georankopt_sum_trend . '%' ) );
+                    echo '</span>';
+                }
+                ?>
+            </p>
+            <p class="geo-sum-link"><?php esc_html_e( 'AI Bot Tracker', 'geo-rank-optimizer' ); ?> &rarr;</p>
+        </a>
+        <a class="geo-bt-kpi-card geo-sum-card" href="<?php echo esc_url( admin_url( 'admin.php?page=geo-rank-optimizer&tab=settings' ) ); ?>">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#b45309"></span><?php esc_html_e( 'AI files', 'geo-rank-optimizer' ); ?></p>
+            <?php if ( empty( $georankopt_sum_vis ) ) : ?>
+            <p class="geo-bt-kpi-value">&ndash;</p>
+            <p class="geo-sum-sub"><?php esc_html_e( 'Click Update in AI Agent Visibility', 'geo-rank-optimizer' ); ?></p>
+            <?php else : ?>
+            <p class="geo-bt-kpi-value">
+                <?php
+                /* translators: 1: files found, 2: files checked. */
+                printf( esc_html__( '%1$d of %2$d', 'geo-rank-optimizer' ), (int) $georankopt_sum_ffound, (int) count( $georankopt_sum_fkeys ) );
+                ?>
+            </p>
+            <p class="geo-sum-sub"><?php echo esc_html( implode( ', ', $georankopt_sum_fkeys ) ); ?></p>
+            <?php endif; ?>
+            <p class="geo-sum-link"><?php esc_html_e( 'Settings', 'geo-rank-optimizer' ); ?> &rarr;</p>
+        </a>
+        <a class="geo-bt-kpi-card geo-sum-card" href="<?php echo esc_url( admin_url( 'admin.php?page=geo-rank-optimizer&tab=competitors' ) ); ?>">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#0f766e"></span><?php esc_html_e( 'Competitors', 'geo-rank-optimizer' ); ?></p>
+            <?php if ( 0 === $georankopt_sum_ctotal ) : ?>
+            <p class="geo-bt-kpi-value">
+                <?php
+                /* translators: 1: competitors registered, 2: maximum allowed. */
+                printf( esc_html__( '%1$d of %2$d', 'geo-rank-optimizer' ), 0, (int) $georankopt_sum_max );
+                ?>
+            </p>
+            <p class="geo-sum-sub"><?php esc_html_e( 'No competitor added yet', 'geo-rank-optimizer' ); ?></p>
+            <?php else : ?>
+            <p class="geo-bt-kpi-value">
+                <?php
+                /* translators: 1: competitors registered, 2: maximum allowed. */
+                printf( esc_html__( '%1$d of %2$d', 'geo-rank-optimizer' ), (int) $georankopt_sum_ctotal, (int) $georankopt_sum_max );
+                ?>
+            </p>
+            <p class="geo-sum-sub">
+                <?php
+                /* translators: %d: number of competitors that have llms.txt. */
+                echo esc_html( sprintf( _n( '%d has llms.txt', '%d have llms.txt', (int) $georankopt_sum_cllms, 'geo-rank-optimizer' ), (int) $georankopt_sum_cllms ) );
+                echo ' &middot; ';
+                echo $georankopt_sum_own ? esc_html__( 'you have it', 'geo-rank-optimizer' ) : esc_html__( 'you do not', 'geo-rank-optimizer' );
+                ?>
+            </p>
+            <?php endif; ?>
+            <p class="geo-sum-link"><?php esc_html_e( 'Competitors', 'geo-rank-optimizer' ); ?> &rarr;</p>
+        </a>
+    </div>
+
     <!-- ══ Visibilidade para Agentes de IA (linha inteira, topo do dashboard) ══ -->
     <?php
     $georankopt_site_visibility = get_option( 'georankopt_site_visibility', [] );
@@ -105,19 +196,17 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
         'soft404'  => __( 'Invalid file (soft-404)', 'geo-rank-optimizer' ),
     ];
     ?>
-    <div class="dashboard-row geo-row-full geo-row-visibility">
-        <div class="dashboard-section geo-visibility-fullrow">
-            <div class="geo-section-heading" style="margin-bottom:4px;">
-                <h2 class="geo-section-heading-title">
-                    <?php echo esc_html( __( 'AI Agent Visibility', 'geo-rank-optimizer' ) ); ?>
-                </h2>
-            </div>
-            <p class="section-description" style="margin:0 0 16px;"><?php esc_html_e( 'Check if your site is visible and accessible to AI models like ChatGPT, Claude, Gemini and Perplexity.', 'geo-rank-optimizer' ); ?></p>
-            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px;">
-                    <button type="button" id="geo-refresh-visibility" class="geo-diag-btn geo-diag-btn--outline">
-                        <span class="dashicons dashicons-update" style="font-size:13px;width:13px;height:13px;"></span>
-                        <?php esc_html_e( 'Update', 'geo-rank-optimizer' ); ?>
-                    </button>
+    <div class="geo-section-heading geo-section-heading--action">
+        <h2 class="geo-section-heading-title">
+            <span class="dashicons dashicons-media-text"></span>
+            <?php echo esc_html( __( 'AI Agent Visibility', 'geo-rank-optimizer' ) ); ?>
+        </h2>
+        <button type="button" id="geo-refresh-visibility" class="geo-diag-btn geo-diag-btn--outline">
+            <span class="dashicons dashicons-update" style="font-size:13px;width:13px;height:13px;"></span>
+            <?php esc_html_e( 'Update', 'geo-rank-optimizer' ); ?>
+        </button>
+    </div>
+    <p class="section-description geo-vis-desc"><?php esc_html_e( 'Check if your site is visible and accessible to AI models like ChatGPT, Claude, Gemini and Perplexity.', 'geo-rank-optimizer' ); ?>
                     <?php
                     $georankopt_ai_files_missing = ! empty( $georankopt_vis_results ) &&
                         ( ( $georankopt_vis_results['llm-full.txt']['status'] ?? '' ) !== 'found' ) &&
@@ -138,8 +227,8 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
                         <?php echo esc_html( $georankopt_no_files_msg ); ?>
                     </span>
                     <?php endif; ?>
-                </div>
-            </div>
+    </p>
+    <div class="geo-vis-card">
             <div id="geo-visibility-body">
                 <?php if ( empty( $georankopt_vis_results ) ) : ?>
                     <p style="font-size:12px;color:var(--md-on-surface-light);margin:12px 0 4px;">
@@ -272,7 +361,6 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
                     </div>
                 <?php endif; ?>
             </div>
-        </div>
     </div>
 
     <!-- ── Título: Dashboard para Posts ── -->
@@ -283,49 +371,29 @@ $georankopt_woo_stats = null; // Free version — no WooCommerce
         </h2>
     </div>
 
-    <div class="dashboard-grid" id="geo-dashboard-grid">
+    <div class="geo-bt-grid geo-dash-kpis" id="geo-dashboard-grid">
         <!-- Card: Total de Posts -->
-        <div class="dashboard-card">
-            <div class="card-icon">
-                <span class="dashicons dashicons-admin-post"></span>
-            </div>
-            <div class="card-content">
-                <h3><?php echo esc_html(__('Total Posts', 'geo-rank-optimizer')); ?></h3>
-                <p class="card-value" data-stat="total_posts"><span class="geo-stat-loading"></span></p>
-            </div>
+        <div class="geo-bt-kpi-card">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#7c3aed"></span><?php echo esc_html(__('Total Posts', 'geo-rank-optimizer')); ?></p>
+            <p class="geo-bt-kpi-value card-value" data-stat="total_posts"><span class="geo-stat-loading"></span></p>
         </div>
 
         <!-- Card: Posts Analisados -->
-        <div class="dashboard-card">
-            <div class="card-icon">
-                <span class="dashicons dashicons-yes-alt"></span>
-            </div>
-            <div class="card-content">
-                <h3><?php echo esc_html(__('Analyzed Posts', 'geo-rank-optimizer')); ?></h3>
-                <p class="card-value" data-stat="analyzed"><span class="geo-stat-loading"></span></p>
-            </div>
+        <div class="geo-bt-kpi-card">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#2563eb"></span><?php echo esc_html(__('Analyzed Posts', 'geo-rank-optimizer')); ?></p>
+            <p class="geo-bt-kpi-value card-value" data-stat="analyzed"><span class="geo-stat-loading"></span></p>
         </div>
 
         <!-- Card: Não Analisados -->
-        <div class="dashboard-card">
-            <div class="card-icon">
-                <span class="dashicons dashicons-clock"></span>
-            </div>
-            <div class="card-content">
-                <h3><?php echo esc_html(__('Not Analyzed', 'geo-rank-optimizer')); ?></h3>
-                <p class="card-value" data-stat="not_analyzed"><span class="geo-stat-loading"></span></p>
-            </div>
+        <div class="geo-bt-kpi-card">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#0f766e"></span><?php echo esc_html(__('Not Analyzed', 'geo-rank-optimizer')); ?></p>
+            <p class="geo-bt-kpi-value card-value" data-stat="not_analyzed"><span class="geo-stat-loading"></span></p>
         </div>
 
         <!-- Card: Score Médio -->
-        <div class="dashboard-card">
-            <div class="card-icon">
-                <span class="dashicons dashicons-chart-line"></span>
-            </div>
-            <div class="card-content">
-                <h3><?php echo esc_html(__('Average Score', 'geo-rank-optimizer')); ?></h3>
-                <p class="card-value" data-stat="avg_score"><span class="geo-stat-loading"></span></p>
-            </div>
+        <div class="geo-bt-kpi-card">
+            <p class="geo-bt-kpi-label"><span class="geo-bt-dot" style="background:#b45309"></span><?php echo esc_html(__('Average Score', 'geo-rank-optimizer')); ?></p>
+            <p class="geo-bt-kpi-value card-value" data-stat="avg_score"><span class="geo-stat-loading"></span></p>
         </div>
     </div>
 

@@ -5,7 +5,7 @@ Author URI: https://alexbarbosa.com/
 Tags: generative engine optimization, answer engine optimization, llms.txt, aeo, ai seo
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 3.9.39
+Stable tag: 3.9.60
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -39,6 +39,7 @@ It is designed to sit alongside your existing SEO plugin, not replace it. GEO Ra
 * Dashboard with your site''''s average score, score history, and lists of your highest and lowest performing posts.
 * Dashboard export and public sharing.
 * Competitor analysis for AI visibility.
+* **Pro:** check whether ChatGPT, Claude and Gemini mention your brand and cite your site.
 
 No complex setup required: install, activate, and your site starts speaking the language of AI.
 
@@ -51,6 +52,10 @@ AI agents are starting to browse — and buy — on their own, and before they d
 It runs the same check against any competitor you enter, so you can see who in your market is already agent-ready and who is not. This is still an emerging standard, which is exactly why it is worth knowing where you stand before your competitors do.
 
 Generating the agent.json manifest for a WooCommerce store, following the ACP (Agentic Commerce Protocol) standard, is available in Pro + WooCommerce, together with llms-shop.txt — a structured product catalog for commerce agents.
+
+= Does AI mention your brand? (Pro) =
+
+Pro adds Brand in AI. You register the questions your customers ask, and the plugin asks the AI you connected (ChatGPT, Claude or Gemini, with web search on). It shows whether your brand is mentioned, in what position, whether your site is cited as a source and which competitors appear. It uses your own AI key, so each check is billed to your AI account. Connect more keys to check more AIs.
 
 = Analysis Categories =
 
@@ -174,6 +179,10 @@ Maintenance and accuracy release: cleaner free build (removed unused integration
 
 
 == Changelog ==
+= 3.9.60 =
+* Dashboard: a Summary row at the top shows AI visits in the last 7 days, how many AI files your site has, and how many competitors you track and how many of them have llms.txt, each linking to its screen.
+* Upgrade page: describes Brand in AI, the new Pro feature that checks whether ChatGPT, Claude and Gemini mention your brand.
+
 = 3.9.39 =
 * Interface: the contextual help in the sidebar now follows the screen you are on, and sites running WooCommerce see information about the store features.
 * Fixed: the "Most Popular" badge was cut off at the top of the plans page, and the three plan cards now share the same height.

@@ -402,6 +402,100 @@
     color: rgba(255, 255, 255, 0.62);
 }
 
+/* ── Cupom em etiqueta e bloco "Marca nas IAs" na barra lateral (3.9.40) ──
+   O bloco da oferta perde a moldura própria: quem leva a borda tracejada
+   agora é a etiqueta do cupom, para ficar óbvio que aquilo é um cupom. */
+.geo-sidebar-upsell-inner--promo .geo-sidebar-promo {
+    border: 0;
+    background: none;
+    padding: 0;
+}
+
+.geo-sidebar-promo-ticket {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 2px;
+    padding: 5px 4px;
+    border: 1.5px dashed #fbbf24;
+    border-radius: 6px;
+}
+
+.geo-sidebar-promo-ticket .dashicons {
+    font-size: 15px;
+    width: 15px;
+    height: 15px;
+    color: #fbbf24;
+}
+
+.geo-sidebar-promo-ticket .geo-sidebar-promo-code-label {
+    display: inline;
+    margin: 0;
+    font-size: 11px;
+    color: #fff;
+}
+
+.geo-sidebar-promo-ticket .geo-sidebar-promo-code-value {
+    display: inline;
+    letter-spacing: 1px;
+}
+
+.geo-sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    padding: 9px 10px;
+    background: #1a1a1a;
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: none;
+    transition: background 0.2s ease;
+}
+
+.geo-sidebar-brand:hover,
+.geo-sidebar-brand:focus {
+    background: #000;
+    box-shadow: none;
+}
+
+.geo-sidebar-brand > .dashicons {
+    flex-shrink: 0;
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+    color: #fbbf24;
+}
+
+.geo-sidebar-brand-text {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.geo-sidebar-brand-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.geo-sidebar-brand-sub {
+    font-size: 11px;
+    color: #fbbf24;
+}
+
+.geo-sidebar-brand > .geo-sidebar-brand-arrow {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+
 /* Mantém compatibilidade — classe antiga não quebra nada */
 .nav-tab-wrapper-with-button { display: none; }
 
@@ -5730,3 +5824,20 @@ button.geo-ob-btn-primary:active,
     appearance: auto;
     color: var(--md-on-surface, #333);
 }
+
+/* Dashboard: faixa Resumo (cartões no estilo do AI Bot Tracker, clicáveis) */
+.geo-sum-grid { margin-bottom: 28px; }
+.geo-sum-card { display: flex; flex-direction: column; text-decoration: none; color: inherit; transition: box-shadow .15s, transform .15s; }
+.geo-sum-card:hover, .geo-sum-card:focus { box-shadow: var(--md-elevation-2, 0 2px 8px rgba(0,0,0,.12)); transform: translateY(-1px); color: inherit; }
+.geo-sum-sub { margin: 2px 0 0; font-size: 14px; line-height: 1.4; color: var(--md-on-surface-medium); }
+.geo-sum-sub .is-up { color: #137333; }
+.geo-sum-sub .is-down { color: #c5221f; }
+.geo-sum-link { margin: auto 0 0; padding-top: 10px; font-size: 12px; font-weight: 500; color: var(--md-primary); }
+
+/* Dashboard reorganizado (3.9.59): títulos de seção iguais, Visibilidade numa
+   caixa só e cartões de Posts e WooCommerce no estilo do AI Bot Tracker. */
+.geo-section-heading--action { justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.geo-vis-desc { margin: -8px 0 12px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.geo-vis-card { background: var(--md-surface); border-radius: var(--md-radius-md); box-shadow: var(--md-elevation-1); padding: 16px 20px; margin-bottom: 28px; }
+.geo-vis-card .geo-visibility-timestamp { margin-bottom: 0; }
+.geo-dash-kpis { margin-bottom: 24px; }

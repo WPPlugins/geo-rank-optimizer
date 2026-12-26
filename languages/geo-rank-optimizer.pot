@@ -2352,3 +2352,148 @@ msgstr ""
 #: includes/Admin/GeoIaWpAdmin.php
 msgid "30-day guarantee"
 msgstr ""
+
+# 3.9.40: Marca nas IAs, página Versão Pro e cupom HAPPY27
+#, php-format
+msgid "%d%% discount"
+msgstr ""
+
+msgid "AI"
+msgstr ""
+
+msgid "Add the questions your customers ask ChatGPT, Claude and Gemini. The plugin asks each AI and shows whether your brand appears and whether your site is cited as a source. It uses the AI key you already connect in Pro. No new account."
+msgstr ""
+
+msgid "Best clothing stores in Rio de Janeiro?"
+msgstr ""
+
+msgid "Brand in AI"
+msgstr ""
+
+msgid "Brand mentioned"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Does AI cite your brand?"
+msgstr ""
+
+msgid "Does AI talk about your brand?"
+msgstr ""
+
+msgid "Example"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New in Pro"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Offer ends in"
+msgstr ""
+
+#, php-format
+msgid "Position %d"
+msgstr ""
+
+msgid "Site cited"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "Your current plan"
+msgstr ""
+
+msgctxt "days, short"
+msgid "d"
+msgstr ""
+
+msgctxt "hours, short"
+msgid "h"
+msgstr ""
+
+msgctxt "minutes, short"
+msgid "m"
+msgstr ""
+
+msgctxt "seconds, short"
+msgid "s"
+msgstr ""
+
+msgid "Add the questions your customers ask the AIs. The plugin asks the AI you connected in Pro (ChatGPT, Claude or Gemini) and shows whether your brand appears and whether your site is cited as a source. To see more AIs, connect each one's key. Queries are billed to your AI account."
+msgstr ""
+
+msgid "Example with 3 AIs connected"
+msgstr ""
+
+msgid "In the Pro plan you connect your ChatGPT, Claude and/or Gemini key. The new feature shows whether your brand and your site are cited in searches."
+msgstr ""
+
+msgid "To see more results in the AIs, connect each one's key. Queries are billed to each AI account."
+msgstr ""
+
+msgid "Summary"
+msgstr ""
+
+msgid "AI visits"
+msgstr ""
+
+msgid "Last 7 days"
+msgstr ""
+
+#, php-format
+msgid "%s vs the previous 7 days"
+msgstr ""
+
+msgid "No check yet"
+msgstr ""
+
+#, php-format
+msgid "average position %s"
+msgstr ""
+
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+msgid "No competitor added yet"
+msgstr ""
+
+msgid "have llms.txt (you have it)"
+msgstr ""
+
+msgid "have llms.txt (you do not)"
+msgstr ""
+
+msgid "Average GEO Score"
+msgstr ""
+
+#, php-format
+msgid "%d post analyzed"
+msgid_plural "%d posts analyzed"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "AI files"
+msgstr ""
+
+msgid "Click Update in AI Agent Visibility"
+msgstr ""
+
+msgid "you have it"
+msgstr ""
+
+msgid "you do not"
+msgstr ""
+
+#, php-format
+msgid "%d has llms.txt"
+msgid_plural "%d have llms.txt"
+msgstr[0] ""
+msgstr[1] ""
